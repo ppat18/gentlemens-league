@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:57:10.054Z",
+ "updated": "2026-11-28T17:08:18.706Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -2577,7 +2577,7 @@
    "team": "District 14 Graz",
    "rank": 2,
    "lastRank": 4,
-   "total": 694,
+   "total": 692,
    "chips": [
     {
      "name": "3xc",
@@ -4750,7 +4750,7 @@
      "gw": 12,
      "finished": false,
      "chip": "bboost",
-     "points": 41,
+     "points": 39,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -4823,7 +4823,7 @@
        9,
        2,
        1,
-       8,
+       7,
        76
       ],
       [
@@ -9579,7 +9579,7 @@
        13,
        0,
        0,
-       8,
+       7,
        76
       ],
       [
@@ -12134,7 +12134,7 @@
    "team": "FC Scheisshaus",
    "rank": 6,
    "lastRank": 6,
-   "total": 665,
+   "total": 663,
    "chips": [
     {
      "name": "wildcard",
@@ -14637,7 +14637,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 22,
+     "points": 20,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -14726,7 +14726,7 @@
        11,
        2,
        1,
-       8,
+       7,
        76
       ],
       [
@@ -14774,7 +14774,7 @@
       [
        346,
        249,
-       8,
+       7,
        0,
        76,
        0
@@ -14793,7 +14793,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 9,
-   "total": 641,
+   "total": 639,
    "chips": [
     {
      "name": "freehit",
@@ -16976,7 +16976,7 @@
      "gw": 12,
      "finished": false,
      "chip": "freehit",
-     "points": 29,
+     "points": 27,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -17065,7 +17065,7 @@
        11,
        2,
        1,
-       8,
+       7,
        76
       ],
       [
@@ -17161,7 +17161,7 @@
       [
        346,
        411,
-       8,
+       7,
        0,
        76,
        0
@@ -17196,7 +17196,7 @@
    "team": "CL1",
    "rank": 8,
    "lastRank": 8,
-   "total": 631,
+   "total": 630,
    "chips": [
     {
      "name": "wildcard",
@@ -19907,7 +19907,7 @@
      "gw": 12,
      "finished": false,
      "chip": "bboost",
-     "points": 29,
+     "points": 28,
      "hits": 16,
      "subs": [],
      "picks": [
@@ -19996,7 +19996,7 @@
        11,
        1,
        0,
-       8,
+       7,
        76
       ],
       [
@@ -20036,7 +20036,7 @@
       [
        346,
        138,
-       8,
+       7,
        0,
        76,
        0
@@ -26350,8 +26350,8 @@
    4.8
   ],
   "346": [
-   5.2,
-   5.2
+   5,
+   5
   ],
   "356": [
    2.8,
