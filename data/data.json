@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:16:10.946Z",
+ "updated": "2026-11-28T21:26:19.356Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -2577,7 +2577,7 @@
    "team": "District 14 Graz",
    "rank": 2,
    "lastRank": 4,
-   "total": 694,
+   "total": 696,
    "chips": [
     {
      "name": "3xc",
@@ -4750,7 +4750,7 @@
      "gw": 12,
      "finished": false,
      "chip": "bboost",
-     "points": 41,
+     "points": 43,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -4855,7 +4855,7 @@
        13,
        1,
        0,
-       12,
+       14,
        90
       ],
       [
@@ -7293,7 +7293,7 @@
    "team": "1. FC Wadenkrampf",
    "rank": 4,
    "lastRank": 3,
-   "total": 684,
+   "total": 686,
    "chips": [
     {
      "name": "3xc",
@@ -9474,7 +9474,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 18,
+     "points": 20,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -9507,7 +9507,7 @@
        4,
        1,
        0,
-       12,
+       14,
        90
       ],
       [
@@ -26142,8 +26142,8 @@
    5.8
   ],
   "87": [
-   7,
-   7
+   7.5,
+   7.5
   ],
   "88": [
    5.2,
