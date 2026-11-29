@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:21:19.039Z",
+ "updated": "2026-11-29T12:01:13.935Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -7287,7 +7287,7 @@
    "id": 3730212,
    "nick": "Thomas",
    "avatar": "thomas",
-   "valueNow": 103.3,
+   "valueNow": 103.4,
    "bankNow": 1.7,
    "name": "Thomas Pirker",
    "team": "1. FC Wadenkrampf",
@@ -17190,7 +17190,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 103.3,
+   "valueNow": 103.4,
    "bankNow": 0,
    "name": "Christian Lorenz",
    "team": "CL1",
