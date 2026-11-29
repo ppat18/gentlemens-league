@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:06:09.811Z",
+ "updated": "2026-11-29T20:16:16.920Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -860,8 +860,8 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": -8.7,
-     "csLuck": -1.5,
+     "finLuck": -9.1,
+     "csLuck": -1.4,
      "gcLuck": 0.2,
      "lateGain": 0,
      "lateLoss": 0,
@@ -3235,7 +3235,7 @@
       "name": "Ajer",
       "pts": 14
      },
-     "finLuck": -0.5,
+     "finLuck": -0.9,
      "csLuck": 3.8,
      "gcLuck": 1.7,
      "lateGain": 0,
@@ -5668,7 +5668,7 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": -9.5,
+     "finLuck": -9.9,
      "csLuck": 0,
      "gcLuck": 0.2,
      "lateGain": 0,
@@ -8069,7 +8069,7 @@
       "name": "Ajer",
       "pts": 14
      },
-     "finLuck": 4,
+     "finLuck": 3.6,
      "csLuck": -1.9,
      "gcLuck": 0.8,
      "lateGain": 0,
@@ -13160,9 +13160,9 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": -5.6,
-     "csLuck": -1.5,
-     "gcLuck": 0.3,
+     "finLuck": -6,
+     "csLuck": -1.4,
+     "gcLuck": 0.4,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -15730,8 +15730,8 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": -4.1,
-     "csLuck": -2.1,
+     "finLuck": -4.5,
+     "csLuck": -2,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -18419,8 +18419,8 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": 7.2,
-     "csLuck": -4.4,
+     "finLuck": 6.9,
+     "csLuck": -4.3,
      "gcLuck": -0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -21319,8 +21319,8 @@
       "pts": 10
      },
      "finLuck": -10.9,
-     "csLuck": -2.9,
-     "gcLuck": -0.7,
+     "csLuck": -2.8,
+     "gcLuck": -0.6,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -24100,8 +24100,8 @@
       "name": "Tavernier",
       "pts": 10
      },
-     "finLuck": -4.3,
-     "csLuck": 0.9,
+     "finLuck": -4.6,
+     "csLuck": 1,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
