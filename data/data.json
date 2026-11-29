@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:26:37.672Z",
+ "updated": "2026-11-29T15:35:04.850Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 762,
+   "total": 771,
    "chips": [
     {
      "name": "3xc",
@@ -2438,7 +2438,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 26,
+     "points": 35,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -2447,24 +2447,24 @@
        1,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        115,
        2,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        112,
        3,
        1,
        0,
-       2,
-       57
+       7,
+       67
       ],
       [
        4,
@@ -2495,16 +2495,16 @@
        7,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        124,
        8,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        427,
@@ -2535,8 +2535,8 @@
        12,
        0,
        0,
-       1,
-       57
+       6,
+       67
       ],
       [
        249,
@@ -2577,7 +2577,7 @@
    "team": "District 14 Graz",
    "rank": 2,
    "lastRank": 4,
-   "total": 711,
+   "total": 725,
    "chips": [
     {
      "name": "3xc",
@@ -4750,7 +4750,7 @@
      "gw": 12,
      "finished": false,
      "chip": "bboost",
-     "points": 58,
+     "points": 72,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -4759,8 +4759,8 @@
        1,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        334,
@@ -4775,24 +4775,24 @@
        3,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        112,
        4,
        1,
        0,
-       2,
-       57
+       7,
+       67
       ],
       [
        68,
        5,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        40,
@@ -4847,8 +4847,8 @@
        12,
        1,
        0,
-       1,
-       57
+       6,
+       67
       ],
       [
        87,
@@ -4863,8 +4863,8 @@
        14,
        1,
        0,
-       1,
-       59
+       2,
+       67
       ],
       [
        31,
@@ -4887,2347 +4887,10 @@
       [
        115,
        8,
-       1,
-       0,
-       59,
-       0
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": 3730212,
-   "nick": "Thomas",
-   "avatar": "thomas",
-   "valueNow": 103.4,
-   "bankNow": 1.7,
-   "name": "Thomas Pirker",
-   "team": "1. FC Wadenkrampf",
-   "rank": 3,
-   "lastRank": 3,
-   "total": 708,
-   "chips": [
-    {
-     "name": "3xc",
-     "time": "2026-11-21T10:44:02.123952Z",
-     "event": 11
-    }
-   ],
-   "gws": [
-    {
-     "gw": 1,
-     "points": 52,
-     "gross": 52,
-     "total": 52,
-     "bench": 12,
-     "transfers": 0,
-     "hits": 0,
-     "value": 100,
-     "bank": 0,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 4,
-     "captainBase": 2,
-     "captainGoals": 0,
-     "captainAssists": 0,
-     "benchPlayersPts": 12,
-     "red": 0,
-     "yellow": 1,
-     "goals": 2,
-     "assists": 3,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 3,
-     "cleanSheets": 2,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "João Pedro",
-      "pts": 11
-     },
-     "finLuck": -3.4,
-     "csLuck": -3.2,
-     "gcLuck": -0.5,
-     "lateGain": 5,
-     "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": null,
-     "transfersIn": [],
-     "leagueRank": 9
-    },
-    {
-     "gw": 2,
-     "points": 95,
-     "gross": 95,
-     "total": 147,
-     "bench": 21,
-     "transfers": 1,
-     "hits": 0,
-     "value": 100.2,
-     "bank": 0,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 26,
-     "captainBase": 13,
-     "captainGoals": 2,
-     "captainAssists": 0,
-     "benchPlayersPts": 21,
-     "red": 0,
-     "yellow": 3,
-     "goals": 7,
-     "assists": 5,
-     "ownGoals": 1,
-     "penMiss": 0,
-     "bonus": 13,
-     "cleanSheets": 1,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "B.Fernandes",
-      "pts": 23
-     },
-     "finLuck": 19.8,
-     "csLuck": -2,
-     "gcLuck": -0.1,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": 89,
-     "transfersIn": [
-      {
-       "in": "Lewis-Potter",
-       "out": "Bailey",
-       "inPts": 6,
-       "outPts": 0
-      }
-     ],
-     "leagueRank": 6
-    },
-    {
-     "gw": 3,
-     "points": 46,
-     "gross": 46,
-     "total": 193,
-     "bench": 9,
-     "transfers": 1,
-     "hits": 0,
-     "value": 100.4,
-     "bank": 1,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 18,
-     "captainBase": 9,
-     "captainGoals": 1,
-     "captainAssists": 0,
-     "benchPlayersPts": 9,
-     "red": 0,
-     "yellow": 3,
-     "goals": 2,
-     "assists": 1,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 4,
-     "cleanSheets": 0,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "Haaland",
-      "pts": 9
-     },
-     "finLuck": -8.2,
-     "csLuck": -6.2,
-     "gcLuck": 0.7,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 1,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": 50,
-     "transfersIn": [
-      {
-       "in": "Groß",
-       "out": "Tzolis",
-       "inPts": 1,
-       "outPts": 5
-      }
-     ],
-     "leagueRank": 7
-    },
-    {
-     "gw": 4,
-     "points": 81,
-     "gross": 81,
-     "total": 274,
-     "bench": 31,
-     "transfers": 1,
-     "hits": 0,
-     "value": 100.3,
-     "bank": 0.6,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 18,
-     "captainBase": 9,
-     "captainGoals": 1,
-     "captainAssists": 0,
-     "benchPlayersPts": 31,
-     "red": 0,
-     "yellow": 0,
-     "goals": 3,
-     "assists": 4,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 11,
-     "cleanSheets": 3,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "Groß",
-      "pts": 17
-     },
-     "finLuck": 9.4,
-     "csLuck": 9.1,
-     "gcLuck": 2.1,
-     "lateGain": 3,
-     "lateLoss": 0,
-     "lateInfo": [
-      "+3 Groß 🅰️ 90+4'"
-     ],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": 70,
-     "transfersIn": [
-      {
-       "in": "De Cuyper",
-       "out": "Shaw",
-       "inPts": 11,
-       "outPts": 0
-      }
-     ],
-     "leagueRank": 4
-    },
-    {
-     "gw": 5,
-     "points": 53,
-     "gross": 53,
-     "total": 327,
-     "bench": 10,
-     "transfers": 1,
-     "hits": 0,
-     "value": 100.7,
-     "bank": 1,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 12,
-     "captainBase": 6,
-     "captainGoals": 1,
-     "captainAssists": 0,
-     "benchPlayersPts": 10,
-     "red": 0,
-     "yellow": 3,
-     "goals": 2,
-     "assists": 2,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 4,
-     "cleanSheets": 2,
-     "autoSubs": 1,
-     "autoSubPts": 2,
-     "best": {
-      "name": "Groß",
-      "pts": 14
-     },
-     "finLuck": -4.6,
-     "csLuck": 5.5,
-     "gcLuck": 1.4,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": 52,
-     "transfersIn": [
-      {
-       "in": "Belloumi",
-       "out": "Lewis-Potter",
-       "inPts": 4,
-       "outPts": 3
-      }
-     ],
-     "leagueRank": 3
-    },
-    {
-     "gw": 6,
-     "points": 77,
-     "gross": 77,
-     "total": 404,
-     "bench": 10,
-     "transfers": 1,
-     "hits": 0,
-     "value": 100.7,
-     "bank": 1.1,
-     "chip": null,
-     "captain": "B.Fernandes",
-     "captainPts": 2,
-     "captainBase": 1,
-     "captainGoals": 0,
-     "captainAssists": 0,
-     "benchPlayersPts": 10,
-     "red": 0,
-     "yellow": 2,
-     "goals": 7,
-     "assists": 1,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 8,
-     "cleanSheets": 2,
-     "autoSubs": 1,
-     "autoSubPts": 2,
-     "best": {
-      "name": "De Cuyper",
-      "pts": 15
-     },
-     "finLuck": 22.4,
-     "csLuck": 0.8,
-     "gcLuck": 0.9,
-     "lateGain": 0,
-     "lateLoss": 2,
-     "lateInfo": [
-      "−2 B.Fernandes 🧤 90+2'"
-     ],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": null,
-     "lazyPts": 76,
-     "transfersIn": [
-      {
-       "in": "Rogers",
-       "out": "Mbeumo",
-       "inPts": 9,
-       "outPts": 8
-      }
-     ],
-     "leagueRank": 3
-    },
-    {
-     "gw": 7,
-     "points": 65,
-     "gross": 65,
-     "total": 469,
-     "bench": 8,
-     "transfers": 1,
-     "hits": 0,
-     "value": 101.4,
-     "bank": 0,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 26,
-     "captainBase": 13,
-     "captainGoals": 2,
-     "captainAssists": 0,
-     "benchPlayersPts": 8,
-     "red": 0,
-     "yellow": 4,
-     "goals": 3,
-     "assists": 1,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 6,
-     "cleanSheets": 3,
-     "autoSubs": 1,
-     "autoSubPts": 9,
-     "best": {
-      "name": "Haaland",
-      "pts": 13
-     },
-     "finLuck": 5.9,
-     "csLuck": 6.8,
-     "gcLuck": 1.4,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": [],
-     "lazyPts": 65,
-     "transfersIn": [
-      {
-       "in": "Cherki",
-       "out": "Szoboszlai",
-       "inPts": 0,
-       "outPts": 1
-      }
-     ],
-     "leagueRank": 4
-    },
-    {
-     "gw": 8,
-     "points": 39,
-     "gross": 39,
-     "total": 508,
-     "bench": 17,
-     "transfers": 1,
-     "hits": 0,
-     "value": 102.1,
-     "bank": 5.6,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 16,
-     "captainBase": 8,
-     "captainGoals": 1,
-     "captainAssists": 0,
-     "benchPlayersPts": 17,
-     "red": 0,
-     "yellow": 2,
-     "goals": 2,
-     "assists": 0,
-     "ownGoals": 1,
-     "penMiss": 0,
-     "bonus": 4,
-     "cleanSheets": 0,
-     "autoSubs": 1,
-     "autoSubPts": 2,
-     "best": {
-      "name": "Tavernier",
-      "pts": 10
-     },
-     "finLuck": -1.3,
-     "csLuck": -3.1,
-     "gcLuck": 0,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": [],
-     "lazyPts": 29,
-     "transfersIn": [
-      {
-       "in": "Tavernier",
-       "out": "B.Fernandes",
-       "inPts": 10,
-       "outPts": 0
-      }
-     ],
-     "leagueRank": 4
-    },
-    {
-     "gw": 9,
-     "points": 60,
-     "gross": 64,
-     "total": 568,
-     "bench": 17,
-     "transfers": 2,
-     "hits": 4,
-     "value": 101.8,
-     "bank": 7.3,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 4,
-     "captainBase": 2,
-     "captainGoals": 0,
-     "captainAssists": 0,
-     "benchPlayersPts": 17,
-     "red": 0,
-     "yellow": 2,
-     "goals": 2,
-     "assists": 2,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 10,
-     "cleanSheets": 3,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "Verbruggen",
-      "pts": 11
-     },
-     "finLuck": 2.7,
-     "csLuck": 8.4,
-     "gcLuck": 1.3,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": [],
-     "lazyPts": 51,
-     "transfersIn": [
-      {
-       "in": "Konsa",
-       "out": "Calafiori",
-       "inPts": 10,
-       "outPts": 6
-      },
-      {
-       "in": "N.Jackson",
-       "out": "João Pedro",
-       "inPts": 9,
-       "outPts": 0
-      }
-     ],
-     "leagueRank": 4
-    },
-    {
-     "gw": 10,
-     "points": 53,
-     "gross": 57,
-     "total": 621,
-     "bench": 7,
-     "transfers": 2,
-     "hits": 4,
-     "value": 102.2,
-     "bank": 4.5,
-     "chip": null,
-     "captain": "Haaland",
-     "captainPts": 4,
-     "captainBase": 2,
-     "captainGoals": 0,
-     "captainAssists": 0,
-     "benchPlayersPts": 7,
-     "red": 0,
-     "yellow": 2,
-     "goals": 2,
-     "assists": 1,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 4,
-     "cleanSheets": 3,
-     "autoSubs": 1,
-     "autoSubPts": 2,
-     "best": {
-      "name": "N.Jackson",
-      "pts": 11
-     },
-     "finLuck": -14.9,
-     "csLuck": 3.6,
-     "gcLuck": 0.6,
-     "lateGain": 0,
-     "lateLoss": 0,
-     "lateInfo": [],
-     "lateFor": 0,
-     "lateAgainst": 0,
-     "knocks": [],
-     "injured": [],
-     "lazyPts": 63,
-     "transfersIn": [
-      {
-       "in": "Gabriel",
-       "out": "Konsa",
-       "inPts": 8,
-       "outPts": 8
-      },
-      {
-       "in": "Rice",
-       "out": "Cherki",
-       "inPts": 3,
-       "outPts": 9
-      }
-     ],
-     "leagueRank": 4
-    },
-    {
-     "gw": 11,
-     "points": 45,
-     "gross": 45,
-     "total": 666,
-     "bench": 22,
-     "transfers": 0,
-     "hits": 0,
-     "value": 102.9,
-     "bank": 4.5,
-     "chip": "3xc",
-     "captain": "Haaland",
-     "captainPts": 6,
-     "captainBase": 2,
-     "captainGoals": 0,
-     "captainAssists": 0,
-     "benchPlayersPts": 22,
-     "red": 0,
-     "yellow": 1,
-     "goals": 0,
-     "assists": 3,
-     "ownGoals": 0,
-     "penMiss": 0,
-     "bonus": 3,
-     "cleanSheets": 1,
-     "autoSubs": 0,
-     "autoSubPts": 0,
-     "best": {
-      "name": "Tavernier",
-      "pts": 8
-     },
-     "finLuck": -16.9,
-     "csLuck": 0.2,
-     "gcLuck": -0.2,
-     "lateGain": 3,
-     "lateLoss": 9,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'",
-      "−4 De Cuyper 🧤 90+2'",
-      "−1 Groß 🧤 90+2'",
-      "+3 Belloumi 🅰️ 90+5'"
-     ],
-     "lateFor": 0,
-     "lateAgainst": 2,
-     "knocks": [],
-     "injured": [],
-     "lazyPts": null,
-     "transfersIn": [],
-     "leagueRank": 3
-    }
-   ],
-   "past": [
-    {
-     "season": "2022/23",
-     "points": 2006,
-     "overallRank": 5176525
-    },
-    {
-     "season": "2023/24",
-     "points": 2408,
-     "overallRank": 330109
-    },
-    {
-     "season": "2024/25",
-     "points": 2225,
-     "overallRank": 2494600
-    },
-    {
-     "season": "2025/26",
-     "points": 1998,
-     "overallRank": 4090160
-    }
-   ],
-   "squads": [
-    {
-     "gw": 1,
-     "finished": true,
-     "chip": null,
-     "points": 52,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       8,
        2,
-       1,
        0,
-       9,
-       80
-      ],
-      [
-       423,
-       3,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       2,
-       2,
-       90
-      ],
-      [
-       368,
-       6,
-       1,
-       0,
-       8,
-       90
-      ],
-      [
-       557,
-       7,
-       1,
-       0,
-       6,
-       75
-      ],
-      [
-       427,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       411,
-       9,
-       2,
-       1,
-       2,
-       90
-      ],
-      [
-       165,
-       10,
-       1,
-       0,
-       11,
-       90
-      ],
-      [
-       346,
-       11,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       44,
-       13,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       8,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       2,
-       79
-      ]
-     ],
-     "tr": []
-    },
-    {
-     "gw": 2,
-     "finished": true,
-     "chip": null,
-     "points": 95,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       0,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       11,
-       90
-      ],
-      [
-       423,
-       3,
-       1,
-       0,
-       2,
-       72
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       2,
-       23,
-       90
-      ],
-      [
-       368,
-       6,
-       1,
-       0,
-       4,
-       90
-      ],
-      [
-       557,
-       7,
-       1,
-       0,
-       0,
-       45
-      ],
-      [
-       427,
-       8,
-       1,
-       0,
-       11,
-       90
-      ],
-      [
-       86,
-       9,
-       1,
-       0,
-       6,
-       87
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       13,
-       90
-      ],
-      [
-       165,
-       11,
-       1,
-       0,
-       9,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       1,
-       90
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       8,
-       90
-      ],
-      [
-       305,
-       14,
-       0,
-       0,
-       6,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       6,
-       90
-      ]
-     ],
-     "tr": [
-      [
-       86,
-       44,
-       6,
-       0,
-       87,
-       0
-      ]
-     ]
-    },
-    {
-     "gw": 3,
-     "finished": true,
-     "chip": null,
-     "points": 46,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       2,
-       66
-      ],
-      [
-       423,
-       3,
-       1,
-       0,
-       4,
-       90
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       2,
-       2,
-       90
-      ],
-      [
-       368,
-       6,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       427,
-       8,
-       1,
-       0,
-       8,
-       90
-      ],
-      [
-       86,
-       9,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       9,
-       90
-      ],
-      [
-       165,
-       11,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       6,
-       90
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       1,
-       72
-      ],
-      [
-       305,
-       14,
-       0,
-       0,
-       1,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       1,
-       26
-      ]
-     ],
-     "tr": [
-      [
-       124,
-       557,
-       1,
-       5,
-       90,
-       90
-      ]
-     ]
-    },
-    {
-     "gw": 4,
-     "finished": true,
-     "chip": null,
-     "points": 81,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       8,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       11,
-       90
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       2,
-       2,
-       90
-      ],
-      [
-       368,
-       6,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       17,
-       90
-      ],
-      [
-       427,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       86,
-       9,
-       1,
-       0,
-       1,
-       59
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       9,
-       90
-      ],
-      [
-       165,
-       11,
-       1,
-       0,
-       12,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       7,
-       90
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       10,
-       77
-      ],
-      [
-       305,
-       14,
-       0,
-       0,
-       14,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       0,
-       0
-      ]
-     ],
-     "tr": [
-      [
-       115,
-       423,
-       11,
-       0,
-       90,
-       0
-      ]
-     ]
-    },
-    {
-     "gw": 5,
-     "finished": true,
-     "chip": null,
-     "points": 53,
-     "hits": 0,
-     "subs": [
-      [
-       346,
-       165
-      ]
-     ],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       2,
-       2,
-       90
-      ],
-      [
-       368,
-       6,
-       1,
-       0,
-       2,
-       80
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       14,
-       90
-      ],
-      [
-       427,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       286,
-       9,
-       1,
-       0,
-       4,
-       82
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       6,
-       90
-      ],
-      [
-       346,
-       11,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       165,
-       13,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       7,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       1,
-       11
-      ]
-     ],
-     "tr": [
-      [
-       286,
-       86,
-       4,
-       3,
-       82,
-       80
-      ]
-     ]
-    },
-    {
-     "gw": 6,
-     "finished": true,
-     "chip": null,
-     "points": 77,
-     "hits": 0,
-     "subs": [
-      [
-       346,
-       368
-      ]
-     ],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       9,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       9,
-       81
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       15,
-       67
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       426,
-       5,
-       2,
-       1,
-       1,
-       90
-      ],
-      [
-       124,
-       6,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       40,
-       7,
-       1,
-       0,
-       9,
-       83
-      ],
-      [
-       286,
-       8,
-       1,
-       0,
-       6,
-       26
-      ],
-      [
-       346,
-       9,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       411,
-       10,
-       1,
-       2,
-       6,
-       79
-      ],
-      [
-       165,
-       11,
-       1,
-       0,
-       12,
-       71
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       3,
-       90
-      ],
-      [
-       368,
-       13,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       6,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       1,
-       90
-      ]
-     ],
-     "tr": [
-      [
-       40,
-       427,
-       9,
-       8,
-       83,
-       90
-      ]
-     ]
-    },
-    {
-     "gw": 7,
-     "finished": true,
-     "chip": null,
-     "points": 65,
-     "hits": 0,
-     "subs": [
-      [
-       346,
-       399
-      ]
-     ],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       0,
-       90
-      ],
-      [
-       426,
-       5,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       124,
-       6,
-       1,
-       0,
-       5,
-       70
-      ],
-      [
-       40,
-       7,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       286,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       346,
-       9,
-       1,
-       0,
-       9,
-       90
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       13,
-       90
-      ],
-      [
-       165,
-       11,
-       1,
-       2,
-       2,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       399,
-       13,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       3,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       3,
-       90
-      ]
-     ],
-     "tr": [
-      [
-       399,
-       368,
-       0,
-       1,
-       0,
-       31
-      ]
-     ]
-    },
-    {
-     "gw": 8,
-     "finished": true,
-     "chip": null,
-     "points": 39,
-     "hits": 0,
-     "subs": [
-      [
-       346,
-       165
-      ]
-     ],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       8,
-       2,
-       1,
-       0,
-       1,
-       22
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
        68,
-       5,
-       1,
-       0,
-       10,
-       86
-      ],
-      [
-       399,
-       6,
-       1,
-       0,
-       0,
-       45
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       0,
-       90
-      ],
-      [
-       40,
-       8,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       286,
-       9,
-       1,
-       0,
-       4,
-       85
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       8,
-       90
-      ],
-      [
-       346,
-       11,
-       1,
-       0,
-       2,
-       84
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       9,
-       90
-      ],
-      [
-       165,
-       13,
-       0,
-       2,
-       0,
        0
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       6,
-       90
-      ]
-     ],
-     "tr": [
-      [
-       68,
-       426,
-       10,
-       0,
-       86,
-       0
-      ]
-     ]
-    },
-    {
-     "gw": 9,
-     "finished": true,
-     "chip": null,
-     "points": 64,
-     "hits": 4,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       11,
-       90
-      ],
-      [
-       31,
-       2,
-       1,
-       0,
-       10,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       9,
-       71
-      ],
-      [
-       305,
-       4,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       68,
-       5,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       399,
-       6,
-       1,
-       0,
-       1,
-       35
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       40,
-       8,
-       1,
-       0,
-       9,
-       90
-      ],
-      [
-       286,
-       9,
-       1,
-       0,
-       5,
-       90
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       2,
-       90
-      ],
-      [
-       166,
-       11,
-       1,
-       2,
-       9,
-       90
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       6,
-       90
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       87,
-       14,
-       0,
-       0,
-       8,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       1,
-       74
-      ]
-     ],
-     "tr": [
-      [
-       166,
-       165,
-       9,
-       0,
-       90,
-       0
-      ],
-      [
-       31,
-       8,
-       10,
-       6,
-       90,
-       90
-      ]
-     ]
-    },
-    {
-     "gw": 10,
-     "finished": true,
-     "chip": null,
-     "points": 57,
-     "hits": 4,
-     "subs": [
-      [
-       346,
-       286
-      ]
-     ],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       4,
-       2,
-       1,
-       0,
-       8,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       6,
-       81
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       68,
-       5,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       13,
-       6,
-       1,
-       0,
-       3,
-       62
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       10,
-       90
-      ],
-      [
-       40,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       346,
-       9,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       411,
-       10,
-       2,
-       1,
-       2,
-       90
-      ],
-      [
-       166,
-       11,
-       1,
-       2,
-       11,
-       85
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       2,
-       90
-      ],
-      [
-       286,
-       13,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       305,
-       14,
-       0,
-       0,
-       -1,
-       90
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       6,
-       90
-      ]
-     ],
-     "tr": [
-      [
-       13,
-       399,
-       3,
-       9,
-       62,
-       90
-      ],
-      [
-       4,
-       31,
-       8,
-       8,
-       90,
-       90
-      ]
-     ]
-    },
-    {
-     "gw": 11,
-     "finished": true,
-     "chip": "3xc",
-     "points": 45,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       4,
-       2,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       1,
-       90
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       6,
-       90
-      ],
-      [
-       68,
-       5,
-       1,
-       0,
-       8,
-       90
-      ],
-      [
-       13,
-       6,
-       1,
-       0,
-       3,
-       90
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       4,
-       90
-      ],
-      [
-       40,
-       8,
-       1,
-       0,
-       5,
-       90
-      ],
-      [
-       286,
-       9,
-       1,
-       0,
-       7,
-       90
-      ],
-      [
-       411,
-       10,
-       3,
-       1,
-       2,
-       90
-      ],
-      [
-       166,
-       11,
-       1,
-       2,
-       2,
-       72
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       7,
-       90
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       9,
-       90
-      ],
-      [
-       305,
-       14,
-       0,
-       0,
-       1,
-       82
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       5,
-       90
-      ]
-     ],
-     "tr": []
-    },
-    {
-     "gw": 12,
-     "finished": false,
-     "chip": null,
-     "points": 42,
-     "hits": 0,
-     "subs": [],
-     "picks": [
-      [
-       109,
-       1,
-       1,
-       0,
-       1,
-       59
-      ],
-      [
-       4,
-       2,
-       1,
-       0,
-       0,
-       0
-      ],
-      [
-       115,
-       3,
-       1,
-       0,
-       1,
-       59
-      ],
-      [
-       87,
-       4,
-       1,
-       0,
-       14,
-       90
-      ],
-      [
-       68,
-       5,
-       1,
-       0,
-       9,
-       58
-      ],
-      [
-       13,
-       6,
-       1,
-       0,
-       0,
-       0
-      ],
-      [
-       124,
-       7,
-       1,
-       0,
-       1,
-       59
-      ],
-      [
-       40,
-       8,
-       1,
-       0,
-       2,
-       90
-      ],
-      [
-       368,
-       9,
-       1,
-       0,
-       10,
-       90
-      ],
-      [
-       411,
-       10,
-       1,
-       2,
-       0,
-       0
-      ],
-      [
-       166,
-       11,
-       2,
-       1,
-       2,
-       82
-      ],
-      [
-       496,
-       12,
-       0,
-       0,
-       1,
-       57
-      ],
-      [
-       346,
-       13,
-       0,
-       0,
-       7,
-       76
-      ],
-      [
-       112,
-       14,
-       0,
-       0,
-       2,
-       57
-      ],
-      [
-       534,
-       15,
-       0,
-       0,
-       1,
-       57
-      ]
-     ],
-     "tr": [
-      [
-       368,
-       286,
-       10,
-       1,
-       90,
-       58
-      ],
-      [
-       112,
-       305,
-       2,
-       9,
-       57,
-       90
       ]
      ]
     }
@@ -7241,9 +4904,9 @@
    "bankNow": 0.3,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
-   "rank": 4,
+   "rank": 3,
    "lastRank": 2,
-   "total": 707,
+   "total": 715,
    "chips": [
     {
      "name": "3xc",
@@ -9482,7 +7145,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 27,
+     "points": 35,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -9491,16 +7154,16 @@
        1,
        1,
        0,
-       1,
-       57
+       6,
+       67
       ],
       [
        115,
        2,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        4,
@@ -9539,16 +7202,16 @@
        7,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        68,
        8,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        166,
@@ -9603,8 +7266,8 @@
        15,
        0,
        0,
-       1,
-       58
+       6,
+       67
       ]
      ],
      "tr": [
@@ -9621,6 +7284,2343 @@
    ]
   },
   {
+   "id": 3730212,
+   "nick": "Thomas",
+   "avatar": "thomas",
+   "valueNow": 103.4,
+   "bankNow": 1.7,
+   "name": "Thomas Pirker",
+   "team": "1. FC Wadenkrampf",
+   "rank": 4,
+   "lastRank": 3,
+   "total": 712,
+   "chips": [
+    {
+     "name": "3xc",
+     "time": "2026-11-21T10:44:02.123952Z",
+     "event": 11
+    }
+   ],
+   "gws": [
+    {
+     "gw": 1,
+     "points": 52,
+     "gross": 52,
+     "total": 52,
+     "bench": 12,
+     "transfers": 0,
+     "hits": 0,
+     "value": 100,
+     "bank": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 12,
+     "red": 0,
+     "yellow": 1,
+     "goals": 2,
+     "assists": 3,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 3,
+     "cleanSheets": 2,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "João Pedro",
+      "pts": 11
+     },
+     "finLuck": -3.4,
+     "csLuck": -3.2,
+     "gcLuck": -0.5,
+     "lateGain": 5,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+5 Szoboszlai ⚽ 90+9'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": null,
+     "transfersIn": [],
+     "leagueRank": 9
+    },
+    {
+     "gw": 2,
+     "points": 95,
+     "gross": 95,
+     "total": 147,
+     "bench": 21,
+     "transfers": 1,
+     "hits": 0,
+     "value": 100.2,
+     "bank": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 26,
+     "captainBase": 13,
+     "captainGoals": 2,
+     "captainAssists": 0,
+     "benchPlayersPts": 21,
+     "red": 0,
+     "yellow": 3,
+     "goals": 7,
+     "assists": 5,
+     "ownGoals": 1,
+     "penMiss": 0,
+     "bonus": 13,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "B.Fernandes",
+      "pts": 23
+     },
+     "finLuck": 19.8,
+     "csLuck": -2,
+     "gcLuck": -0.1,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": 89,
+     "transfersIn": [
+      {
+       "in": "Lewis-Potter",
+       "out": "Bailey",
+       "inPts": 6,
+       "outPts": 0
+      }
+     ],
+     "leagueRank": 6
+    },
+    {
+     "gw": 3,
+     "points": 46,
+     "gross": 46,
+     "total": 193,
+     "bench": 9,
+     "transfers": 1,
+     "hits": 0,
+     "value": 100.4,
+     "bank": 1,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 18,
+     "captainBase": 9,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 9,
+     "red": 0,
+     "yellow": 3,
+     "goals": 2,
+     "assists": 1,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 4,
+     "cleanSheets": 0,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "finLuck": -8.2,
+     "csLuck": -6.2,
+     "gcLuck": 0.7,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 1,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": 50,
+     "transfersIn": [
+      {
+       "in": "Groß",
+       "out": "Tzolis",
+       "inPts": 1,
+       "outPts": 5
+      }
+     ],
+     "leagueRank": 7
+    },
+    {
+     "gw": 4,
+     "points": 81,
+     "gross": 81,
+     "total": 274,
+     "bench": 31,
+     "transfers": 1,
+     "hits": 0,
+     "value": 100.3,
+     "bank": 0.6,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 18,
+     "captainBase": 9,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 31,
+     "red": 0,
+     "yellow": 0,
+     "goals": 3,
+     "assists": 4,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 11,
+     "cleanSheets": 3,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Groß",
+      "pts": 17
+     },
+     "finLuck": 9.4,
+     "csLuck": 9.1,
+     "gcLuck": 2.1,
+     "lateGain": 3,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+3 Groß 🅰️ 90+4'"
+     ],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": 70,
+     "transfersIn": [
+      {
+       "in": "De Cuyper",
+       "out": "Shaw",
+       "inPts": 11,
+       "outPts": 0
+      }
+     ],
+     "leagueRank": 4
+    },
+    {
+     "gw": 5,
+     "points": 53,
+     "gross": 53,
+     "total": 327,
+     "bench": 10,
+     "transfers": 1,
+     "hits": 0,
+     "value": 100.7,
+     "bank": 1,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 12,
+     "captainBase": 6,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 10,
+     "red": 0,
+     "yellow": 3,
+     "goals": 2,
+     "assists": 2,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 4,
+     "cleanSheets": 2,
+     "autoSubs": 1,
+     "autoSubPts": 2,
+     "best": {
+      "name": "Groß",
+      "pts": 14
+     },
+     "finLuck": -4.6,
+     "csLuck": 5.5,
+     "gcLuck": 1.4,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": 52,
+     "transfersIn": [
+      {
+       "in": "Belloumi",
+       "out": "Lewis-Potter",
+       "inPts": 4,
+       "outPts": 3
+      }
+     ],
+     "leagueRank": 3
+    },
+    {
+     "gw": 6,
+     "points": 77,
+     "gross": 77,
+     "total": 404,
+     "bench": 10,
+     "transfers": 1,
+     "hits": 0,
+     "value": 100.7,
+     "bank": 1.1,
+     "chip": null,
+     "captain": "B.Fernandes",
+     "captainPts": 2,
+     "captainBase": 1,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 10,
+     "red": 0,
+     "yellow": 2,
+     "goals": 7,
+     "assists": 1,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 8,
+     "cleanSheets": 2,
+     "autoSubs": 1,
+     "autoSubPts": 2,
+     "best": {
+      "name": "De Cuyper",
+      "pts": 15
+     },
+     "finLuck": 22.4,
+     "csLuck": 0.8,
+     "gcLuck": 0.9,
+     "lateGain": 0,
+     "lateLoss": 2,
+     "lateInfo": [
+      "−2 B.Fernandes 🧤 90+2'"
+     ],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": null,
+     "lazyPts": 76,
+     "transfersIn": [
+      {
+       "in": "Rogers",
+       "out": "Mbeumo",
+       "inPts": 9,
+       "outPts": 8
+      }
+     ],
+     "leagueRank": 3
+    },
+    {
+     "gw": 7,
+     "points": 65,
+     "gross": 65,
+     "total": 469,
+     "bench": 8,
+     "transfers": 1,
+     "hits": 0,
+     "value": 101.4,
+     "bank": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 26,
+     "captainBase": 13,
+     "captainGoals": 2,
+     "captainAssists": 0,
+     "benchPlayersPts": 8,
+     "red": 0,
+     "yellow": 4,
+     "goals": 3,
+     "assists": 1,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 6,
+     "cleanSheets": 3,
+     "autoSubs": 1,
+     "autoSubPts": 9,
+     "best": {
+      "name": "Haaland",
+      "pts": 13
+     },
+     "finLuck": 5.9,
+     "csLuck": 6.8,
+     "gcLuck": 1.4,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 65,
+     "transfersIn": [
+      {
+       "in": "Cherki",
+       "out": "Szoboszlai",
+       "inPts": 0,
+       "outPts": 1
+      }
+     ],
+     "leagueRank": 4
+    },
+    {
+     "gw": 8,
+     "points": 39,
+     "gross": 39,
+     "total": 508,
+     "bench": 17,
+     "transfers": 1,
+     "hits": 0,
+     "value": 102.1,
+     "bank": 5.6,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 16,
+     "captainBase": 8,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 17,
+     "red": 0,
+     "yellow": 2,
+     "goals": 2,
+     "assists": 0,
+     "ownGoals": 1,
+     "penMiss": 0,
+     "bonus": 4,
+     "cleanSheets": 0,
+     "autoSubs": 1,
+     "autoSubPts": 2,
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "finLuck": -1.3,
+     "csLuck": -3.1,
+     "gcLuck": 0,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 29,
+     "transfersIn": [
+      {
+       "in": "Tavernier",
+       "out": "B.Fernandes",
+       "inPts": 10,
+       "outPts": 0
+      }
+     ],
+     "leagueRank": 4
+    },
+    {
+     "gw": 9,
+     "points": 60,
+     "gross": 64,
+     "total": 568,
+     "bench": 17,
+     "transfers": 2,
+     "hits": 4,
+     "value": 101.8,
+     "bank": 7.3,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 17,
+     "red": 0,
+     "yellow": 2,
+     "goals": 2,
+     "assists": 2,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 10,
+     "cleanSheets": 3,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Verbruggen",
+      "pts": 11
+     },
+     "finLuck": 2.7,
+     "csLuck": 8.4,
+     "gcLuck": 1.3,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 51,
+     "transfersIn": [
+      {
+       "in": "Konsa",
+       "out": "Calafiori",
+       "inPts": 10,
+       "outPts": 6
+      },
+      {
+       "in": "N.Jackson",
+       "out": "João Pedro",
+       "inPts": 9,
+       "outPts": 0
+      }
+     ],
+     "leagueRank": 4
+    },
+    {
+     "gw": 10,
+     "points": 53,
+     "gross": 57,
+     "total": 621,
+     "bench": 7,
+     "transfers": 2,
+     "hits": 4,
+     "value": 102.2,
+     "bank": 4.5,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 7,
+     "red": 0,
+     "yellow": 2,
+     "goals": 2,
+     "assists": 1,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 4,
+     "cleanSheets": 3,
+     "autoSubs": 1,
+     "autoSubPts": 2,
+     "best": {
+      "name": "N.Jackson",
+      "pts": 11
+     },
+     "finLuck": -14.9,
+     "csLuck": 3.6,
+     "gcLuck": 0.6,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 63,
+     "transfersIn": [
+      {
+       "in": "Gabriel",
+       "out": "Konsa",
+       "inPts": 8,
+       "outPts": 8
+      },
+      {
+       "in": "Rice",
+       "out": "Cherki",
+       "inPts": 3,
+       "outPts": 9
+      }
+     ],
+     "leagueRank": 4
+    },
+    {
+     "gw": 11,
+     "points": 45,
+     "gross": 45,
+     "total": 666,
+     "bench": 22,
+     "transfers": 0,
+     "hits": 0,
+     "value": 102.9,
+     "bank": 4.5,
+     "chip": "3xc",
+     "captain": "Haaland",
+     "captainPts": 6,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 22,
+     "red": 0,
+     "yellow": 1,
+     "goals": 0,
+     "assists": 3,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 3,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Tavernier",
+      "pts": 8
+     },
+     "finLuck": -16.9,
+     "csLuck": 0.2,
+     "gcLuck": -0.2,
+     "lateGain": 3,
+     "lateLoss": 9,
+     "lateInfo": [
+      "−4 Verbruggen 🧤 90+2'",
+      "−4 De Cuyper 🧤 90+2'",
+      "−1 Groß 🧤 90+2'",
+      "+3 Belloumi 🅰️ 90+5'"
+     ],
+     "lateFor": 0,
+     "lateAgainst": 2,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": null,
+     "transfersIn": [],
+     "leagueRank": 3
+    }
+   ],
+   "past": [
+    {
+     "season": "2022/23",
+     "points": 2006,
+     "overallRank": 5176525
+    },
+    {
+     "season": "2023/24",
+     "points": 2408,
+     "overallRank": 330109
+    },
+    {
+     "season": "2024/25",
+     "points": 2225,
+     "overallRank": 2494600
+    },
+    {
+     "season": "2025/26",
+     "points": 1998,
+     "overallRank": 4090160
+    }
+   ],
+   "squads": [
+    {
+     "gw": 1,
+     "finished": true,
+     "chip": null,
+     "points": 52,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       9,
+       80
+      ],
+      [
+       423,
+       3,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       2,
+       2,
+       90
+      ],
+      [
+       368,
+       6,
+       1,
+       0,
+       8,
+       90
+      ],
+      [
+       557,
+       7,
+       1,
+       0,
+       6,
+       75
+      ],
+      [
+       427,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       411,
+       9,
+       2,
+       1,
+       2,
+       90
+      ],
+      [
+       165,
+       10,
+       1,
+       0,
+       11,
+       90
+      ],
+      [
+       346,
+       11,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       44,
+       13,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       8,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       2,
+       79
+      ]
+     ],
+     "tr": []
+    },
+    {
+     "gw": 2,
+     "finished": true,
+     "chip": null,
+     "points": 95,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       0,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       11,
+       90
+      ],
+      [
+       423,
+       3,
+       1,
+       0,
+       2,
+       72
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       2,
+       23,
+       90
+      ],
+      [
+       368,
+       6,
+       1,
+       0,
+       4,
+       90
+      ],
+      [
+       557,
+       7,
+       1,
+       0,
+       0,
+       45
+      ],
+      [
+       427,
+       8,
+       1,
+       0,
+       11,
+       90
+      ],
+      [
+       86,
+       9,
+       1,
+       0,
+       6,
+       87
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       13,
+       90
+      ],
+      [
+       165,
+       11,
+       1,
+       0,
+       9,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       1,
+       90
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       8,
+       90
+      ],
+      [
+       305,
+       14,
+       0,
+       0,
+       6,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       6,
+       90
+      ]
+     ],
+     "tr": [
+      [
+       86,
+       44,
+       6,
+       0,
+       87,
+       0
+      ]
+     ]
+    },
+    {
+     "gw": 3,
+     "finished": true,
+     "chip": null,
+     "points": 46,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       2,
+       66
+      ],
+      [
+       423,
+       3,
+       1,
+       0,
+       4,
+       90
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       2,
+       2,
+       90
+      ],
+      [
+       368,
+       6,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       427,
+       8,
+       1,
+       0,
+       8,
+       90
+      ],
+      [
+       86,
+       9,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       9,
+       90
+      ],
+      [
+       165,
+       11,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       6,
+       90
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       1,
+       72
+      ],
+      [
+       305,
+       14,
+       0,
+       0,
+       1,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       1,
+       26
+      ]
+     ],
+     "tr": [
+      [
+       124,
+       557,
+       1,
+       5,
+       90,
+       90
+      ]
+     ]
+    },
+    {
+     "gw": 4,
+     "finished": true,
+     "chip": null,
+     "points": 81,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       8,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       11,
+       90
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       2,
+       2,
+       90
+      ],
+      [
+       368,
+       6,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       17,
+       90
+      ],
+      [
+       427,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       86,
+       9,
+       1,
+       0,
+       1,
+       59
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       9,
+       90
+      ],
+      [
+       165,
+       11,
+       1,
+       0,
+       12,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       7,
+       90
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       10,
+       77
+      ],
+      [
+       305,
+       14,
+       0,
+       0,
+       14,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "tr": [
+      [
+       115,
+       423,
+       11,
+       0,
+       90,
+       0
+      ]
+     ]
+    },
+    {
+     "gw": 5,
+     "finished": true,
+     "chip": null,
+     "points": 53,
+     "hits": 0,
+     "subs": [
+      [
+       346,
+       165
+      ]
+     ],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       2,
+       2,
+       90
+      ],
+      [
+       368,
+       6,
+       1,
+       0,
+       2,
+       80
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       14,
+       90
+      ],
+      [
+       427,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       286,
+       9,
+       1,
+       0,
+       4,
+       82
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       6,
+       90
+      ],
+      [
+       346,
+       11,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       165,
+       13,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       7,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       1,
+       11
+      ]
+     ],
+     "tr": [
+      [
+       286,
+       86,
+       4,
+       3,
+       82,
+       80
+      ]
+     ]
+    },
+    {
+     "gw": 6,
+     "finished": true,
+     "chip": null,
+     "points": 77,
+     "hits": 0,
+     "subs": [
+      [
+       346,
+       368
+      ]
+     ],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       9,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       9,
+       81
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       15,
+       67
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       426,
+       5,
+       2,
+       1,
+       1,
+       90
+      ],
+      [
+       124,
+       6,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       40,
+       7,
+       1,
+       0,
+       9,
+       83
+      ],
+      [
+       286,
+       8,
+       1,
+       0,
+       6,
+       26
+      ],
+      [
+       346,
+       9,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       411,
+       10,
+       1,
+       2,
+       6,
+       79
+      ],
+      [
+       165,
+       11,
+       1,
+       0,
+       12,
+       71
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       3,
+       90
+      ],
+      [
+       368,
+       13,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       6,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       1,
+       90
+      ]
+     ],
+     "tr": [
+      [
+       40,
+       427,
+       9,
+       8,
+       83,
+       90
+      ]
+     ]
+    },
+    {
+     "gw": 7,
+     "finished": true,
+     "chip": null,
+     "points": 65,
+     "hits": 0,
+     "subs": [
+      [
+       346,
+       399
+      ]
+     ],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       0,
+       90
+      ],
+      [
+       426,
+       5,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       124,
+       6,
+       1,
+       0,
+       5,
+       70
+      ],
+      [
+       40,
+       7,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       286,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       346,
+       9,
+       1,
+       0,
+       9,
+       90
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       13,
+       90
+      ],
+      [
+       165,
+       11,
+       1,
+       2,
+       2,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       399,
+       13,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       3,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       3,
+       90
+      ]
+     ],
+     "tr": [
+      [
+       399,
+       368,
+       0,
+       1,
+       0,
+       31
+      ]
+     ]
+    },
+    {
+     "gw": 8,
+     "finished": true,
+     "chip": null,
+     "points": 39,
+     "hits": 0,
+     "subs": [
+      [
+       346,
+       165
+      ]
+     ],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       8,
+       2,
+       1,
+       0,
+       1,
+       22
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       68,
+       5,
+       1,
+       0,
+       10,
+       86
+      ],
+      [
+       399,
+       6,
+       1,
+       0,
+       0,
+       45
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       0,
+       90
+      ],
+      [
+       40,
+       8,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       286,
+       9,
+       1,
+       0,
+       4,
+       85
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       8,
+       90
+      ],
+      [
+       346,
+       11,
+       1,
+       0,
+       2,
+       84
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       9,
+       90
+      ],
+      [
+       165,
+       13,
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       6,
+       90
+      ]
+     ],
+     "tr": [
+      [
+       68,
+       426,
+       10,
+       0,
+       86,
+       0
+      ]
+     ]
+    },
+    {
+     "gw": 9,
+     "finished": true,
+     "chip": null,
+     "points": 64,
+     "hits": 4,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       11,
+       90
+      ],
+      [
+       31,
+       2,
+       1,
+       0,
+       10,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       9,
+       71
+      ],
+      [
+       305,
+       4,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       68,
+       5,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       399,
+       6,
+       1,
+       0,
+       1,
+       35
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       40,
+       8,
+       1,
+       0,
+       9,
+       90
+      ],
+      [
+       286,
+       9,
+       1,
+       0,
+       5,
+       90
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       2,
+       90
+      ],
+      [
+       166,
+       11,
+       1,
+       2,
+       9,
+       90
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       6,
+       90
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       87,
+       14,
+       0,
+       0,
+       8,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       1,
+       74
+      ]
+     ],
+     "tr": [
+      [
+       166,
+       165,
+       9,
+       0,
+       90,
+       0
+      ],
+      [
+       31,
+       8,
+       10,
+       6,
+       90,
+       90
+      ]
+     ]
+    },
+    {
+     "gw": 10,
+     "finished": true,
+     "chip": null,
+     "points": 57,
+     "hits": 4,
+     "subs": [
+      [
+       346,
+       286
+      ]
+     ],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       4,
+       2,
+       1,
+       0,
+       8,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       6,
+       81
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       68,
+       5,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       13,
+       6,
+       1,
+       0,
+       3,
+       62
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       10,
+       90
+      ],
+      [
+       40,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       346,
+       9,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       411,
+       10,
+       2,
+       1,
+       2,
+       90
+      ],
+      [
+       166,
+       11,
+       1,
+       2,
+       11,
+       85
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       2,
+       90
+      ],
+      [
+       286,
+       13,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       305,
+       14,
+       0,
+       0,
+       -1,
+       90
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       6,
+       90
+      ]
+     ],
+     "tr": [
+      [
+       13,
+       399,
+       3,
+       9,
+       62,
+       90
+      ],
+      [
+       4,
+       31,
+       8,
+       8,
+       90,
+       90
+      ]
+     ]
+    },
+    {
+     "gw": 11,
+     "finished": true,
+     "chip": "3xc",
+     "points": 45,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       4,
+       2,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       1,
+       90
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       6,
+       90
+      ],
+      [
+       68,
+       5,
+       1,
+       0,
+       8,
+       90
+      ],
+      [
+       13,
+       6,
+       1,
+       0,
+       3,
+       90
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       4,
+       90
+      ],
+      [
+       40,
+       8,
+       1,
+       0,
+       5,
+       90
+      ],
+      [
+       286,
+       9,
+       1,
+       0,
+       7,
+       90
+      ],
+      [
+       411,
+       10,
+       3,
+       1,
+       2,
+       90
+      ],
+      [
+       166,
+       11,
+       1,
+       2,
+       2,
+       72
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       7,
+       90
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       9,
+       90
+      ],
+      [
+       305,
+       14,
+       0,
+       0,
+       1,
+       82
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       5,
+       90
+      ]
+     ],
+     "tr": []
+    },
+    {
+     "gw": 12,
+     "finished": false,
+     "chip": null,
+     "points": 46,
+     "hits": 0,
+     "subs": [],
+     "picks": [
+      [
+       109,
+       1,
+       1,
+       0,
+       2,
+       68
+      ],
+      [
+       4,
+       2,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       115,
+       3,
+       1,
+       0,
+       2,
+       68
+      ],
+      [
+       87,
+       4,
+       1,
+       0,
+       14,
+       90
+      ],
+      [
+       68,
+       5,
+       1,
+       0,
+       10,
+       66
+      ],
+      [
+       13,
+       6,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       124,
+       7,
+       1,
+       0,
+       2,
+       68
+      ],
+      [
+       40,
+       8,
+       1,
+       0,
+       2,
+       90
+      ],
+      [
+       368,
+       9,
+       1,
+       0,
+       10,
+       90
+      ],
+      [
+       411,
+       10,
+       1,
+       2,
+       0,
+       0
+      ],
+      [
+       166,
+       11,
+       2,
+       1,
+       2,
+       82
+      ],
+      [
+       496,
+       12,
+       0,
+       0,
+       6,
+       67
+      ],
+      [
+       346,
+       13,
+       0,
+       0,
+       7,
+       76
+      ],
+      [
+       112,
+       14,
+       0,
+       0,
+       7,
+       67
+      ],
+      [
+       534,
+       15,
+       0,
+       0,
+       1,
+       67
+      ]
+     ],
+     "tr": [
+      [
+       368,
+       286,
+       10,
+       3,
+       90,
+       67
+      ],
+      [
+       112,
+       305,
+       7,
+       9,
+       67,
+       90
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": 2776955,
    "nick": "Max",
    "avatar": "max",
@@ -9630,7 +9630,7 @@
    "team": "The Unbreakables",
    "rank": 5,
    "lastRank": 5,
-   "total": 683,
+   "total": 690,
    "chips": [
     {
      "name": "3xc",
@@ -11986,7 +11986,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 29,
+     "points": 36,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -11995,8 +11995,8 @@
        1,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        31,
@@ -12011,16 +12011,16 @@
        3,
        1,
        0,
-       2,
-       57
+       7,
+       67
       ],
       [
        115,
        4,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        156,
@@ -12083,8 +12083,8 @@
        12,
        0,
        0,
-       1,
-       58
+       2,
+       66
       ],
       [
        53,
@@ -12108,16 +12108,16 @@
        0,
        0,
        1,
-       57
+       67
       ]
      ],
      "tr": [
       [
        112,
        391,
-       2,
+       7,
        0,
-       57,
+       67,
        0
       ]
      ]
@@ -12134,7 +12134,7 @@
    "team": "FC Scheisshaus",
    "rank": 6,
    "lastRank": 6,
-   "total": 679,
+   "total": 686,
    "chips": [
     {
      "name": "wildcard",
@@ -14637,7 +14637,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 36,
+     "points": 44,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -14646,24 +14646,24 @@
        1,
        1,
        0,
-       1,
-       57
+       6,
+       67
       ],
       [
        115,
        2,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        61,
        3,
        1,
        0,
-       1,
-       58
+       2,
+       66
       ],
       [
        8,
@@ -14686,8 +14686,8 @@
        6,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        40,
@@ -14734,16 +14734,16 @@
        12,
        0,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        512,
        13,
        0,
        0,
-       1,
-       57
+       3,
+       67
       ],
       [
        593,
@@ -14793,7 +14793,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 9,
-   "total": 658,
+   "total": 662,
    "chips": [
     {
      "name": "freehit",
@@ -16976,7 +16976,7 @@
      "gw": 12,
      "finished": false,
      "chip": "freehit",
-     "points": 46,
+     "points": 50,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -16993,8 +16993,8 @@
        2,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        499,
@@ -17017,8 +17017,8 @@
        5,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        426,
@@ -17041,8 +17041,8 @@
        8,
        1,
        0,
-       1,
-       57
+       3,
+       67
       ],
       [
        166,
@@ -17081,8 +17081,8 @@
        13,
        0,
        0,
-       1,
-       59
+       2,
+       67
       ],
       [
        175,
@@ -17106,16 +17106,16 @@
        385,
        109,
        7,
-       1,
+       2,
        90,
-       59
+       68
       ],
       [
        115,
        8,
-       1,
+       2,
        0,
-       59,
+       68,
        0
       ],
       [
@@ -17130,9 +17130,9 @@
        426,
        67,
        4,
-       1,
+       2,
        90,
-       58
+       66
       ],
       [
        427,
@@ -17140,7 +17140,7 @@
        1,
        9,
        45,
-       59
+       68
       ],
       [
        379,
@@ -17153,10 +17153,10 @@
       [
        79,
        401,
-       6,
-       1,
-       58,
-       57
+       7,
+       2,
+       66,
+       67
       ],
       [
        346,
@@ -17169,18 +17169,18 @@
       [
        68,
        427,
-       9,
+       10,
        1,
-       58,
+       66,
        45
       ],
       [
        166,
        79,
        2,
-       6,
+       7,
        82,
-       58
+       66
       ]
      ]
     }
@@ -17196,7 +17196,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 8,
    "lastRank": 7,
-   "total": 655,
+   "total": 659,
    "chips": [
     {
      "name": "wildcard",
@@ -19812,7 +19812,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 31,
+     "points": 35,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -19821,8 +19821,8 @@
        1,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        8,
@@ -19853,8 +19853,8 @@
        5,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        13,
@@ -19877,8 +19877,8 @@
        8,
        1,
        0,
-       9,
-       58
+       10,
+       66
       ],
       [
        40,
@@ -19901,16 +19901,16 @@
        11,
        1,
        2,
-       6,
-       58
+       7,
+       66
       ],
       [
        250,
        12,
        0,
        0,
-       1,
-       58
+       2,
+       66
       ],
       [
        411,
@@ -19960,7 +19960,7 @@
    "team": "CL1",
    "rank": 9,
    "lastRank": 8,
-   "total": 649,
+   "total": 651,
    "chips": [
     {
      "name": "wildcard",
@@ -22671,7 +22671,7 @@
      "gw": 12,
      "finished": false,
      "chip": "bboost",
-     "points": 47,
+     "points": 49,
      "hits": 16,
      "subs": [],
      "picks": [
@@ -22768,8 +22768,8 @@
        12,
        1,
        0,
-       1,
-       58
+       2,
+       66
       ],
       [
        45,
@@ -22792,8 +22792,8 @@
        15,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ]
      ],
      "tr": [
@@ -22801,9 +22801,9 @@
        346,
        138,
        7,
-       0,
+       1,
        76,
-       0
+       1
       ],
       [
        332,
@@ -22817,9 +22817,9 @@
        368,
        290,
        10,
-       5,
+       6,
        90,
-       58
+       67
       ],
       [
        426,
@@ -22851,7 +22851,7 @@
    "team": "Patrick's Team",
    "rank": 10,
    "lastRank": 10,
-   "total": 638,
+   "total": 646,
    "chips": [
     {
      "name": "wildcard",
@@ -25145,7 +25145,7 @@
      "gw": 12,
      "finished": false,
      "chip": null,
-     "points": 36,
+     "points": 44,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -25170,8 +25170,8 @@
        3,
        1,
        0,
-       2,
-       57
+       7,
+       67
       ],
       [
        31,
@@ -25186,8 +25186,8 @@
        5,
        1,
        0,
-       1,
-       59
+       2,
+       68
       ],
       [
        40,
@@ -25202,8 +25202,8 @@
        7,
        1,
        2,
-       9,
-       58
+       10,
+       66
       ],
       [
        154,
@@ -25218,8 +25218,8 @@
        9,
        1,
        0,
-       6,
-       58
+       7,
+       66
       ],
       [
        166,
@@ -25258,25 +25258,25 @@
        14,
        0,
        0,
-       1,
-       58
+       3,
+       67
       ],
       [
        449,
        15,
        0,
        0,
-       1,
-       59
+       8,
+       68
       ]
      ],
      "tr": [
       [
        112,
        391,
-       2,
+       7,
        0,
-       57,
+       67,
        0
       ],
       [
@@ -26118,24 +26118,24 @@
    4.8
   ],
   "57": [
-   3.8,
-   3.8
+   4,
+   4
   ],
   "61": [
-   3.8,
-   3.8
+   4,
+   4
   ],
   "67": [
-   2.2,
-   2.2
+   2.5,
+   2.5
   ],
   "68": [
-   5.8,
-   5.8
+   6,
+   6
   ],
   "79": [
-   7.5,
-   7.5
+   7.8,
+   7.8
   ],
   "86": [
    5.8,
@@ -26162,28 +26162,28 @@
    0.8
   ],
   "109": [
-   5,
-   5
+   5.2,
+   5.2
   ],
   "112": [
-   6.8,
-   6.8
+   8,
+   8
   ],
   "113": [
-   0.2,
-   0.2
+   0.5,
+   0.5
   ],
   "115": [
-   4.2,
-   4.2
+   4.5,
+   4.5
   ],
   "124": [
-   4.2,
-   4.2
+   4.5,
+   4.5
   ],
   "127": [
-   4,
-   4
+   4.2,
+   4.2
   ],
   "138": [
    1.2,
@@ -26234,28 +26234,28 @@
    0.2
   ],
   "198": [
-   1.8,
-   1.8
+   2,
+   2
   ],
   "200": [
    0,
    0
   ],
   "202": [
-   1.8,
-   1.8
+   2,
+   2
   ],
   "204": [
-   1.2,
-   1.2
+   1.5,
+   1.5
   ],
   "211": [
    0,
    0
   ],
   "214": [
-   1.8,
-   1.8
+   2,
+   2
   ],
   "231": [
    1.2,
@@ -26278,8 +26278,8 @@
    7.2
   ],
   "250": [
-   2,
-   2
+   2.2,
+   2.2
   ],
   "259": [
    1,
@@ -26294,20 +26294,20 @@
    3
   ],
   "277": [
-   1,
-   1
+   2.2,
+   2.2
   ],
   "279": [
+   5.2,
+   5.2
+  ],
+  "286": [
    3.8,
    3.8
   ],
-  "286": [
+  "290": [
    3.2,
    3.2
-  ],
-  "290": [
-   3,
-   3
   ],
   "304": [
    2,
@@ -26406,8 +26406,8 @@
    2.8
   ],
   "401": [
-   1.5,
-   1.5
+   1.8,
+   1.8
   ],
   "411": [
    1.5,
@@ -26442,24 +26442,24 @@
    2.2
   ],
   "445": [
-   2.5,
-   2.5
+   3.8,
+   3.8
   ],
   "449": [
-   1.5,
-   2
+   2.8,
+   3.8
   ],
   "453": [
    5,
    5
   ],
   "454": [
-   1,
-   1
+   1.5,
+   1.5
   ],
   "455": [
-   1.2,
-   1.2
+   1.8,
+   1.8
   ],
   "464": [
    1,
@@ -26478,8 +26478,8 @@
    1.8
   ],
   "496": [
-   4,
-   4
+   5.2,
+   5.2
   ],
   "497": [
    0,
@@ -26490,32 +26490,32 @@
    4.2
   ],
   "502": [
-   4.2,
-   4.2
+   5.8,
+   5.8
   ],
   "503": [
-   1.8,
-   1.8
+   3,
+   3
   ],
   "504": [
    4.8,
    4.8
   ],
   "512": [
+   3.5,
+   3.5
+  ],
+  "526": [
    3,
    3
   ],
-  "526": [
-   2.8,
-   2.8
-  ],
   "533": [
-   4.5,
-   4.5
+   4.8,
+   4.8
   ],
   "534": [
-   3.2,
-   3.2
+   3.5,
+   3.5
   ],
   "544": [
    0,
@@ -26538,8 +26538,8 @@
    1.5
   ],
   "572": [
-   4.5,
-   4.5
+   6.2,
+   6.2
   ],
   "579": [
    4.5,
