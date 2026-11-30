@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T14:01:25.464Z",
+ "updated": "2026-11-30T15:01:15.052Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
  },
  "lastGW": 12,
- "provisionalGW": 12,
+ "provisionalGW": null,
  "next": {
   "gw": 13,
   "deadline": "2026-12-01T18:30:00Z",
