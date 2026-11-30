@@ -185,7 +185,7 @@
 
     // Saisonverlauf (antippen = diese Gameweek zeigen)
     const hist = [...m.gws].reverse().map(x => `<tr data-gw="${x.gw}" class="${x.gw === s.gw ? 'on' : ''}">
-      <td>${x.gw}</td><td class="num">${gwp(x)}</td><td class="num">${x.leagueRank != null ? x.leagueRank + '.' : '–'}</td><td>${esc(x.captain || '–')}</td><td>${x.chip ? chipName[x.chip] || x.chip : ''}</td><td class="num">${x.transfers}${x.hits ? ` (−${x.hits})` : ''}</td></tr>`).join('');
+      <td>${x.gw}</td><td class="num">${gwp(x)}</td><td class="num">${x.leagueRank != null ? x.leagueRank + '.' : '–'}</td><td>${esc(x.captain || '–')}${x.captain && x.captainPts != null ? ` <b class="cap-pts" title="${x.captainBase ?? ''} × ${x.captainBase ? Math.round(x.captainPts / x.captainBase) : ''}">${x.captainPts}</b>` : ''}</td><td>${x.chip ? chipName[x.chip] || x.chip : ''}</td><td class="num">${x.transfers}${x.hits ? ` (−${x.hits})` : ''}</td></tr>`).join('');
 
     el.innerHTML = `
       <a class="mp-back" href="#start" data-back>‹ Zurück</a>
