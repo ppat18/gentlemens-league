@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:14:12.542Z",
+ "updated": "2026-12-01T18:04:50.114Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -232,7 +232,7 @@
    "id": 5944301,
    "nick": "Patrick",
    "avatar": "patrick",
-   "valueNow": 103.4,
+   "valueNow": 103.5,
    "bankNow": 0.2,
    "name": "Patrick Pilko",
    "team": "Eat The Poor FC",
@@ -7403,7 +7403,7 @@
    "id": 4797326,
    "nick": "Kai",
    "avatar": "kai",
-   "valueNow": 102.9,
+   "valueNow": 103.1,
    "bankNow": 0.3,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
@@ -9842,7 +9842,7 @@
    "id": 2776955,
    "nick": "Max",
    "avatar": "max",
-   "valueNow": 103,
+   "valueNow": 103.1,
    "bankNow": 0.5,
    "name": "Markus Reinisch",
    "team": "The Unbreakables",
@@ -10116,56 +10116,7 @@
      "knocks": [],
      "injured": null,
      "lazyPts": 29,
-     "transfersIn": [
-      {
-       "in": "Calvert-Lewin",
-       "out": "Wissa",
-       "inPts": 2,
-       "outPts": 0
-      },
-      {
-       "in": "Havertz",
-       "out": "João Pedro",
-       "inPts": 2,
-       "outPts": 0
-      },
-      {
-       "in": "Ødegaard",
-       "out": "Tzolis",
-       "inPts": 2,
-       "outPts": 2
-      },
-      {
-       "in": "Mykolenko",
-       "out": "Hume",
-       "inPts": 5,
-       "outPts": 1
-      },
-      {
-       "in": "Justin",
-       "out": "Kayode",
-       "inPts": 8,
-       "outPts": 6
-      },
-      {
-       "in": "Calafiori",
-       "out": "White",
-       "inPts": 1,
-       "outPts": 0
-      },
-      {
-       "in": "Tzolakis",
-       "out": "Lammens",
-       "inPts": 6,
-       "outPts": 4
-      },
-      {
-       "in": "Kinsky",
-       "out": "Verbruggen",
-       "inPts": 2,
-       "outPts": 6
-      }
-     ],
+     "transfersIn": [],
      "leagueRank": 6
     },
     {
@@ -12678,68 +12629,7 @@
      "knocks": [],
      "injured": null,
      "lazyPts": 58,
-     "transfersIn": [
-      {
-       "in": "Buendía",
-       "out": "Tavernier",
-       "inPts": 2,
-       "outPts": 8
-      },
-      {
-       "in": "Kerkez",
-       "out": "De Cuyper",
-       "inPts": 1,
-       "outPts": 11
-      },
-      {
-       "in": "Palmer",
-       "out": "Tzolis",
-       "inPts": 5,
-       "outPts": 3
-      },
-      {
-       "in": "Tavernier",
-       "out": "Gakpo",
-       "inPts": 8,
-       "outPts": 1
-      },
-      {
-       "in": "Marmoush",
-       "out": "Wissa",
-       "inPts": 2,
-       "outPts": 2
-      },
-      {
-       "in": "Isak",
-       "out": "Haaland",
-       "inPts": 2,
-       "outPts": 9
-      },
-      {
-       "in": "Saka",
-       "out": "Cherki",
-       "inPts": 8,
-       "outPts": 1
-      },
-      {
-       "in": "Robertson",
-       "out": "Shaw",
-       "inPts": 7,
-       "outPts": 0
-      },
-      {
-       "in": "James",
-       "out": "Dedić",
-       "inPts": 1,
-       "outPts": 0
-      },
-      {
-       "in": "Yeremy",
-       "out": "Bobb",
-       "inPts": 1,
-       "outPts": 3
-      }
-     ],
+     "transfersIn": [],
      "leagueRank": 7
     },
     {
@@ -17940,7 +17830,7 @@
    "id": 1279976,
    "nick": "Alex",
    "avatar": "alex",
-   "valueNow": 100.7,
+   "valueNow": 100.9,
    "bankNow": 3.9,
    "name": "Alex Preissler",
    "team": "FC HelloT*tty82",
@@ -18566,68 +18456,7 @@
      "knocks": [],
      "injured": [],
      "lazyPts": 45,
-     "transfersIn": [
-      {
-       "in": "N.Jackson",
-       "out": "Evanilson",
-       "inPts": 2,
-       "outPts": 7
-      },
-      {
-       "in": "Tavernier",
-       "out": "Mbeumo",
-       "inPts": 10,
-       "outPts": 1
-      },
-      {
-       "in": "Calvert-Lewin",
-       "out": "Haaland",
-       "inPts": 7,
-       "outPts": 9
-      },
-      {
-       "in": "Evanilson",
-       "out": "Marmoush",
-       "inPts": 7,
-       "outPts": 2
-      },
-      {
-       "in": "Isak",
-       "out": "N.Jackson",
-       "inPts": 2,
-       "outPts": 2
-      },
-      {
-       "in": "Mbeumo",
-       "out": "Barnes",
-       "inPts": 1,
-       "outPts": 9
-      },
-      {
-       "in": "B.Fernandes",
-       "out": "Rayan",
-       "inPts": 4,
-       "outPts": 2
-      },
-      {
-       "in": "Pedro Porro",
-       "out": "Konsa",
-       "inPts": 0,
-       "outPts": 1
-      },
-      {
-       "in": "De Cuyper",
-       "out": "Calafiori",
-       "inPts": 2,
-       "outPts": 0
-      },
-      {
-       "in": "Trafford",
-       "out": "Verbruggen",
-       "inPts": 7,
-       "outPts": 2
-      }
-     ],
+     "transfersIn": [],
      "leagueRank": 8
     }
    ],
@@ -20454,7 +20283,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 103.4,
+   "valueNow": 103.3,
    "bankNow": 0,
    "name": "Christian Lorenz",
    "team": "CL1",
@@ -23421,7 +23250,7 @@
    "id": 6335161,
    "nick": "Amti",
    "avatar": "amti",
-   "valueNow": 101.3,
+   "valueNow": 101.4,
    "bankNow": 6.8,
    "name": "Patrick Amtmann",
    "team": "Patrick's Team",
@@ -26694,16 +26523,16 @@
  },
  "ep": {
   "1": [
-   2.6,
-   3.5
+   2.2,
+   3
   ],
   "4": [
-   4,
-   4
+   3.3,
+   3.3
   ],
   "8": [
-   3.2,
-   3.2
+   2.3,
+   2.3
   ],
   "10": [
    0,
@@ -26714,48 +26543,48 @@
    0
   ],
   "13": [
-   3.5,
-   2.6
+   2,
+   1.5
   ],
   "15": [
-   5,
-   5
+   5.7,
+   5.7
   ],
   "16": [
-   5,
-   5
-  ],
-  "26": [
    6,
    6
   ],
-  "31": [
+  "26": [
    5,
    5
   ],
+  "31": [
+   3.3,
+   3.3
+  ],
   "32": [
-   0.2,
-   0.2
+   0,
+   0
   ],
   "40": [
    3,
    3
   ],
   "41": [
-   0.5,
-   0.5
+   0.3,
+   0.3
   ],
   "44": [
    0,
    0
   ],
   "45": [
-   3,
-   3
+   4,
+   4
   ],
   "53": [
-   4.8,
-   4.8
+   4,
+   4
   ],
   "57": [
    3.3,
@@ -26850,8 +26679,8 @@
    0
   ],
   "166": [
-   6,
-   6
+   5,
+   5
   ],
   "167": [
    6,
@@ -26918,20 +26747,20 @@
    7.2
   ],
   "250": [
-   2.2,
-   2.2
+   2.3,
+   2.3
   ],
   "259": [
    0.7,
    0.7
   ],
   "264": [
-   2.8,
+   3,
    0
   ],
   "268": [
-   3.2,
-   3.2
+   3.7,
+   3.7
   ],
   "277": [
    0.7,
@@ -26994,28 +26823,28 @@
    6
   ],
   "356": [
-   3.8,
-   3.8
+   4.7,
+   4.7
   ],
   "358": [
-   3,
-   3
+   3.7,
+   3.7
   ],
   "366": [
-   9,
-   9
+   11.3,
+   11.3
   ],
   "367": [
    0,
    0
   ],
   "368": [
-   6.8,
-   6.8
+   8.7,
+   8.7
   ],
   "379": [
-   4.2,
-   4.2
+   5,
+   5
   ],
   "385": [
    6.3,
@@ -27166,24 +26995,24 @@
    0
   ],
   "557": [
-   2,
-   2
+   1.7,
+   1.7
   ],
   "565": [
    1.7,
    1.7
   ],
   "569": [
-   1.5,
-   1.5
+   1.3,
+   1.3
   ],
   "572": [
    5.7,
    5.7
   ],
   "579": [
-   4.5,
-   4.5
+   4.7,
+   4.7
   ],
   "593": [
    1.5,
