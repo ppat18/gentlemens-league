@@ -140,17 +140,17 @@ function render(d) {
   const caps = new Set(cur.map(x => x.g.captain));
   if (caps.size > 1) {
     const cb = leaders(cur, x => x.g.captainPts);
-    add('©️ Kapitäns-Genie', cb, `${cb[0].g.captain} (C) · ${cb[0].v} Punkte`);
+    add('©️ Kapitäns-Genie', cb, `${[...new Set(cb.map(x => x.g.captain))].join(" / ")} (C) · ${cb[0].v} Punkte`);
     const cw = leaders(cur, x => x.g.captainPts, -1);
-    add('🤦 Kapitäns-Flop', cw, `${cw[0].g.captain} (C) · ${cw[0].v} Punkte`, 1);
+    add('🤦 Kapitäns-Flop', cw, `${[...new Set(cw.map(x => x.g.captain))].join(" / ")} (C) · ${cw[0].v} Punkte`, 1);
   }
   if (allT.length) {
     const flop = leaders(allT, x => x.diff, -1);
     if (flop[0].v < 0) add('💸 Transfer-Flop', flop,
-      `${flop[0].t.out} raus (${flop[0].t.outPts}) → ${flop[0].t.in} rein (${flop[0].t.inPts})`, 1);
+      `${[...new Set(flop.map(x => `${x.t.out} raus (${x.t.outPts}) → ${x.t.in} rein (${x.t.inPts})`))].join(" · ")}`, 1);
     const hit = leaders(allT, x => x.diff);
     if (hit[0].v > 0) add('🎯 Transfer-Volltreffer', hit,
-      `${hit[0].t.in} (${hit[0].t.inPts}) statt ${hit[0].t.out} (${hit[0].t.outPts})`);
+      `${[...new Set(hit.map(x => `${x.t.in} (${x.t.inPts}) statt ${x.t.out} (${x.t.outPts})`))].join(" · ")}`);
   }
   const cards = leaders(cur, x => x.g.red * 3 + x.g.yellow);
   if (cards[0]?.v > 0) add('🟥 Treter der Woche', cards,

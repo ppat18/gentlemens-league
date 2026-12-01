@@ -261,7 +261,8 @@ async function get(url) {
       const benchPlayersPts = picks.picks.filter(p => p.position > 11)
         .reduce((a, p) => a + (stats[p.element]?.total_points || 0), 0);
       // Transfers dieses Spieltags: Punkte der Neuzugänge
-      const tIn = transfers.filter(t => t.event === h.event).map(t => ({
+      // Free Hit = keine echten Transfers (Team springt zurück) → nicht als Transfers werten (Patrick 1.12.2026)
+      const tIn = picks.active_chip === 'freehit' ? [] : transfers.filter(t => t.event === h.event).map(t => ({
         in: players[t.element_in], out: players[t.element_out],
         inPts: stats[t.element_in]?.total_points || 0,
         outPts: stats[t.element_out]?.total_points || 0,
