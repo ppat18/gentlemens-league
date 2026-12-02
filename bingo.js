@@ -3,7 +3,7 @@
 // (nutzt $, av, esc aus app.js)
 
 const BINGO_FIELDS = [
-  { key: 'last',   icon: '💩', name: 'Stinker der Woche',        desc: 'Die wenigsten Punkte einer Gameweek in der Liga.' },
+  { key: 'last',   icon: '💩', name: 'Stinker der Woche',        desc: 'Die wenigsten Punkte einer Gameweek in der Liga (nach Hits).' },
   { key: 'red',    icon: '🟥', name: 'Rote Karte',           desc: 'Ein Spieler der Startelf sieht Rot.' },
   { key: 'og',     icon: '🙈', name: 'Eigentor',             desc: 'Ein Spieler der Startelf trifft ins eigene Tor.' },
   { key: 'late',   icon: '⏱️', name: 'Gegentor ab 90\'',     desc: 'Eigener Tormann/Verteidiger kassiert ab der 90. Minute.' },
@@ -21,13 +21,13 @@ function renderBingo(d) {
   const ms = d.managers;
   const gwList = [...new Set(ms.flatMap(m => m.gws.map(g => g.gw)))];
   const minOf = {}; // Rundenletzter je GW
-  for (const gw of gwList) minOf[gw] = Math.min(...ms.map(m => gwp(m.gws.find(g => g.gw === gw) || {}) ?? Infinity));
+  for (const gw of gwList) minOf[gw] = Math.min(...ms.map(m => netp(m.gws.find(g => g.gw === gw) || {}) ?? Infinity));
 
   // Treffer je Manager und Feld: Liste der Gameweeks
   const hits = ms.map(m => {
     const f = Object.fromEntries(BINGO_FIELDS.map(x => [x.key, []]));
     for (const g of m.gws) {
-      if (gwp(g) === minOf[g.gw]) f.last.push(g.gw);
+      if (netp(g) === minOf[g.gw]) f.last.push(g.gw);
       for (let i = 0; i < (g.red || 0); i++) f.red.push(g.gw);
       for (let i = 0; i < (g.ownGoals || 0); i++) f.og.push(g.gw);
       for (let i = 0; i < (g.lateAgainst || 0); i++) f.late.push(g.gw);

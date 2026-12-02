@@ -148,11 +148,13 @@
     // Rundenplatz in der Liga (Punkte dieser Gameweek aller Manager, ohne Transfer-Minuspunkte)
     const grossOf = x => (x.squads || []).find(q => q.gw === s.gw)?.points ?? null;
     const all = L.managers.map(grossOf).filter(v => v != null);
+    const netOf = x => { const q = (x.squads || []).find(q => q.gw === s.gw); return q?.points == null ? null : q.points - (q.hits || 0); };
+    const minNet = Math.min(...L.managers.map(netOf).filter(v => v != null));
     let placeHtml = '';
     if (gross != null && all.length > 1) {
       const place = all.filter(v => v > gross).length + 1;
       const tag = gross === Math.max(...all) ? '<span class="sq-tag win">🥇 Rundensieger</span>'
-        : gross === Math.min(...all) ? '<span class="sq-tag last">💩 Stinker der Woche</span>' : '';
+        : gross - (s.hits || 0) === minNet ? '<span class="sq-tag last">💩 Stinker der Woche</span>' : '';
       placeHtml = `<div class="sq-place">${tag}<span>Rundenplatz ${place} von ${all.length}${s.finished ? '' : ' (vorläufig)'}</span></div>`;
     }
     // "Ohne Transfers": diese Elf, aber gekaufte Spieler gegen die verkauften getauscht (berechnet in fetch.js)

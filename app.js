@@ -132,7 +132,7 @@ function render(d) {
 
   const win = leaders(cur, x => gwp(x.g));
   add('🥇 Rundensieger', win, `${win[0]?.v} Punkte`);
-  const lose = leaders(cur, x => x.g.points ?? gwp(x.g), -1); // Stinker nach Nettopunkten inkl. Hits (Patrick 1.12.2026)
+  const lose = leaders(cur, x => netp(x.g), -1); // Stinker nach Nettopunkten inkl. Hits (Patrick 1.12.2026)
   add('💩 Stinker der Woche', lose, `nur ${lose[0]?.v} Punkte`, 1);
   const bench = leaders(cur, x => x.g.bench);
   add('🪑 Pechvogel', bench, `${bench[0]?.v} Punkte auf der Bank`, 1);
@@ -244,7 +244,7 @@ function render(d) {
   for (const gw of gws) {
     const row = ms.map(m => ({ m, g: gwOf(m, gw) })).filter(x => x.g);
     leaders(row, x => gwp(x.g)).forEach(x => winsOf[x.m.id] = (winsOf[x.m.id] || 0) + 1);
-    leaders(row, x => gwp(x.g), -1).forEach(x => lastOf[x.m.id] = (lastOf[x.m.id] || 0) + 1);
+    leaders(row, x => netp(x.g), -1).forEach(x => lastOf[x.m.id] = (lastOf[x.m.id] || 0) + 1);
   }
   const sum = (m, k) => m.gws.reduce((a, g) => a + (g[k] || 0), 0);
   const rows = ms.map(m => ({
@@ -551,7 +551,7 @@ function renderSeasonAwards(ms, GW) {
   const gwList = [...new Set(ms.flatMap(m => m.gws.map(g => g.gw)))];
   const count = (m, dir) => gwList.filter(gw => {
     const row = ms.map(x => ({ m: x, g: x.gws.find(g => g.gw === gw) })).filter(x => x.g);
-    return leaders(row, x => dir < 0 ? (x.g.points ?? gwp(x.g)) : gwp(x.g), dir).some(x => x.m === m);
+    return leaders(row, x => dir < 0 ? netp(x.g) : gwp(x.g), dir).some(x => x.m === m);
   }).length;
   const awards = [];
   const add = (t, list, d, bad) => list.length && list[0].v !== 0 && awards.push({ t, list, d, bad });

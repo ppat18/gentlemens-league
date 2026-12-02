@@ -3,6 +3,8 @@
 // Punkte einer Gameweek für alle Wochen-Statistiken: wie bei FPL OHNE Transfer-Minuspunkte (Patrick 2.11.2026).
 // Nur die Gesamttabelle (und „Hätte er nur nichts getan“) rechnet mit dem Abzug.
 function gwp(g) { return g.gross ?? g.points; }
+// Stinker der Woche überall nach Hits (Patrick 1./2.12.2026)
+function netp(g) { return g.points ?? g.gross; }
 
 
 // --- Tabellenverlauf (Platz je Gameweek) ---
@@ -65,9 +67,10 @@ function renderReport(ms, GW) {
   const cur = ms.map(m => ({ m, g: gwOf(m) })).filter(x => x.g);
   if (!cur.length) return;
   const b = s => `<b>${esc(s)}</b>`;
-  const W = leaders(cur, x => gwp(x.g))[0], L = leaders(cur, x => gwp(x.g), -1)[0];
+  const W = leaders(cur, x => gwp(x.g))[0], L = leaders(cur, x => netp(x.g), -1)[0];
   const F = ms[0], Z = ms[ms.length - 1];
   const avg = Math.round(cur.reduce((a, x) => a + gwp(x.g), 0) / cur.length);
+  const avgNet = Math.round(cur.reduce((a, x) => a + netp(x.g), 0) / cur.length);
 
   const head = pick([
     `${W.m.nick} glänzt, ${L.m.nick} blamiert sich`,
@@ -83,7 +86,7 @@ function renderReport(ms, GW) {
   ]);
   const lose = pick([
     `Ganz unten: ${b(L.m.nick)} mit ${L.v} Punkten. Diese Aufstellung wurde offenbar im Dunkeln per Würfel ermittelt.`,
-    `${b(L.m.nick)} kratzt ${L.v} magere Punkte zusammen – ${avg - L.v} unter dem Schnitt. Das Team ist anscheinend schon beim Aufwärmen eingeschlafen.`,
+    `${b(L.m.nick)} kratzt ${L.v} magere Punkte zusammen – ${avgNet - L.v} unter dem Schnitt. Das Team ist anscheinend schon beim Aufwärmen eingeschlafen.`,
     `${L.v} Punkte für ${b(L.m.nick)}. Andere nennen das eine Katastrophe, ${esc(L.m.nick)} nennt es „Aufbauphase“.`,
   ]);
   // Punktgleich an der Spitze → eigener Text (nie „0 Punkte Vorsprung“)
