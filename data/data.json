@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:51:13.564Z",
+ "updated": "2026-12-02T00:06:08.721Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -2756,7 +2756,7 @@
    "id": 2634875,
    "nick": "Roli",
    "avatar": "roli",
-   "valueNow": 102,
+   "valueNow": 102.1,
    "bankNow": 0.4,
    "name": "Roland Kumpitsch",
    "team": "District 14 Graz",
@@ -13040,7 +13040,7 @@
    "id": 5717008,
    "nick": "Favo",
    "avatar": "favo",
-   "valueNow": 102.3,
+   "valueNow": 102.2,
    "bankNow": 3,
    "name": "Sascha Mair",
    "team": "FC Scheisshaus",
@@ -15836,7 +15836,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 104.7,
+   "valueNow": 104.8,
    "bankNow": 1.4,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
