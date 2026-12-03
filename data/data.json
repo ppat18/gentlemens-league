@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:21:49.272Z",
+ "updated": "2026-12-03T22:31:16.325Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -878,7 +878,7 @@
      "gw": 13,
      "points": 52,
      "gross": 52,
-     "total": 791,
+     "total": 831,
      "bench": 17,
      "transfers": 1,
      "hits": 0,
@@ -3466,8 +3466,8 @@
      "gw": 13,
      "points": 55,
      "gross": 55,
-     "total": 729,
-     "bench": 6,
+     "total": 784,
+     "bench": 9,
      "transfers": 1,
      "hits": 0,
      "value": 103.4,
@@ -3512,7 +3512,7 @@
        "outPts": 1
       }
      ],
-     "leagueRank": 4
+     "leagueRank": 2
     }
    ],
    "past": [
@@ -6050,7 +6050,7 @@
      "gw": 13,
      "points": 43,
      "gross": 43,
-     "total": 740,
+     "total": 775,
      "bench": 16,
      "transfers": 1,
      "hits": 0,
@@ -6096,7 +6096,7 @@
        "outPts": 4
       }
      ],
-     "leagueRank": 2
+     "leagueRank": 3
     }
    ],
    "past": [
@@ -8674,7 +8674,7 @@
      "gw": 13,
      "points": 48,
      "gross": 48,
-     "total": 735,
+     "total": 771,
      "bench": 18,
      "transfers": 1,
      "hits": 0,
@@ -8720,7 +8720,7 @@
        "outPts": 4
       }
      ],
-     "leagueRank": 3
+     "leagueRank": 4
     }
    ],
    "past": [
@@ -11294,7 +11294,7 @@
      "gw": 13,
      "points": 49,
      "gross": 49,
-     "total": 703,
+     "total": 748,
      "bench": 17,
      "transfers": 0,
      "hits": 0,
@@ -14123,7 +14123,7 @@
      "gw": 13,
      "points": 46,
      "gross": 46,
-     "total": 681,
+     "total": 720,
      "bench": 17,
      "transfers": 1,
      "hits": 0,
@@ -14169,7 +14169,7 @@
        "outPts": 0
       }
      ],
-     "leagueRank": 7
+     "leagueRank": 6
     }
    ],
    "past": [
@@ -16963,7 +16963,7 @@
      "gw": 13,
      "points": 50,
      "gross": 50,
-     "total": 666,
+     "total": 711,
      "bench": 12,
      "transfers": 2,
      "hits": 0,
@@ -19726,7 +19726,7 @@
      "gw": 13,
      "points": 29,
      "gross": 29,
-     "total": 697,
+     "total": 713,
      "bench": 19,
      "transfers": 1,
      "hits": 0,
@@ -19772,7 +19772,7 @@
        "outPts": 3
       }
      ],
-     "leagueRank": 6
+     "leagueRank": 7
     }
    ],
    "past": [
@@ -22758,10 +22758,10 @@
     },
     {
      "gw": 13,
-     "points": 24,
-     "gross": 24,
-     "total": 653,
-     "bench": 2,
+     "points": 23,
+     "gross": 23,
+     "total": 677,
+     "bench": 3,
      "transfers": 1,
      "hits": 0,
      "value": 103.3,
@@ -22797,7 +22797,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 24,
+     "lazyPts": 23,
      "transfersIn": [
       {
        "in": "Van Hecke",
@@ -24864,7 +24864,7 @@
      "gw": 13,
      "finished": true,
      "chip": null,
-     "points": 24,
+     "points": 23,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -25722,7 +25722,7 @@
      "gw": 13,
      "points": 23,
      "gross": 23,
-     "total": 648,
+     "total": 671,
      "bench": 7,
      "transfers": 1,
      "hits": 0,
