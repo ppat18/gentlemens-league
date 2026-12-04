@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T12:01:18.609Z",
+ "updated": "2026-12-04T12:31:13.698Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
  },
  "lastGW": 13,
- "provisionalGW": 13,
+ "provisionalGW": null,
  "next": {
   "gw": 14,
   "deadline": "2026-12-05T11:00:00Z",
@@ -11294,7 +11294,7 @@
      "gw": 13,
      "points": 49,
      "gross": 49,
-     "total": 747,
+     "total": 749,
      "bench": 15,
      "transfers": 0,
      "hits": 0,
