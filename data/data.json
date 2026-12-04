@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:34:45.491Z",
+ "updated": "2026-12-04T00:41:32.417Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -8702,7 +8702,7 @@
       "pts": 10
      },
      "finLuck": -9.5,
-     "csLuck": 2.6,
+     "csLuck": 2.7,
      "gcLuck": 1.2,
      "lateGain": 0,
      "lateLoss": 0,
@@ -11323,7 +11323,7 @@
      },
      "finLuck": -8.4,
      "csLuck": 4.3,
-     "gcLuck": 2.1,
+     "gcLuck": 2,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -14150,8 +14150,8 @@
       "name": "Wirtz",
       "pts": 10
      },
-     "finLuck": 2.3,
-     "csLuck": -6.1,
+     "finLuck": 2.2,
+     "csLuck": -6,
      "gcLuck": -0.6,
      "lateGain": 0,
      "lateLoss": 0,
@@ -16991,7 +16991,7 @@
       "pts": 15
      },
      "finLuck": -3.8,
-     "csLuck": -1,
+     "csLuck": -0.9,
      "gcLuck": 0.6,
      "lateGain": 0,
      "lateLoss": 0,
@@ -19755,7 +19755,7 @@
      },
      "finLuck": -11.3,
      "csLuck": 2.1,
-     "gcLuck": 0.9,
+     "gcLuck": 1,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -25751,7 +25751,7 @@
      },
      "finLuck": -14.6,
      "csLuck": 0.8,
-     "gcLuck": 0.3,
+     "gcLuck": 0.2,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
