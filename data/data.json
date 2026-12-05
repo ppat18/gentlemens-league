@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:55:12.314Z",
+ "updated": "2026-12-05T16:05:18.584Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -25892,7 +25892,7 @@
    "team": "CL1",
    "rank": 10,
    "lastRank": 9,
-   "total": 676,
+   "total": 677,
    "chips": [
     {
      "name": "wildcard",
@@ -29043,7 +29043,7 @@
      "gw": 14,
      "finished": false,
      "chip": null,
-     "points": 12,
+     "points": 13,
      "hits": 12,
      "subs": [],
      "picks": [
@@ -29092,8 +29092,8 @@
        6,
        1,
        0,
-       0,
-       0
+       1,
+       1
       ],
       [
        368,
@@ -29180,9 +29180,9 @@
       [
        52,
        45,
-       0,
        1,
-       0,
+       1,
+       1,
        45
       ],
       [
