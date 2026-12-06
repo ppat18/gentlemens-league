@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:16:12.165Z",
+ "updated": "2026-12-06T20:31:12.599Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -957,7 +957,7 @@
       "name": "Gabriel",
       "pts": 10
      },
-     "finLuck": -7.3,
+     "finLuck": -7.2,
      "csLuck": 3.5,
      "gcLuck": 1.4,
      "lateGain": 0,
@@ -3756,7 +3756,7 @@
       "name": "Hume",
       "pts": 14
      },
-     "finLuck": 3.4,
+     "finLuck": 3.5,
      "csLuck": 5,
      "gcLuck": 3.3,
      "lateGain": 8,
@@ -6534,7 +6534,7 @@
       "name": "Calvert-Lewin",
       "pts": 13
      },
-     "finLuck": -6.1,
+     "finLuck": -6,
      "csLuck": 3,
      "gcLuck": 1.7,
      "lateGain": 4,
@@ -18156,7 +18156,7 @@
       "name": "B.Fernandes",
       "pts": 16
      },
-     "finLuck": 9.7,
+     "finLuck": 9.8,
      "csLuck": -0.1,
      "gcLuck": 1.1,
      "lateGain": 0,
@@ -21188,7 +21188,7 @@
       "name": "Verbruggen",
       "pts": 9
      },
-     "finLuck": -13.9,
+     "finLuck": -13.8,
      "csLuck": 3.6,
      "gcLuck": 1.8,
      "lateGain": 0,
