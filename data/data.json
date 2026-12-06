@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:16:10.325Z",
+ "updated": "2026-12-06T19:31:10.741Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -930,8 +930,8 @@
      "gw": 14,
      "points": 52,
      "gross": 52,
-     "total": 855,
-     "bench": 3,
+     "total": 863,
+     "bench": 8,
      "transfers": 2,
      "hits": 0,
      "value": 103.5,
@@ -3729,7 +3729,7 @@
      "gw": 14,
      "points": 90,
      "gross": 90,
-     "total": 815,
+     "total": 843,
      "bench": 0,
      "transfers": 1,
      "hits": 0,
@@ -6507,8 +6507,8 @@
      "gw": 14,
      "points": 53,
      "gross": 57,
-     "total": 783,
-     "bench": 5,
+     "total": 826,
+     "bench": 10,
      "transfers": 2,
      "hits": 4,
      "value": 102.2,
@@ -6561,7 +6561,7 @@
        "outPts": 5
       }
      ],
-     "leagueRank": 4
+     "leagueRank": 3
     }
    ],
    "past": [
@@ -9339,8 +9339,8 @@
      "gw": 14,
      "points": 56,
      "gross": 60,
-     "total": 785,
-     "bench": 17,
+     "total": 817,
+     "bench": 20,
      "transfers": 3,
      "hits": 4,
      "value": 103.1,
@@ -9399,7 +9399,7 @@
        "outPts": 0
       }
      ],
-     "leagueRank": 3
+     "leagueRank": 4
     }
    ],
    "past": [
@@ -12174,8 +12174,8 @@
      "gw": 14,
      "points": 39,
      "gross": 43,
-     "total": 763,
-     "bench": 16,
+     "total": 774,
+     "bench": 21,
      "transfers": 3,
      "hits": 4,
      "value": 102.5,
@@ -15147,8 +15147,8 @@
      "gw": 14,
      "points": 63,
      "gross": 71,
-     "total": 727,
-     "bench": 7,
+     "total": 770,
+     "bench": 12,
      "transfers": 3,
      "hits": 8,
      "value": 101.9,
@@ -18129,8 +18129,8 @@
      "gw": 14,
      "points": 63,
      "gross": 63,
-     "total": 720,
-     "bench": 2,
+     "total": 769,
+     "bench": 12,
      "transfers": 1,
      "hits": 0,
      "value": 101.1,
@@ -18175,7 +18175,7 @@
        "outPts": 5
       }
      ],
-     "leagueRank": 8
+     "leagueRank": 7
     }
    ],
    "past": [
@@ -21161,8 +21161,8 @@
      "gw": 14,
      "points": 39,
      "gross": 39,
-     "total": 727,
-     "bench": 4,
+     "total": 758,
+     "bench": 8,
      "transfers": 1,
      "hits": 0,
      "value": 105.1,
@@ -21207,7 +21207,7 @@
        "outPts": 7
       }
      ],
-     "leagueRank": 7
+     "leagueRank": 8
     }
    ],
    "past": [
@@ -24473,8 +24473,8 @@
      "gw": 14,
      "points": 56,
      "gross": 68,
-     "total": 688,
-     "bench": 9,
+     "total": 720,
+     "bench": 14,
      "transfers": 4,
      "hits": 12,
      "value": 103.1,
@@ -27671,8 +27671,8 @@
      "gw": 14,
      "points": 36,
      "gross": 36,
-     "total": 675,
-     "bench": 7,
+     "total": 701,
+     "bench": 19,
      "transfers": 0,
      "hits": 0,
      "value": 101.2,
