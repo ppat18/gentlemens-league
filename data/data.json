@@ -1,164 +1,164 @@
 {
- "updated": "2026-12-06T18:22:06.540Z",
+ "updated": "2026-12-06T18:31:07.084Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
  },
- "lastGW": 13,
- "provisionalGW": null,
+ "lastGW": 14,
+ "provisionalGW": 14,
  "next": {
-  "gw": 14,
-  "deadline": "2026-12-05T11:00:00Z",
+  "gw": 15,
+  "deadline": "2026-12-12T13:30:00Z",
   "fixtures": [
    {
-    "kickoff": "2026-12-05T12:30:00Z",
+    "kickoff": "2026-12-12T15:00:00Z",
     "home": {
-     "name": "Chelsea",
-     "short": "CHE",
-     "code": 8
-    },
-    "away": {
-     "name": "Liverpool",
-     "short": "LIV",
-     "code": 14
-    },
-    "homeDiff": 4,
-    "awayDiff": 4
-   },
-   {
-    "kickoff": "2026-12-05T15:00:00Z",
-    "home": {
-     "name": "Aston Villa",
-     "short": "AVL",
-     "code": 7
-    },
-    "away": {
-     "name": "Crystal Palace",
-     "short": "CRY",
-     "code": 31
-    },
-    "homeDiff": 2,
-    "awayDiff": 3
-   },
-   {
-    "kickoff": "2026-12-05T15:00:00Z",
-    "home": {
-     "name": "Bournemouth",
-     "short": "BOU",
-     "code": 91
-    },
-    "away": {
-     "name": "Hull City",
-     "short": "HUL",
-     "code": 88
-    },
-    "homeDiff": 2,
-    "awayDiff": 4
-   },
-   {
-    "kickoff": "2026-12-05T15:00:00Z",
-    "home": {
-     "name": "Leeds",
-     "short": "LEE",
-     "code": 2
-    },
-    "away": {
-     "name": "Ipswich Town",
-     "short": "IPS",
-     "code": 40
-    },
-    "homeDiff": 2,
-    "awayDiff": 3
-   },
-   {
-    "kickoff": "2026-12-05T16:35:00Z",
-    "home": {
-     "name": "Man Utd",
-     "short": "MUN",
-     "code": 1
-    },
-    "away": {
-     "name": "Coventry City",
-     "short": "COV",
-     "code": 9
-    },
-    "homeDiff": 2,
-    "awayDiff": 3
-   },
-   {
-    "kickoff": "2026-12-05T17:30:00Z",
-    "home": {
-     "name": "Nott'm Forest",
-     "short": "NFO",
-     "code": 17
-    },
-    "away": {
-     "name": "Brighton",
-     "short": "BHA",
-     "code": 36
-    },
-    "homeDiff": 4,
-    "awayDiff": 2
-   },
-   {
-    "kickoff": "2026-12-05T20:00:00Z",
-    "home": {
-     "name": "Brentford",
-     "short": "BRE",
-     "code": 94
-    },
-    "away": {
-     "name": "Man City",
-     "short": "MCI",
-     "code": 43
-    },
-    "homeDiff": 4,
-    "awayDiff": 4
-   },
-   {
-    "kickoff": "2026-12-06T14:00:00Z",
-    "home": {
-     "name": "Everton",
-     "short": "EVE",
-     "code": 11
-    },
-    "away": {
      "name": "Fulham",
      "short": "FUL",
      "code": 54
     },
-    "homeDiff": 2,
+    "away": {
+     "name": "Brentford",
+     "short": "BRE",
+     "code": 94
+    },
+    "homeDiff": 3,
     "awayDiff": 3
    },
    {
-    "kickoff": "2026-12-06T14:00:00Z",
+    "kickoff": "2026-12-12T15:00:00Z",
     "home": {
+     "name": "Ipswich Town",
+     "short": "IPS",
+     "code": 40
+    },
+    "away": {
      "name": "Newcastle",
      "short": "NEW",
      "code": 4
     },
-    "away": {
-     "name": "Sunderland",
-     "short": "SUN",
-     "code": 56
-    },
-    "homeDiff": 2,
-    "awayDiff": 3
+    "homeDiff": 3,
+    "awayDiff": 2
    },
    {
-    "kickoff": "2026-12-06T16:30:00Z",
+    "kickoff": "2026-12-12T15:00:00Z",
     "home": {
-     "name": "Spurs",
-     "short": "TOT",
-     "code": 6
+     "name": "Liverpool",
+     "short": "LIV",
+     "code": 14
     },
     "away": {
+     "name": "Leeds",
+     "short": "LEE",
+     "code": 2
+    },
+    "homeDiff": 3,
+    "awayDiff": 4
+   },
+   {
+    "kickoff": "2026-12-12T17:30:00Z",
+    "home": {
+     "name": "Man City",
+     "short": "MCI",
+     "code": 43
+    },
+    "away": {
+     "name": "Chelsea",
+     "short": "CHE",
+     "code": 8
+    },
+    "homeDiff": 4,
+    "awayDiff": 5
+   },
+   {
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": {
      "name": "Arsenal",
      "short": "ARS",
      "code": 3
     },
-    "homeDiff": 4,
+    "away": {
+     "name": "Bournemouth",
+     "short": "BOU",
+     "code": 91
+    },
+    "homeDiff": 3,
+    "awayDiff": 5
+   },
+   {
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": {
+     "name": "Brighton",
+     "short": "BHA",
+     "code": 36
+    },
+    "away": {
+     "name": "Everton",
+     "short": "EVE",
+     "code": 11
+    },
+    "homeDiff": 3,
+    "awayDiff": 4
+   },
+   {
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": {
+     "name": "Sunderland",
+     "short": "SUN",
+     "code": 56
+    },
+    "away": {
+     "name": "Nott'm Forest",
+     "short": "NFO",
+     "code": 17
+    },
+    "homeDiff": 3,
     "awayDiff": 3
+   },
+   {
+    "kickoff": "2026-12-13T16:30:00Z",
+    "home": {
+     "name": "Coventry City",
+     "short": "COV",
+     "code": 9
+    },
+    "away": {
+     "name": "Aston Villa",
+     "short": "AVL",
+     "code": 7
+    },
+    "homeDiff": 3,
+    "awayDiff": 2
+   },
+   {
+    "kickoff": "2026-12-13T19:00:00Z",
+    "home": {
+     "name": "Crystal Palace",
+     "short": "CRY",
+     "code": 31
+    },
+    "away": {
+     "name": "Man Utd",
+     "short": "MUN",
+     "code": 1
+    },
+    "homeDiff": 3,
+    "awayDiff": 2
+   },
+   {
+    "kickoff": "2026-12-14T20:00:00Z",
+    "home": {
+     "name": "Hull City",
+     "short": "HUL",
+     "code": 88
+    },
+    "away": {
+     "name": "Spurs",
+     "short": "TOT",
+     "code": 6
+    },
+    "homeDiff": 3,
+    "awayDiff": 2
    }
   ]
  },
@@ -221,7 +221,7 @@
    },
    {
     "kickoff": "2026-12-06T16:30:00Z",
-    "done": false,
+    "done": true,
     "h": 6,
     "a": 3
    }
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 884,
+   "total": 885,
    "chips": [
     {
      "name": "3xc",
@@ -922,6 +922,64 @@
        "out": "Mbeumo",
        "inPts": 10,
        "outPts": 4
+      }
+     ],
+     "leagueRank": 1
+    },
+    {
+     "gw": 14,
+     "points": 52,
+     "gross": 52,
+     "total": 855,
+     "bench": 3,
+     "transfers": 2,
+     "hits": 0,
+     "value": 103.5,
+     "bank": 3.5,
+     "chip": null,
+     "captain": "Barnes",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 8,
+     "red": 0,
+     "yellow": 0,
+     "goals": 3,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 7,
+     "cleanSheets": 2,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Gabriel",
+      "pts": 10
+     },
+     "finLuck": -7,
+     "csLuck": 3.5,
+     "gcLuck": 1.4,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 59,
+     "transfersIn": [
+      {
+       "in": "Barnes",
+       "out": "Palmer",
+       "inPts": 2,
+       "outPts": 5
+      },
+      {
+       "in": "Silva",
+       "out": "Van Hecke",
+       "inPts": 1,
+       "outPts": 2
       }
      ],
      "leagueRank": 1
@@ -2804,7 +2862,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 52,
      "hits": 0,
@@ -2962,7 +3020,7 @@
    "team": "1. FC Wadenkrampf",
    "rank": 2,
    "lastRank": 2,
-   "total": 873,
+   "total": 874,
    "chips": [
     {
      "name": "3xc",
@@ -3663,6 +3721,60 @@
        "out": "Rice",
        "inPts": 10,
        "outPts": 1
+      }
+     ],
+     "leagueRank": 2
+    },
+    {
+     "gw": 14,
+     "points": 90,
+     "gross": 90,
+     "total": 815,
+     "bench": 0,
+     "transfers": 1,
+     "hits": 0,
+     "value": 103.7,
+     "bank": 3.1,
+     "chip": "bboost",
+     "captain": "Calvert-Lewin",
+     "captainPts": 26,
+     "captainBase": 13,
+     "captainGoals": 2,
+     "captainAssists": 0,
+     "benchPlayersPts": 22,
+     "red": 0,
+     "yellow": 1,
+     "goals": 5,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 11,
+     "cleanSheets": 3,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Hume",
+      "pts": 14
+     },
+     "finLuck": 3.4,
+     "csLuck": 5,
+     "gcLuck": 3.3,
+     "lateGain": 8,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+8 Calvert-Lewin ⚽ 90+1'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 91,
+     "transfersIn": [
+      {
+       "in": "Barnes",
+       "out": "Rogers",
+       "inPts": 2,
+       "outPts": 3
       }
      ],
      "leagueRank": 2
@@ -5549,7 +5661,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": "bboost",
      "points": 90,
      "hits": 0,
@@ -6390,6 +6502,66 @@
       }
      ],
      "leagueRank": 3
+    },
+    {
+     "gw": 14,
+     "points": 53,
+     "gross": 57,
+     "total": 783,
+     "bench": 5,
+     "transfers": 2,
+     "hits": 4,
+     "value": 102.2,
+     "bank": 1,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 12,
+     "captainBase": 6,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 10,
+     "red": 0,
+     "yellow": 1,
+     "goals": 3,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 6,
+     "cleanSheets": 2,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Calvert-Lewin",
+      "pts": 13
+     },
+     "finLuck": -6.1,
+     "csLuck": 3,
+     "gcLuck": 1.7,
+     "lateGain": 4,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+4 Calvert-Lewin ⚽ 90+1'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 61,
+     "transfersIn": [
+      {
+       "in": "Wirtz",
+       "out": "Gomez",
+       "inPts": 2,
+       "outPts": 3
+      },
+      {
+       "in": "Barnes",
+       "out": "Palmer",
+       "inPts": 2,
+       "outPts": 5
+      }
+     ],
+     "leagueRank": 4
     }
    ],
    "past": [
@@ -8273,7 +8445,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 57,
      "hits": 4,
@@ -8431,7 +8603,7 @@
    "team": "Globo Gym United",
    "rank": 4,
    "lastRank": 4,
-   "total": 828,
+   "total": 829,
    "chips": [
     {
      "name": "3xc",
@@ -9162,6 +9334,72 @@
       }
      ],
      "leagueRank": 4
+    },
+    {
+     "gw": 14,
+     "points": 56,
+     "gross": 60,
+     "total": 785,
+     "bench": 17,
+     "transfers": 3,
+     "hits": 4,
+     "value": 103.1,
+     "bank": 6.2,
+     "chip": null,
+     "captain": "Calvert-Lewin",
+     "captainPts": 26,
+     "captainBase": 13,
+     "captainGoals": 2,
+     "captainAssists": 0,
+     "benchPlayersPts": 20,
+     "red": 0,
+     "yellow": 1,
+     "goals": 4,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 5,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Calvert-Lewin",
+      "pts": 13
+     },
+     "finLuck": 5,
+     "csLuck": -2.1,
+     "gcLuck": 0.2,
+     "lateGain": 8,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+8 Calvert-Lewin ⚽ 90+1'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 40,
+     "transfersIn": [
+      {
+       "in": "Calvert-Lewin",
+       "out": "Isak",
+       "inPts": 13,
+       "outPts": 2
+      },
+      {
+       "in": "Barnes",
+       "out": "Palmer",
+       "inPts": 2,
+       "outPts": 5
+      },
+      {
+       "in": "Petrović",
+       "out": "Dubravka",
+       "inPts": 1,
+       "outPts": 0
+      }
+     ],
+     "leagueRank": 3
     }
    ],
    "past": [
@@ -11057,7 +11295,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 60,
      "hits": 4,
@@ -11930,6 +12168,70 @@
      "injured": [],
      "lazyPts": null,
      "transfersIn": [],
+     "leagueRank": 5
+    },
+    {
+     "gw": 14,
+     "points": 39,
+     "gross": 43,
+     "total": 763,
+     "bench": 16,
+     "transfers": 3,
+     "hits": 4,
+     "value": 102.5,
+     "bank": 1.3,
+     "chip": null,
+     "captain": "Tavernier",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 21,
+     "red": 0,
+     "yellow": 1,
+     "goals": 2,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 3,
+     "cleanSheets": 2,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Hume",
+      "pts": 14
+     },
+     "finLuck": -10.5,
+     "csLuck": 3.7,
+     "gcLuck": 1.5,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 43,
+     "transfersIn": [
+      {
+       "in": "Tavernier",
+       "out": "Rogers",
+       "inPts": 2,
+       "outPts": 3
+      },
+      {
+       "in": "Evanilson",
+       "out": "N.Jackson",
+       "inPts": 2,
+       "outPts": 1
+      },
+      {
+       "in": "Gibbs-White",
+       "out": "Mbeumo",
+       "inPts": 3,
+       "outPts": 2
+      }
+     ],
      "leagueRank": 5
     }
    ],
@@ -13901,7 +14203,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 43,
      "hits": 4,
@@ -14840,6 +15142,72 @@
       }
      ],
      "leagueRank": 7
+    },
+    {
+     "gw": 14,
+     "points": 63,
+     "gross": 71,
+     "total": 727,
+     "bench": 7,
+     "transfers": 3,
+     "hits": 8,
+     "value": 101.9,
+     "bank": 7,
+     "chip": null,
+     "captain": "B.Fernandes",
+     "captainPts": 32,
+     "captainBase": 16,
+     "captainGoals": 1,
+     "captainAssists": 2,
+     "benchPlayersPts": 12,
+     "red": 1,
+     "yellow": 0,
+     "goals": 4,
+     "assists": 2,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 11,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "B.Fernandes",
+      "pts": 16
+     },
+     "finLuck": 11.8,
+     "csLuck": -1.1,
+     "gcLuck": 0,
+     "lateGain": 4,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+4 Calvert-Lewin ⚽ 90+1'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 73,
+     "transfersIn": [
+      {
+       "in": "Barry",
+       "out": "Isak",
+       "inPts": 8,
+       "outPts": 2
+      },
+      {
+       "in": "Barnes",
+       "out": "Rogers",
+       "inPts": 2,
+       "outPts": 3
+      },
+      {
+       "in": "Gibbs-White",
+       "out": "Kudus",
+       "inPts": 3,
+       "outPts": 10
+      }
+     ],
+     "leagueRank": 6
     }
    ],
    "past": [
@@ -16910,7 +17278,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 71,
      "hits": 8,
@@ -17753,6 +18121,58 @@
        "out": "Calafiori",
        "inPts": 2,
        "outPts": 0
+      }
+     ],
+     "leagueRank": 8
+    },
+    {
+     "gw": 14,
+     "points": 63,
+     "gross": 63,
+     "total": 720,
+     "bench": 2,
+     "transfers": 1,
+     "hits": 0,
+     "value": 101.1,
+     "bank": 0.1,
+     "chip": null,
+     "captain": "B.Fernandes",
+     "captainPts": 32,
+     "captainBase": 16,
+     "captainGoals": 1,
+     "captainAssists": 2,
+     "benchPlayersPts": 12,
+     "red": 0,
+     "yellow": 1,
+     "goals": 2,
+     "assists": 2,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 6,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "B.Fernandes",
+      "pts": 16
+     },
+     "finLuck": 9.7,
+     "csLuck": -0.1,
+     "gcLuck": 1.1,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 41,
+     "transfersIn": [
+      {
+       "in": "B.Fernandes",
+       "out": "Palmer",
+       "inPts": 16,
+       "outPts": 5
       }
      ],
      "leagueRank": 8
@@ -19730,7 +20150,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 63,
      "hits": 0,
@@ -20736,6 +21156,58 @@
       }
      ],
      "leagueRank": 6
+    },
+    {
+     "gw": 14,
+     "points": 39,
+     "gross": 39,
+     "total": 727,
+     "bench": 4,
+     "transfers": 1,
+     "hits": 0,
+     "value": 105.1,
+     "bank": 2.8,
+     "chip": null,
+     "captain": "Tavernier",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 8,
+     "red": 0,
+     "yellow": 1,
+     "goals": 1,
+     "assists": 0,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 3,
+     "cleanSheets": 2,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Verbruggen",
+      "pts": 9
+     },
+     "finLuck": -13.9,
+     "csLuck": 3.6,
+     "gcLuck": 1.8,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 44,
+     "transfersIn": [
+      {
+       "in": "Barnes",
+       "out": "Rice",
+       "inPts": 2,
+       "outPts": 7
+      }
+     ],
+     "leagueRank": 7
     }
    ],
    "past": [
@@ -22892,7 +23364,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 39,
      "hits": 0,
@@ -23024,7 +23496,7 @@
        453,
        13,
        2,
-       6,
+       7,
        90,
        90
       ]
@@ -23042,7 +23514,7 @@
    "team": "CL1",
    "rank": 9,
    "lastRank": 9,
-   "total": 731,
+   "total": 732,
    "chips": [
     {
      "name": "wildcard",
@@ -23993,6 +24465,78 @@
        "out": "Calafiori",
        "inPts": 0,
        "outPts": 0
+      }
+     ],
+     "leagueRank": 9
+    },
+    {
+     "gw": 14,
+     "points": 56,
+     "gross": 68,
+     "total": 688,
+     "bench": 9,
+     "transfers": 4,
+     "hits": 12,
+     "value": 103.1,
+     "bank": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captainPts": 12,
+     "captainBase": 6,
+     "captainGoals": 1,
+     "captainAssists": 0,
+     "benchPlayersPts": 14,
+     "red": 0,
+     "yellow": 1,
+     "goals": 6,
+     "assists": 2,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 8,
+     "cleanSheets": 0,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "B.Fernandes",
+      "pts": 16
+     },
+     "finLuck": 16.6,
+     "csLuck": -7.1,
+     "gcLuck": -0.2,
+     "lateGain": 4,
+     "lateLoss": 0,
+     "lateInfo": [
+      "+4 Calvert-Lewin ⚽ 90+1'"
+     ],
+     "lateFor": 1,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": 58,
+     "transfersIn": [
+      {
+       "in": "Haaland",
+       "out": "Isak",
+       "inPts": 6,
+       "outPts": 2
+      },
+      {
+       "in": "Gibbs-White",
+       "out": "Palmer",
+       "inPts": 3,
+       "outPts": 5
+      },
+      {
+       "in": "Alysson",
+       "out": "McGinn",
+       "inPts": 6,
+       "outPts": 2
+      },
+      {
+       "in": "Slater",
+       "out": "Rogers",
+       "inPts": 3,
+       "outPts": 3
       }
      ],
      "leagueRank": 9
@@ -26191,7 +26735,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 68,
      "hits": 12,
@@ -27121,6 +27665,51 @@
        "outPts": 0
       }
      ],
+     "leagueRank": 10
+    },
+    {
+     "gw": 14,
+     "points": 36,
+     "gross": 36,
+     "total": 675,
+     "bench": 7,
+     "transfers": 0,
+     "hits": 0,
+     "value": 101.2,
+     "bank": 3.4,
+     "chip": null,
+     "captain": "Tavernier",
+     "captainPts": 4,
+     "captainBase": 2,
+     "captainGoals": 0,
+     "captainAssists": 0,
+     "benchPlayersPts": 19,
+     "red": 0,
+     "yellow": 2,
+     "goals": 0,
+     "assists": 1,
+     "ownGoals": 0,
+     "penMiss": 0,
+     "bonus": 3,
+     "cleanSheets": 1,
+     "autoSubs": 0,
+     "autoSubPts": 0,
+     "best": {
+      "name": "Vuskovic",
+      "pts": 9
+     },
+     "finLuck": -8.8,
+     "csLuck": -0.7,
+     "gcLuck": 0.9,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
+     "knocks": [],
+     "injured": [],
+     "lazyPts": null,
+     "transfersIn": [],
      "leagueRank": 10
     }
    ],
@@ -29074,7 +29663,7 @@
     },
     {
      "gw": 14,
-     "finished": false,
+     "finished": true,
      "chip": null,
      "points": 36,
      "hits": 0,
@@ -29976,8 +30565,8 @@
    2.8
   ],
   "4": [
-   4,
-   4
+   4.4,
+   4.4
   ],
   "8": [
    1.8,
@@ -29992,8 +30581,8 @@
    0
   ],
   "13": [
-   2.6,
-   2.6
+   2.8,
+   2.8
   ],
   "15": [
    4.2,
@@ -30412,8 +31001,8 @@
    3.8
   ],
   "502": [
-   4.4,
-   4.4
+   4,
+   4
   ],
   "503": [
    2,
