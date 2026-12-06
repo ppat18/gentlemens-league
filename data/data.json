@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:31:30.157Z",
+ "updated": "2026-12-06T18:41:06.587Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -957,7 +957,7 @@
       "name": "Gabriel",
       "pts": 10
      },
-     "finLuck": -7,
+     "finLuck": -7.3,
      "csLuck": 3.5,
      "gcLuck": 1.4,
      "lateGain": 0,
@@ -15174,7 +15174,7 @@
       "name": "B.Fernandes",
       "pts": 16
      },
-     "finLuck": 11.8,
+     "finLuck": 11.6,
      "csLuck": -1.1,
      "gcLuck": 0,
      "lateGain": 4,
