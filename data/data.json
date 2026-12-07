@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:01:08.588Z",
+ "updated": "2026-12-07T01:01:12.046Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -958,8 +958,8 @@
       "pts": 10
      },
      "finLuck": -7.2,
-     "csLuck": 3.5,
-     "gcLuck": 1.4,
+     "csLuck": 3.3,
+     "gcLuck": 1.2,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -3757,8 +3757,8 @@
       "pts": 14
      },
      "finLuck": 3.5,
-     "csLuck": 5,
-     "gcLuck": 3.3,
+     "csLuck": 4.7,
+     "gcLuck": 3.1,
      "lateGain": 8,
      "lateLoss": 0,
      "lateInfo": [
@@ -6535,8 +6535,8 @@
       "pts": 13
      },
      "finLuck": -6,
-     "csLuck": 3,
-     "gcLuck": 1.7,
+     "csLuck": 2.8,
+     "gcLuck": 1.6,
      "lateGain": 4,
      "lateLoss": 0,
      "lateInfo": [
@@ -9367,8 +9367,8 @@
       "pts": 13
      },
      "finLuck": 5,
-     "csLuck": -2.1,
-     "gcLuck": 0.2,
+     "csLuck": -2.3,
+     "gcLuck": 0.1,
      "lateGain": 8,
      "lateLoss": 0,
      "lateInfo": [
@@ -15175,8 +15175,8 @@
       "pts": 16
      },
      "finLuck": 11.6,
-     "csLuck": -1.1,
-     "gcLuck": 0,
+     "csLuck": -1.3,
+     "gcLuck": -0.1,
      "lateGain": 4,
      "lateLoss": 0,
      "lateInfo": [
@@ -18156,9 +18156,9 @@
       "name": "B.Fernandes",
       "pts": 16
      },
-     "finLuck": 9.8,
-     "csLuck": -0.1,
-     "gcLuck": 1.1,
+     "finLuck": 9.7,
+     "csLuck": -0.4,
+     "gcLuck": 0.9,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -21189,8 +21189,8 @@
       "pts": 9
      },
      "finLuck": -13.8,
-     "csLuck": 3.6,
-     "gcLuck": 1.8,
+     "csLuck": 3.4,
+     "gcLuck": 1.7,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -24501,8 +24501,8 @@
       "pts": 16
      },
      "finLuck": 16.6,
-     "csLuck": -7.1,
-     "gcLuck": -0.2,
+     "csLuck": -7.4,
+     "gcLuck": -0.4,
      "lateGain": 4,
      "lateLoss": 0,
      "lateInfo": [
@@ -27699,8 +27699,8 @@
       "pts": 9
      },
      "finLuck": -8.8,
-     "csLuck": -0.7,
-     "gcLuck": 0.9,
+     "csLuck": -1,
+     "gcLuck": 0.8,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
