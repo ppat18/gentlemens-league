@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:44:27.323Z",
+ "updated": "2026-12-10T20:40:08.935Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -14363,7 +14363,7 @@
    "id": 5717008,
    "nick": "Favo",
    "avatar": "favo",
-   "valueNow": 102.2,
+   "valueNow": 102.1,
    "bankNow": 7,
    "name": "Sascha Mair",
    "team": "FC Scheisshaus",
@@ -20294,7 +20294,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 105.4,
+   "valueNow": 105.3,
    "bankNow": 2.8,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
@@ -30866,7 +30866,7 @@
   ],
   "356": [
    3.2,
-   3.2
+   2.4
   ],
   "358": [
    2.8,
