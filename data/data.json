@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:36:09.138Z",
+ "updated": "2026-12-13T21:46:17.994Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -8932,7 +8932,7 @@
      "gw": 15,
      "finished": false,
      "chip": null,
-     "points": 54,
+     "points": 56,
      "hits": 0,
      "subs": [
       [
@@ -21276,7 +21276,7 @@
      "gw": 15,
      "finished": false,
      "chip": null,
-     "points": 36,
+     "points": 37,
      "hits": 0,
      "subs": [
       [
