@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:21:56.328Z",
+ "updated": "2026-12-13T14:01:11.664Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -3145,7 +3145,7 @@
    "id": 3730212,
    "nick": "Thomas",
    "avatar": "thomas",
-   "valueNow": 104.1,
+   "valueNow": 104.3,
    "bankNow": 2.4,
    "name": "Thomas Pirker",
    "team": "1. FC Wadenkrampf",
@@ -6076,7 +6076,7 @@
    "id": 4797326,
    "nick": "Kai",
    "avatar": "kai",
-   "valueNow": 103.5,
+   "valueNow": 103.6,
    "bankNow": 5.5,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
@@ -9079,7 +9079,7 @@
    "id": 2634875,
    "nick": "Roli",
    "avatar": "roli",
-   "valueNow": 102.1,
+   "valueNow": 102.3,
    "bankNow": 1,
    "name": "Roland Kumpitsch",
    "team": "District 14 Graz",
@@ -12096,7 +12096,7 @@
    "id": 2776955,
    "nick": "Max",
    "avatar": "max",
-   "valueNow": 102.3,
+   "valueNow": 102.6,
    "bankNow": 0.4,
    "name": "Markus Reinisch",
    "team": "The Unbreakables",
@@ -15112,7 +15112,7 @@
        13,
        0,
        0,
-       10,
+       9,
        90
       ],
       [
@@ -15189,7 +15189,7 @@
    "id": 1279976,
    "nick": "Alex",
    "avatar": "alex",
-   "valueNow": 101.1,
+   "valueNow": 101.2,
    "bankNow": 0.2,
    "name": "Alex Preissler",
    "team": "FC HelloT*tty82",
@@ -18190,7 +18190,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 104.7,
+   "valueNow": 104.9,
    "bankNow": 2.8,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
@@ -21581,7 +21581,7 @@
    "id": 5717008,
    "nick": "Favo",
    "avatar": "favo",
-   "valueNow": 102,
+   "valueNow": 102.2,
    "bankNow": 1.5,
    "name": "Sascha Mair",
    "team": "FC Scheisshaus",
@@ -24804,7 +24804,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 103.4,
+   "valueNow": 103.6,
    "bankNow": 0,
    "name": "Christian Lorenz",
    "team": "CL1",
@@ -28330,7 +28330,7 @@
    "id": 6335161,
    "nick": "Amti",
    "avatar": "amti",
-   "valueNow": 100.5,
+   "valueNow": 100.4,
    "bankNow": 1.2,
    "name": "Patrick Amtmann",
    "team": "Patrick's Team",
@@ -32256,8 +32256,8 @@
    3.4
   ],
   "86": [
-   6.6,
-   6.6
+   6.4,
+   6.4
   ],
   "87": [
    4.8,
@@ -32328,8 +32328,8 @@
    3.6
   ],
   "156": [
-   6.2,
-   6.2
+   6,
+   6
   ],
   "165": [
    0,
