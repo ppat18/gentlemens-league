@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:36:17.578Z",
+ "updated": "2026-12-14T22:51:11.867Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -988,7 +988,7 @@
      "gw": 15,
      "points": 73,
      "gross": 73,
-     "total": 903,
+     "total": 958,
      "bench": 9,
      "transfers": 0,
      "hits": 0,
@@ -3959,7 +3959,7 @@
      "gw": 15,
      "points": 42,
      "gross": 42,
-     "total": 894,
+     "total": 916,
      "bench": 2,
      "transfers": 1,
      "hits": 0,
@@ -6981,7 +6981,7 @@
      "gw": 15,
      "points": 56,
      "gross": 56,
-     "total": 849,
+     "total": 885,
      "bench": 7,
      "transfers": 1,
      "hits": 0,
@@ -9995,8 +9995,8 @@
      "gw": 15,
      "points": 39,
      "gross": 39,
-     "total": 846,
-     "bench": 1,
+     "total": 870,
+     "bench": 8,
      "transfers": 0,
      "hits": 0,
      "value": 102.6,
@@ -13083,7 +13083,7 @@
      "gw": 15,
      "points": 43,
      "gross": 43,
-     "total": 817,
+     "total": 831,
      "bench": 14,
      "transfers": 0,
      "hits": 0,
@@ -16325,7 +16325,7 @@
      "gw": 15,
      "points": 42,
      "gross": 46,
-     "total": 786,
+     "total": 822,
      "bench": 9,
      "transfers": 2,
      "hits": 4,
@@ -16377,7 +16377,7 @@
        "outPts": 0
       }
      ],
-     "leagueRank": 8
+     "leagueRank": 6
     }
    ],
    "past": [
@@ -19502,9 +19502,9 @@
     },
     {
      "gw": 15,
-     "points": 38,
-     "gross": 38,
-     "total": 794,
+     "points": 39,
+     "gross": 39,
+     "total": 813,
      "bench": 19,
      "transfers": 1,
      "hits": 0,
@@ -19541,7 +19541,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 34,
+     "lazyPts": 35,
      "transfersIn": [
       {
        "in": "O.Dango",
@@ -21667,7 +21667,7 @@
      "gw": 15,
      "finished": true,
      "chip": null,
-     "points": 38,
+     "points": 39,
      "hits": 0,
      "subs": [
       [
@@ -22742,7 +22742,7 @@
      "gw": 15,
      "points": 50,
      "gross": 50,
-     "total": 808,
+     "total": 810,
      "bench": 17,
      "transfers": 0,
      "hits": 0,
@@ -22781,7 +22781,7 @@
      "injured": [],
      "lazyPts": 67,
      "transfersIn": [],
-     "leagueRank": 6
+     "leagueRank": 8
     }
    ],
    "past": [
@@ -26296,8 +26296,8 @@
      "gw": 15,
      "points": 73,
      "gross": 73,
-     "total": 760,
-     "bench": 7,
+     "total": 805,
+     "bench": 10,
      "transfers": 0,
      "hits": 0,
      "value": 103.4,
@@ -26335,7 +26335,7 @@
      "injured": [],
      "lazyPts": null,
      "transfersIn": [],
-     "leagueRank": 10
+     "leagueRank": 9
     }
    ],
    "past": [
@@ -29649,7 +29649,7 @@
      "points": 72,
      "gross": 76,
      "total": 778,
-     "bench": 6,
+     "bench": 7,
      "transfers": 3,
      "hits": 4,
      "value": 100.5,
@@ -29706,7 +29706,7 @@
        "outPts": 10
       }
      ],
-     "leagueRank": 9
+     "leagueRank": 10
     }
    ],
    "past": [
