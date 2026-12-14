@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:04:23.794Z",
+ "updated": "2026-12-14T22:09:12.357Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -26335,7 +26335,7 @@
      "injured": [],
      "lazyPts": null,
      "transfersIn": [],
-     "leagueRank": 9
+     "leagueRank": 10
     }
    ],
    "past": [
@@ -29648,7 +29648,7 @@
      "gw": 15,
      "points": 72,
      "gross": 76,
-     "total": 742,
+     "total": 778,
      "bench": 6,
      "transfers": 3,
      "hits": 4,
@@ -29706,7 +29706,7 @@
        "outPts": 10
       }
      ],
-     "leagueRank": 10
+     "leagueRank": 9
     }
    ],
    "past": [
