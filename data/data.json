@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:51:20.922Z",
+ "updated": "2026-12-14T20:01:26.046Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -23,7 +23,7 @@
      "code": 94
     },
     "homeDiff": 3,
-    "awayDiff": 3
+    "awayDiff": 2
    },
    {
     "kickoff": "2026-12-12T15:00:00Z",
@@ -67,7 +67,7 @@
      "short": "CHE",
      "code": 8
     },
-    "homeDiff": 4,
+    "homeDiff": 3,
     "awayDiff": 5
    },
    {
@@ -112,7 +112,7 @@
      "short": "NFO",
      "code": 17
     },
-    "homeDiff": 3,
+    "homeDiff": 2,
     "awayDiff": 3
    },
    {
@@ -142,7 +142,7 @@
      "short": "MUN",
      "code": 1
     },
-    "homeDiff": 3,
+    "homeDiff": 2,
     "awayDiff": 2
    },
    {
@@ -158,7 +158,7 @@
      "code": 6
     },
     "homeDiff": 3,
-    "awayDiff": 2
+    "awayDiff": 3
    }
   ]
  },
