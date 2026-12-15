@@ -37,6 +37,12 @@ function applyFplRules(picks, chip, info) {
   return { picks: out, subs };
 }
 
+// Live-Punkte eines Kaders (Spielerpunkte × Multiplikator, Auto-Wechsel schon eingerechnet). null = noch keine Live-Daten.
+function livePoints(picks, stats) {
+  if (!stats || !picks.some(x => stats[x.element]?.minutes > 0)) return null;
+  return picks.reduce((s, x) => s + (stats[x.element]?.total_points ?? 0) * x.multiplier, 0);
+}
+
 const LEAGUE_ID = 243508;
 const API = 'https://fantasy.premierleague.com/api';
 
@@ -95,6 +101,7 @@ async function get(url) {
     }
   }
   const lastGW = Math.max(0, ...finished);
+  const isFinal = gw => finished.includes(gw) && gw !== provisionalGW;
 
   // Live-Daten je Spieltag (Punkte & Karten jedes PL-Spielers)
   const live = {};
@@ -133,7 +140,8 @@ async function get(url) {
       // vorläufig beendete GW (provisionalGW): FPL-Wert hinkt hinterher (25.10.2026: 12 statt 33) → wie laufende GW rechnen
       points: finished.includes(gw) && gw !== provisionalGW
         ? (p.entry_history?.points ?? null)
-        : Math.max(p.entry_history?.points ?? 0, p.picks.reduce((s, x) => s + (stats[x.element]?.total_points ?? 0) * x.multiplier, 0)),
+        // kein Math.max mit dem FPL-Wert: Einwechselspieler mit Minuspunkten müssen abgezogen werden (15.12.2026, van Ewijk −2)
+        : livePoints(p.picks, stats) ?? p.entry_history?.points ?? 0,
       hits: p.entry_history?.event_transfers_cost ?? 0,
       subs: p.automatic_subs.map(s => [s.element_in, s.element_out]),
       // Vize hat die Kapitänspunkte bekommen (Kapitän ohne Einsatz) → C und V sind getauscht, Kader-Ansicht zeigt C mit Pfeilen
@@ -160,6 +168,9 @@ async function get(url) {
   } catch (err) { console.warn('Last-Minute-Daten nicht verfügbar:', err.message); }
   const GOAL_PTS = { 1: 10, 2: 6, 3: 5, 4: 4 }, ASSIST_PTS = 3, CS_PTS = { 1: 4, 2: 4, 3: 1, 4: 0 };
 
+  // Runde, die FPL noch nicht endgültig abgerechnet hat (läuft noch oder vorläufig beendet)
+  const openGW = squadGW && !isFinal(squadGW) ? squadGW : null;
+
   const managers = [];
   for (const e of entries) {
     const meta = MANAGERS[e.entry] || { nick: e.player_name.split(' ')[0], avatar: null };
@@ -167,14 +178,16 @@ async function get(url) {
     const transfers = await get(`/entry/${e.entry}/transfers/`);
     const gws = [];
     const squads = [];
+    // Gesamtstand vor einer Runde laut FPL (für die Runden davor ist er endgültig)
+    const totalBefore = gw => hist.current.filter(x => x.event < gw).at(-1)?.total_points ?? 0;
     for (let h of hist.current.filter(h => finished.includes(h.event))) {
       const picks = await rule(await get(`/entry/${e.entry}/event/${h.event}/picks/`), h.event);
       squads.push(buildSquad(picks, h.event));
       const stats = live[h.event];
       // vorläufig beendete GW: Punkte und Gesamtstand aus den Live-Punkten, solange FPLs Verlauf noch hinterherhinkt
       if (h.event === provisionalGW) {
-        const liveSum = picks.picks.reduce((a, x) => a + (stats?.[x.element]?.total_points ?? 0) * x.multiplier, 0);
-        if (liveSum > h.points) h = { ...h, total_points: h.total_points + liveSum - h.points, points: liveSum };
+        const points = livePoints(picks.picks, stats) ?? h.points;
+        h = { ...h, points, total_points: totalBefore(h.event) + points - h.event_transfers_cost };
       }
       // Startelf nach Auto-Wechseln
       const xi = new Set(picks.picks.filter(p => p.multiplier > 0).map(p => p.element));
@@ -317,10 +330,13 @@ async function get(url) {
       bankNow = lastH.bank / 10;
       valueNow = Math.round(lastSq.picks.reduce((s, p) => s + (elements[p[0]]?.now_cost || 0), 0) + lastH.bank) / 10;
     }
+    // Offene Runde: Gesamtstand passend zu den GW-Punkten (Auto-Wechsel schon drin) statt FPLs Zwischenstand (Patrick 15.12.2026)
+    const openSq = openGW && squads.find(s => s.gw === openGW);
+    const total = openSq ? totalBefore(openGW) + openSq.points - openSq.hits : e.total;
     managers.push({
       id: e.entry, nick: meta.nick, avatar: meta.avatar, valueNow, bankNow,
       name: e.player_name, team: e.entry_name,
-      rank: e.rank, lastRank: e.last_rank, total: e.total,
+      rank: e.rank, lastRank: e.last_rank, total,
       chips: hist.chips, gws,
       past: hist.past.map(p => ({ season: p.season_name, points: p.total_points, overallRank: p.rank })),
       squads,
@@ -335,6 +351,9 @@ async function get(url) {
       .sort((a, b) => b.g.total - a.g.total);
     sorted.forEach((x, i) => { x.g.leagueRank = i + 1; });
   }
+
+  // Offene Runde: Plätze passend zum selbst gerechneten Gesamtstand (bei Gleichstand gilt die FPL-Reihenfolge)
+  if (openGW) managers.sort((a, b) => b.total - a.total || a.rank - b.rank).forEach((m, i) => { m.rank = i + 1; });
 
   // Vorschau: nächste Gameweek mit allen Partien
   let next = null;
