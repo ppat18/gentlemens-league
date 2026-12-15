@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:26:19.736Z",
+ "updated": "2026-12-15T01:41:25.313Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -7009,8 +7009,8 @@
       "pts": 20
      },
      "finLuck": -9.6,
-     "csLuck": -3.4,
-     "gcLuck": -1.5,
+     "csLuck": -3.3,
+     "gcLuck": -1.4,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -16353,7 +16353,7 @@
       "pts": 20
      },
      "finLuck": -2.6,
-     "csLuck": -5.1,
+     "csLuck": -5,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -19533,7 +19533,7 @@
      },
      "finLuck": -3.3,
      "csLuck": -4.7,
-     "gcLuck": -2.8,
+     "gcLuck": -2.7,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -22769,7 +22769,7 @@
       "name": "Mateta",
       "pts": 13
      },
-     "finLuck": -17.8,
+     "finLuck": -17.4,
      "csLuck": -0.5,
      "gcLuck": -0.6,
      "lateGain": 0,
