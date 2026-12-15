@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:01:15.892Z",
+ "updated": "2026-12-15T09:42:36.871Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -6179,7 +6179,7 @@
    "team": "Globo Gym United",
    "rank": 3,
    "lastRank": 4,
-   "total": 885,
+   "total": 883,
    "chips": [
     {
      "name": "3xc",
@@ -6979,9 +6979,9 @@
     },
     {
      "gw": 15,
-     "points": 56,
-     "gross": 56,
-     "total": 885,
+     "points": 54,
+     "gross": 54,
+     "total": 883,
      "bench": 7,
      "transfers": 1,
      "hits": 0,
@@ -7018,7 +7018,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 56,
+     "lazyPts": 54,
      "transfersIn": [
       {
        "in": "Ajer",
@@ -9081,7 +9081,7 @@
      "gw": 15,
      "finished": true,
      "chip": null,
-     "points": 56,
+     "points": 54,
      "hits": 0,
      "subs": [
       [
@@ -9234,7 +9234,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 3,
-   "total": 869,
+   "total": 870,
    "chips": [
     {
      "name": "3xc",
@@ -12301,7 +12301,7 @@
    "team": "The Unbreakables",
    "rank": 5,
    "lastRank": 5,
-   "total": 827,
+   "total": 831,
    "chips": [
     {
      "name": "3xc",
@@ -15481,7 +15481,7 @@
    "team": "FC Scheisshaus",
    "rank": 6,
    "lastRank": 6,
-   "total": 817,
+   "total": 822,
    "chips": [
     {
      "name": "wildcard",
@@ -18767,7 +18767,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 7,
-   "total": 815,
+   "total": 814,
    "chips": [
     {
      "name": "freehit",
@@ -19502,9 +19502,9 @@
     },
     {
      "gw": 15,
-     "points": 39,
-     "gross": 39,
-     "total": 813,
+     "points": 38,
+     "gross": 38,
+     "total": 814,
      "bench": 19,
      "transfers": 1,
      "hits": 0,
@@ -19541,7 +19541,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 35,
+     "lazyPts": 34,
      "transfersIn": [
       {
        "in": "O.Dango",
@@ -21667,7 +21667,7 @@
      "gw": 15,
      "finished": true,
      "chip": null,
-     "points": 39,
+     "points": 38,
      "hits": 0,
      "subs": [
       [
@@ -21824,7 +21824,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 8,
    "lastRank": 8,
-   "total": 799,
+   "total": 812,
    "chips": [
     {
      "name": "wildcard",
@@ -22742,7 +22742,7 @@
      "gw": 15,
      "points": 50,
      "gross": 50,
-     "total": 810,
+     "total": 812,
      "bench": 17,
      "transfers": 0,
      "hits": 0,
@@ -25265,7 +25265,7 @@
    "team": "CL1",
    "rank": 9,
    "lastRank": 9,
-   "total": 799,
+   "total": 805,
    "chips": [
     {
      "name": "wildcard",
@@ -28841,7 +28841,7 @@
    "team": "Patrick's Team",
    "rank": 10,
    "lastRank": 10,
-   "total": 773,
+   "total": 778,
    "chips": [
     {
      "name": "wildcard",
