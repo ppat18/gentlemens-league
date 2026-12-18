@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:01:37.459Z",
+ "updated": "2026-12-18T10:59:14.751Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -18761,7 +18761,7 @@
    "id": 1279976,
    "nick": "Alex",
    "avatar": "alex",
-   "valueNow": 101,
+   "valueNow": 100.9,
    "bankNow": 0.2,
    "name": "Alex Preissler",
    "team": "FC HelloT*tty82",
@@ -21818,7 +21818,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 105,
+   "valueNow": 104.9,
    "bankNow": 2.8,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
