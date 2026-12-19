@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:59:14.751Z",
+ "updated": "2026-12-19T10:30:53.961Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -232,7 +232,7 @@
    "id": 5944301,
    "nick": "Patrick",
    "avatar": "patrick",
-   "valueNow": 104,
+   "valueNow": 104.1,
    "bankNow": 3.5,
    "name": "Patrick Pilko",
    "team": "Eat The Poor FC",
@@ -3190,7 +3190,7 @@
    "id": 3730212,
    "nick": "Thomas",
    "avatar": "thomas",
-   "valueNow": 104.5,
+   "valueNow": 104.6,
    "bankNow": 2.4,
    "name": "Thomas Pirker",
    "team": "1. FC Wadenkrampf",
@@ -6173,7 +6173,7 @@
    "id": 4797326,
    "nick": "Kai",
    "avatar": "kai",
-   "valueNow": 103.8,
+   "valueNow": 103.9,
    "bankNow": 5.5,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
@@ -9228,7 +9228,7 @@
    "id": 2634875,
    "nick": "Roli",
    "avatar": "roli",
-   "valueNow": 102.4,
+   "valueNow": 102.5,
    "bankNow": 1,
    "name": "Roland Kumpitsch",
    "team": "District 14 Graz",
@@ -18761,7 +18761,7 @@
    "id": 1279976,
    "nick": "Alex",
    "avatar": "alex",
-   "valueNow": 100.9,
+   "valueNow": 100.8,
    "bankNow": 0.2,
    "name": "Alex Preissler",
    "team": "FC HelloT*tty82",
@@ -21818,7 +21818,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 104.9,
+   "valueNow": 105,
    "bankNow": 2.8,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
@@ -25259,7 +25259,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 103.6,
+   "valueNow": 103.5,
    "bankNow": 0,
    "name": "Christian Lorenz",
    "team": "CL1",
@@ -28835,7 +28835,7 @@
    "id": 6335161,
    "nick": "Amti",
    "avatar": "amti",
-   "valueNow": 100.3,
+   "valueNow": 100.5,
    "bankNow": 1.2,
    "name": "Patrick Amtmann",
    "team": "Patrick's Team",
@@ -32839,7 +32839,7 @@
   ],
   "87": [
    4.8,
-   3.6
+   4.8
   ],
   "88": [
    5,
@@ -32859,7 +32859,7 @@
   ],
   "102": [
    1.6,
-   1.2
+   1.6
   ],
   "106": [
    2.2,
@@ -32871,7 +32871,7 @@
   ],
   "112": [
    3,
-   2.2
+   3
   ],
   "113": [
    4,
@@ -32951,7 +32951,7 @@
   ],
   "204": [
    0.4,
-   0.4
+   0.1
   ],
   "211": [
    6,
@@ -33063,7 +33063,7 @@
   ],
   "356": [
    1.3,
-   1.3
+   0.7
   ],
   "358": [
    3.6,
@@ -33167,7 +33167,7 @@
   ],
   "455": [
    1.6,
-   1.2
+   1.6
   ],
   "464": [
    0.6,
@@ -33183,7 +33183,7 @@
   ],
   "491": [
    1.7,
-   1.7
+   2.2
   ],
   "496": [
    3.8,
