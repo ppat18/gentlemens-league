@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:18:43.133Z",
+ "updated": "2026-12-19T19:29:14.730Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -191,7 +191,7 @@
    },
    {
     "kickoff": "2026-12-19T17:30:00Z",
-    "done": false,
+    "done": true,
     "h": 14,
     "a": 6
    },
