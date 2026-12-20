@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:07:29.100Z",
+ "updated": "2026-12-20T16:21:33.260Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -9687,7 +9687,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 4,
-   "total": 951,
+   "total": 952,
    "chips": [
     {
      "name": "3xc",
@@ -12746,7 +12746,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 81,
+     "points": 82,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -12803,7 +12803,7 @@
        7,
        1,
        0,
-       2,
+       3,
        90
       ],
       [
@@ -12894,7 +12894,7 @@
    "team": "The Unbreakables",
    "rank": 5,
    "lastRank": 5,
-   "total": 915,
+   "total": 916,
    "chips": [
     {
      "name": "3xc",
@@ -16066,7 +16066,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 84,
+     "points": 85,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -16115,7 +16115,7 @@
        6,
        1,
        0,
-       2,
+       3,
        90
       ],
       [
@@ -16205,7 +16205,7 @@
    "team": "CL1",
    "rank": 6,
    "lastRank": 9,
-   "total": 901,
+   "total": 902,
    "chips": [
     {
      "name": "wildcard",
@@ -19778,7 +19778,7 @@
      "gw": 16,
      "finished": false,
      "chip": "3xc",
-     "points": 96,
+     "points": 97,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -19819,7 +19819,7 @@
        5,
        1,
        0,
-       2,
+       3,
        90
       ],
       [
@@ -23139,7 +23139,7 @@
    "team": "FC Scheisshaus",
    "rank": 8,
    "lastRank": 6,
-   "total": 886,
+   "total": 887,
    "chips": [
     {
      "name": "wildcard",
@@ -26417,7 +26417,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 68,
+     "points": 69,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -26474,7 +26474,7 @@
        7,
        1,
        0,
-       2,
+       3,
        90
       ],
       [
@@ -26573,7 +26573,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 9,
    "lastRank": 8,
-   "total": 881,
+   "total": 882,
    "chips": [
     {
      "name": "wildcard",
@@ -30006,7 +30006,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 69,
+     "points": 70,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -30047,7 +30047,7 @@
        5,
        1,
        0,
-       2,
+       3,
        90
       ],
       [
@@ -34633,8 +34633,8 @@
    0.2
   ],
   "480": [
-   5,
-   5
+   5.2,
+   5.2
   ],
   "491": [
    2,
