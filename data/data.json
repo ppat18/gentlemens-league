@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:01:47.157Z",
+ "updated": "2026-12-20T14:11:41.133Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 1014,
+   "total": 1018,
    "chips": [
     {
      "name": "3xc",
@@ -286,12 +286,10 @@
      "finLuck": 3.9,
      "csLuck": 0.7,
      "gcLuck": -0.2,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -333,13 +331,10 @@
      "finLuck": 24.7,
      "csLuck": -1.4,
      "gcLuck": -0.3,
-     "lateGain": 5,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 Tavernier 🧤 90+1'",
-      "+5 Groß ⚽ 90+6'"
-     ],
-     "lateFor": 1,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -392,7 +387,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": null,
@@ -433,11 +428,9 @@
      "finLuck": 15.6,
      "csLuck": 10.5,
      "gcLuck": 2.7,
-     "lateGain": 3,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+3 Groß 🅰️ 90+4'"
-     ],
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -493,13 +486,11 @@
      "finLuck": 4.5,
      "csLuck": -4.4,
      "gcLuck": -3.7,
-     "lateGain": 6,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+6 Van Hecke ⚽ 90+8'"
-     ],
-     "lateFor": 1,
-     "lateAgainst": 1,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 45,
@@ -708,7 +699,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 48,
@@ -808,13 +799,10 @@
      "csLuck": 2.1,
      "gcLuck": 0.2,
      "lateGain": 0,
-     "lateLoss": 5,
-     "lateInfo": [
-      "−4 De Cuyper 🧤 90+2'",
-      "−1 Groß 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 40,
@@ -3193,7 +3181,7 @@
      "gw": 16,
      "finished": false,
      "chip": "bboost",
-     "points": 56,
+     "points": 60,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -3202,16 +3190,16 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        115,
        2,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        566,
@@ -3250,8 +3238,8 @@
        7,
        1,
        2,
-       0,
-       0
+       1,
+       8
       ],
       [
        366,
@@ -3298,8 +3286,8 @@
        13,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        173,
@@ -3349,7 +3337,7 @@
    "team": "1. FC Wadenkrampf",
    "rank": 2,
    "lastRank": 2,
-   "total": 974,
+   "total": 976,
    "chips": [
     {
      "name": "3xc",
@@ -3402,12 +3390,10 @@
      "finLuck": -3.4,
      "csLuck": -3.2,
      "gcLuck": -0.5,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -3505,7 +3491,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 50,
@@ -3553,11 +3539,9 @@
      "finLuck": 9.4,
      "csLuck": 9.1,
      "gcLuck": 2.1,
-     "lateGain": 3,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+3 Groß 🅰️ 90+4'"
-     ],
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -3660,10 +3644,8 @@
      "csLuck": 0.8,
      "gcLuck": 0.9,
      "lateGain": 0,
-     "lateLoss": 2,
-     "lateInfo": [
-      "−2 B.Fernandes 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -3933,16 +3915,11 @@
      "finLuck": -16.9,
      "csLuck": 0.2,
      "gcLuck": -0.2,
-     "lateGain": 3,
-     "lateLoss": 9,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'",
-      "−4 De Cuyper 🧤 90+2'",
-      "−1 Groß 🧤 90+2'",
-      "+3 Belloumi 🅰️ 90+5'"
-     ],
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": null,
@@ -4093,12 +4070,10 @@
      "finLuck": 3.5,
      "csLuck": 4.7,
      "gcLuck": 3.1,
-     "lateGain": 8,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+8 Calvert-Lewin ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
@@ -6329,7 +6304,7 @@
      "gw": 16,
      "finished": false,
      "chip": "freehit",
-     "points": 58,
+     "points": 60,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -6354,8 +6329,8 @@
        3,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        566,
@@ -6394,8 +6369,8 @@
        8,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        411,
@@ -6426,8 +6401,8 @@
        12,
        0,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        453,
@@ -6442,8 +6417,8 @@
        14,
        0,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        87,
@@ -6501,7 +6476,7 @@
    "team": "Globo Gym United",
    "rank": 3,
    "lastRank": 3,
-   "total": 955,
+   "total": 957,
    "chips": [
     {
      "name": "3xc",
@@ -6549,12 +6524,10 @@
      "finLuck": 2.2,
      "csLuck": -3.3,
      "gcLuck": -0.2,
-     "lateGain": 6,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+6 Gvardiol ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -6596,12 +6569,10 @@
      "finLuck": 30.8,
      "csLuck": -4.9,
      "gcLuck": -0.6,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Groß ⚽ 90+6'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -6647,7 +6618,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 68,
@@ -6695,11 +6666,9 @@
      "finLuck": 21.5,
      "csLuck": 11.6,
      "gcLuck": 2.9,
-     "lateGain": 3,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+3 Groß 🅰️ 90+4'"
-     ],
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -6795,12 +6764,10 @@
      "csLuck": -4.5,
      "gcLuck": -1.8,
      "lateGain": 0,
-     "lateLoss": 2,
-     "lateInfo": [
-      "−2 B.Fernandes 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 42,
@@ -7116,13 +7083,10 @@
      "csLuck": 0.1,
      "gcLuck": -0.1,
      "lateGain": 0,
-     "lateLoss": 5,
-     "lateInfo": [
-      "−4 De Cuyper 🧤 90+2'",
-      "−1 Groß 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": null,
@@ -7267,12 +7231,10 @@
      "finLuck": 5,
      "csLuck": -2.3,
      "gcLuck": 0.1,
-     "lateGain": 8,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+8 Calvert-Lewin ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
@@ -9548,7 +9510,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 72,
+     "points": 74,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -9565,8 +9527,8 @@
        2,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        4,
@@ -9605,8 +9567,8 @@
        7,
        1,
        2,
-       0,
-       0
+       1,
+       8
       ],
       [
        68,
@@ -9687,7 +9649,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 4,
-   "total": 927,
+   "total": 930,
    "chips": [
     {
      "name": "3xc",
@@ -9740,12 +9702,10 @@
      "finLuck": -2.5,
      "csLuck": -0.6,
      "gcLuck": 0.3,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -9791,7 +9751,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": null,
@@ -9836,7 +9796,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": null,
@@ -9994,10 +9954,8 @@
      "csLuck": -2.8,
      "gcLuck": 0,
      "lateGain": 0,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 Mbeumo 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -10255,12 +10213,10 @@
      "csLuck": 0.6,
      "gcLuck": -0.1,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 30,
@@ -10418,12 +10374,10 @@
      "finLuck": -6,
      "csLuck": 2.8,
      "gcLuck": 1.6,
-     "lateGain": 4,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+4 Calvert-Lewin ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
@@ -12746,7 +12700,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 57,
+     "points": 60,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -12755,8 +12709,8 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        60,
@@ -12771,8 +12725,8 @@
        3,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        334,
@@ -12803,8 +12757,8 @@
        7,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        40,
@@ -12894,7 +12848,7 @@
    "team": "The Unbreakables",
    "rank": 5,
    "lastRank": 5,
-   "total": 881,
+   "total": 886,
    "chips": [
     {
      "name": "3xc",
@@ -13001,7 +12955,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 75,
@@ -13059,7 +13013,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 65,
@@ -13205,10 +13159,8 @@
      "csLuck": 0.2,
      "gcLuck": 0.5,
      "lateGain": 0,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 Mbeumo 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -13491,13 +13443,10 @@
      "csLuck": 5.3,
      "gcLuck": 1.3,
      "lateGain": 0,
-     "lateLoss": 8,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'",
-      "−4 De Cuyper 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 43,
@@ -16066,7 +16015,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 50,
+     "points": 55,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -16075,8 +16024,8 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        334,
@@ -16091,16 +16040,16 @@
        3,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        115,
        4,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        95,
@@ -16115,8 +16064,8 @@
        6,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        426,
@@ -16155,8 +16104,8 @@
        11,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        57,
@@ -16205,7 +16154,7 @@
    "team": "FC HelloT*tty82",
    "rank": 6,
    "lastRank": 7,
-   "total": 868,
+   "total": 871,
    "chips": [
     {
      "name": "freehit",
@@ -16248,12 +16197,10 @@
      "finLuck": 5,
      "csLuck": -1.1,
      "gcLuck": 0.1,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -16344,7 +16291,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 42,
@@ -16497,10 +16444,8 @@
      "csLuck": -3.4,
      "gcLuck": 0.4,
      "lateGain": 0,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 B.Fernandes 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -16717,12 +16662,10 @@
      "csLuck": 2.8,
      "gcLuck": 1.5,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 Virgil 🧤 90+5'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 48,
@@ -16771,12 +16714,10 @@
      "csLuck": 1.4,
      "gcLuck": 0,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": null,
@@ -19254,7 +19195,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 58,
+     "points": 61,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -19263,8 +19204,8 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        503,
@@ -19287,8 +19228,8 @@
        4,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        453,
@@ -19311,8 +19252,8 @@
        7,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        95,
@@ -19367,8 +19308,8 @@
        14,
        0,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        175,
@@ -19391,9 +19332,9 @@
       [
        201,
        356,
+       1,
        0,
-       0,
-       0,
+       8,
        0
       ]
      ]
@@ -19410,7 +19351,7 @@
    "team": "CL1",
    "rank": 7,
    "lastRank": 9,
-   "total": 861,
+   "total": 865,
    "chips": [
     {
      "name": "wildcard",
@@ -19463,12 +19404,10 @@
      "finLuck": 3.3,
      "csLuck": -6.2,
      "gcLuck": -1.2,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -19841,14 +19780,11 @@
      "finLuck": 8.5,
      "csLuck": 3.5,
      "gcLuck": -0.1,
-     "lateGain": 5,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 Trafford 🧤 90'",
-      "+5 Saka ⚽ 90+7'"
-     ],
-     "lateFor": 1,
-     "lateAgainst": 2,
+     "lateGain": 0,
+     "lateLoss": 0,
+     "lateInfo": [],
+     "lateFor": 0,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 73,
@@ -19955,12 +19891,10 @@
      "csLuck": -4.7,
      "gcLuck": -1.2,
      "lateGain": 0,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 Mbeumo 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 67,
@@ -20116,7 +20050,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 40,
@@ -20223,12 +20157,10 @@
      "csLuck": -5,
      "gcLuck": -0.7,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 De Cuyper 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 27,
@@ -20404,12 +20336,10 @@
      "finLuck": 16.6,
      "csLuck": -7.4,
      "gcLuck": -0.4,
-     "lateGain": 4,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+4 Calvert-Lewin ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
@@ -22983,7 +22913,7 @@
      "gw": 16,
      "finished": false,
      "chip": "3xc",
-     "points": 56,
+     "points": 60,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -23000,8 +22930,8 @@
        2,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        4,
@@ -23016,16 +22946,16 @@
        4,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        480,
        5,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        52,
@@ -23048,8 +22978,8 @@
        8,
        1,
        2,
-       0,
-       0
+       1,
+       8
       ],
       [
        411,
@@ -23112,17 +23042,17 @@
       [
        534,
        31,
+       1,
        0,
-       0,
-       0,
+       9,
        0
       ],
       [
        127,
        290,
-       0,
+       1,
        2,
-       0,
+       8,
        90
       ]
      ]
@@ -23139,7 +23069,7 @@
    "team": "FC Scheisshaus",
    "rank": 8,
    "lastRank": 6,
-   "total": 860,
+   "total": 864,
    "chips": [
     {
      "name": "wildcard",
@@ -23192,12 +23122,10 @@
      "finLuck": -1.2,
      "csLuck": -1.4,
      "gcLuck": 0,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Szoboszlai ⚽ 90+9'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -23403,12 +23331,10 @@
      "finLuck": 1.6,
      "csLuck": 5,
      "gcLuck": 1.4,
-     "lateGain": 5,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+5 Saka ⚽ 90+7'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": null,
@@ -23503,13 +23429,10 @@
      "csLuck": -1.1,
      "gcLuck": 0.9,
      "lateGain": 0,
-     "lateLoss": 6,
-     "lateInfo": [
-      "−4 Shaw 🧤 90+2'",
-      "−2 B.Fernandes 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 52,
@@ -23557,11 +23480,9 @@
      "finLuck": 7.4,
      "csLuck": 2.7,
      "gcLuck": 0.9,
-     "lateGain": 3,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+3 Solanke 🅰️ 90+6'"
-     ],
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -23778,12 +23699,10 @@
      "csLuck": 4.6,
      "gcLuck": 1,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 De Cuyper 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 62,
@@ -23947,12 +23866,10 @@
      "finLuck": 11.6,
      "csLuck": -1.3,
      "gcLuck": -0.1,
-     "lateGain": 4,
+     "lateGain": 0,
      "lateLoss": 0,
-     "lateInfo": [
-      "+4 Calvert-Lewin ⚽ 90+1'"
-     ],
-     "lateFor": 1,
+     "lateInfo": [],
+     "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
@@ -26417,7 +26334,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 42,
+     "points": 46,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -26426,8 +26343,8 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        4,
@@ -26442,8 +26359,8 @@
        3,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        61,
@@ -26474,8 +26391,8 @@
        7,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        40,
@@ -26498,8 +26415,8 @@
        10,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        106,
@@ -26573,7 +26490,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 9,
    "lastRank": 8,
-   "total": 857,
+   "total": 860,
    "chips": [
     {
      "name": "wildcard",
@@ -26677,12 +26594,10 @@
      "csLuck": -2,
      "gcLuck": 0.1,
      "lateGain": 0,
-     "lateLoss": 4,
-     "lateInfo": [
-      "−4 Petrović 🧤 90+1'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 59,
@@ -27024,12 +26939,10 @@
      "csLuck": -2.5,
      "gcLuck": -0.5,
      "lateGain": 0,
-     "lateLoss": 1,
-     "lateInfo": [
-      "−1 Cunha 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 77,
@@ -27093,7 +27006,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [
       "Gakpo"
@@ -27256,7 +27169,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 68,
@@ -27305,13 +27218,10 @@
      "csLuck": -2.8,
      "gcLuck": -0.4,
      "lateGain": 0,
-     "lateLoss": 8,
-     "lateInfo": [
-      "−4 Verbruggen 🧤 90+2'",
-      "−4 De Cuyper 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 32,
@@ -30006,7 +29916,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 45,
+     "points": 48,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -30015,8 +29925,8 @@
        1,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        8,
@@ -30039,16 +29949,16 @@
        4,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        480,
        5,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        366,
@@ -30127,8 +30037,8 @@
        15,
        0,
        0,
-       0,
-       0
+       1,
+       8
       ]
      ],
      "tr": []
@@ -30145,7 +30055,7 @@
    "team": "Patrick's Team",
    "rank": 10,
    "lastRank": 10,
-   "total": 828,
+   "total": 830,
    "chips": [
     {
      "name": "wildcard",
@@ -30287,7 +30197,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": null,
      "lazyPts": 68,
@@ -30452,10 +30362,8 @@
      "csLuck": 1.9,
      "gcLuck": 1.7,
      "lateGain": 0,
-     "lateLoss": 2,
-     "lateInfo": [
-      "−2 B.Fernandes 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
      "lateAgainst": 0,
      "knocks": [],
@@ -30632,7 +30540,7 @@
      "lateLoss": 0,
      "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 1,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": 39,
@@ -30774,13 +30682,10 @@
      "csLuck": -2.8,
      "gcLuck": -0.4,
      "lateGain": 0,
-     "lateLoss": 5,
-     "lateInfo": [
-      "−4 Vuskovic 🧤 90+2'",
-      "−1 Groß 🧤 90+2'"
-     ],
+     "lateLoss": 0,
+     "lateInfo": [],
      "lateFor": 0,
-     "lateAgainst": 2,
+     "lateAgainst": 0,
      "knocks": [],
      "injured": [],
      "lazyPts": null,
@@ -33261,7 +33166,7 @@
      "gw": 16,
      "finished": false,
      "chip": null,
-     "points": 50,
+     "points": 52,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -33286,8 +33191,8 @@
        3,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        31,
@@ -33310,8 +33215,8 @@
        6,
        1,
        0,
-       0,
-       0
+       1,
+       8
       ],
       [
        68,
@@ -34317,32 +34222,32 @@
    2.7
   ],
   "109": [
-   4.2,
-   4.2
+   4.3,
+   4.3
   ],
   "112": [
    3,
    3
   ],
   "113": [
-   3.3,
-   3.3
+   3.5,
+   3.5
   ],
   "115": [
-   2.7,
-   2.7
+   2.8,
+   2.8
   ],
   "124": [
-   3.7,
-   3.7
+   3.8,
+   3.8
   ],
   "127": [
-   3.7,
-   3.7
+   3.8,
+   3.8
   ],
   "138": [
-   2,
-   2
+   2.2,
+   2.2
   ],
   "140": [
    0,
@@ -34369,8 +34274,8 @@
    4.5
   ],
   "167": [
-   2.7,
-   2.7
+   2.8,
+   2.8
   ],
   "173": [
    3,
@@ -34389,64 +34294,64 @@
    0.2
   ],
   "198": [
-   2,
-   2
+   2.2,
+   2.2
   ],
   "200": [
    0,
    0
   ],
   "201": [
-   2.5,
-   2.5
+   2.7,
+   2.7
   ],
   "202": [
-   1.8,
-   1.8
+   2,
+   2
   ],
   "204": [
    0.1,
    0.1
   ],
   "211": [
-   5,
-   5
+   5.2,
+   5.2
   ],
   "214": [
-   2.2,
-   2.2
+   2.3,
+   2.3
   ],
   "223": [
-   5.5,
-   5.5
+   5.7,
+   5.7
   ],
   "231": [
    0.8,
    0.8
   ],
   "233": [
-   1.2,
-   1.2
+   1.3,
+   1.3
   ],
   "236": [
-   3.5,
-   3.5
+   3.7,
+   3.7
   ],
   "237": [
    3.2,
    3.2
   ],
   "249": [
-   3.2,
-   3.2
+   3.3,
+   3.3
   ],
   "250": [
    2.5,
    2.5
   ],
   "259": [
-   0.7,
-   0.7
+   0.8,
+   0.8
   ],
   "264": [
    0,
@@ -34473,12 +34378,12 @@
    4.3
   ],
   "304": [
-   1.8,
-   1.8
+   2,
+   2
   ],
   "305": [
-   2.2,
-   2.2
+   2.3,
+   2.3
   ],
   "320": [
    0.2,
@@ -34633,8 +34538,8 @@
    0.2
   ],
   "480": [
-   4.7,
-   4.7
+   4.8,
+   4.8
   ],
   "491": [
    1.8,
@@ -34661,8 +34566,8 @@
    2.2
   ],
   "504": [
-   3.2,
-   3.2
+   3.3,
+   3.3
   ],
   "512": [
    3.7,
@@ -34673,12 +34578,12 @@
    2.5
   ],
   "533": [
-   4,
-   4
+   4.2,
+   4.2
   ],
   "534": [
-   4.5,
-   4.5
+   4.7,
+   4.7
   ],
   "544": [
    0,
