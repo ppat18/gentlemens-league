@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:21:47.090Z",
+ "updated": "2026-12-21T22:30:19.755Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -27970,7 +27970,7 @@
      "points": 72,
      "gross": 72,
      "total": 884,
-     "bench": 9,
+     "bench": 11,
      "transfers": 0,
      "hits": 0,
      "value": 105.4,
