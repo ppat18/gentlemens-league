@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:26:20.320Z",
+ "updated": "2026-12-21T12:44:12.927Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -232,7 +232,7 @@
    "id": 5944301,
    "nick": "Patrick",
    "avatar": "patrick",
-   "valueNow": 104.1,
+   "valueNow": 104.2,
    "bankNow": 0.7,
    "name": "Patrick Pilko",
    "team": "Eat The Poor FC",
@@ -3343,7 +3343,7 @@
    "id": 3730212,
    "nick": "Thomas",
    "avatar": "thomas",
-   "valueNow": 105.8,
+   "valueNow": 105.9,
    "bankNow": 2.4,
    "name": "Thomas Pirker",
    "team": "1. FC Wadenkrampf",
@@ -6495,7 +6495,7 @@
    "id": 4797326,
    "nick": "Kai",
    "avatar": "kai",
-   "valueNow": 104.1,
+   "valueNow": 104.2,
    "bankNow": 5.5,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
@@ -9681,7 +9681,7 @@
    "id": 2634875,
    "nick": "Roli",
    "avatar": "roli",
-   "valueNow": 103,
+   "valueNow": 103.1,
    "bankNow": 0.3,
    "name": "Roland Kumpitsch",
    "team": "District 14 Graz",
@@ -12888,7 +12888,7 @@
    "id": 2776955,
    "nick": "Max",
    "avatar": "max",
-   "valueNow": 103,
+   "valueNow": 103.2,
    "bankNow": 0.4,
    "name": "Markus Reinisch",
    "team": "The Unbreakables",
@@ -16199,7 +16199,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 103.8,
+   "valueNow": 103.9,
    "bankNow": 0.1,
    "name": "Christian Lorenz",
    "team": "CL1",
@@ -23133,7 +23133,7 @@
    "id": 5717008,
    "nick": "Favo",
    "avatar": "favo",
-   "valueNow": 102.4,
+   "valueNow": 102.5,
    "bankNow": 0.5,
    "name": "Sascha Mair",
    "team": "FC Scheisshaus",
@@ -34438,16 +34438,16 @@
    3.8
   ],
   "237": [
-   3.2,
-   3.2
+   3.4,
+   3.4
   ],
   "249": [
    3.5,
    3.5
   ],
   "250": [
-   2.5,
-   2.5
+   2.6,
+   2.6
   ],
   "259": [
    1,
@@ -34550,24 +34550,24 @@
    4.8
   ],
   "388": [
-   3,
-   3
+   3.2,
+   3.2
   ],
   "390": [
    1.8,
    1.8
   ],
   "391": [
-   3.7,
-   3.7
+   4.2,
+   4.2
   ],
   "397": [
-   1,
-   1
+   1.2,
+   1.2
   ],
   "398": [
-   0.8,
-   0.8
+   0.6,
+   0.6
   ],
   "399": [
    1,
@@ -34578,8 +34578,8 @@
    1.8
   ],
   "411": [
-   7.3,
-   7.3
+   8.4,
+   8.4
   ],
   "412": [
    1.7,
