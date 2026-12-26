@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:01:39.965Z",
+ "updated": "2026-12-26T20:11:28.828Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 1089,
+   "total": 1091,
    "chips": [
     {
      "name": "3xc",
@@ -3399,7 +3399,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 34,
+     "points": 36,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -3472,8 +3472,8 @@
        9,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        166,
@@ -3538,7 +3538,7 @@
    "team": "1. FC Wadenkrampf",
    "rank": 2,
    "lastRank": 2,
-   "total": 1043,
+   "total": 1045,
    "chips": [
     {
      "name": "3xc",
@@ -6727,7 +6727,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 42,
+     "points": 44,
      "hits": 0,
      "subs": [
       [
@@ -6789,8 +6789,8 @@
        7,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        124,
@@ -6805,8 +6805,8 @@
        9,
        1,
        2,
-       0,
-       0
+       1,
+       9
       ],
       [
        106,
@@ -6880,7 +6880,7 @@
    "team": "Globo Gym United",
    "rank": 3,
    "lastRank": 3,
-   "total": 1011,
+   "total": 1013,
    "chips": [
     {
      "name": "3xc",
@@ -10105,7 +10105,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 33,
+     "points": 35,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -10186,8 +10186,8 @@
        10,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        346,
@@ -10243,9 +10243,9 @@
        40,
        453,
        0,
+       1,
        0,
-       0,
-       0
+       9
       ],
       [
        249,
@@ -10269,7 +10269,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 4,
-   "total": 994,
+   "total": 996,
    "chips": [
     {
      "name": "3xc",
@@ -13522,7 +13522,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 39,
+     "points": 41,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -13611,8 +13611,8 @@
        11,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        496,
@@ -13627,8 +13627,8 @@
        13,
        0,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        334,
@@ -13670,7 +13670,7 @@
    "team": "CL1",
    "rank": 5,
    "lastRank": 5,
-   "total": 980,
+   "total": 981,
    "chips": [
     {
      "name": "wildcard",
@@ -17452,7 +17452,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 44,
+     "points": 45,
      "hits": 0,
      "subs": [
       [
@@ -17530,8 +17530,8 @@
        9,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        166,
@@ -17605,7 +17605,7 @@
    "team": "The Unbreakables",
    "rank": 6,
    "lastRank": 6,
-   "total": 966,
+   "total": 968,
    "chips": [
     {
      "name": "3xc",
@@ -20956,7 +20956,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 34,
+     "points": 36,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -21037,8 +21037,8 @@
        10,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        249,
@@ -21095,7 +21095,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 7,
-   "total": 929,
+   "total": 930,
    "chips": [
     {
      "name": "freehit",
@@ -24355,7 +24355,7 @@
      "gw": 17,
      "finished": false,
      "chip": "wildcard",
-     "points": 17,
+     "points": 18,
      "hits": 0,
      "subs": [
       [
@@ -24449,8 +24449,8 @@
        11,
        1,
        2,
-       0,
-       0
+       1,
+       9
       ],
       [
        57,
@@ -24554,9 +24554,9 @@
        15,
        453,
        0,
+       1,
        0,
-       0,
-       0
+       9
       ],
       [
        156,
@@ -24684,7 +24684,7 @@
    "team": "FC Scheisshaus",
    "rank": 8,
    "lastRank": 8,
-   "total": 919,
+   "total": 920,
    "chips": [
     {
      "name": "wildcard",
@@ -28172,7 +28172,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 28,
+     "points": 29,
      "hits": 0,
      "subs": [
       [
@@ -28230,8 +28230,8 @@
        6,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        367,
@@ -28329,7 +28329,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 9,
    "lastRank": 9,
-   "total": 914,
+   "total": 917,
    "chips": [
     {
      "name": "wildcard",
@@ -31943,7 +31943,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 34,
+     "points": 37,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -32016,8 +32016,8 @@
        9,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        166,
@@ -32032,8 +32032,8 @@
        11,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        250,
@@ -32107,7 +32107,7 @@
    "team": "Patrick's Team",
    "rank": 10,
    "lastRank": 10,
-   "total": 874,
+   "total": 877,
    "chips": [
     {
      "name": "wildcard",
@@ -35399,7 +35399,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 26,
+     "points": 29,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -35440,8 +35440,8 @@
        5,
        1,
        0,
-       0,
-       0
+       1,
+       9
       ],
       [
        124,
@@ -35488,8 +35488,8 @@
        11,
        2,
        1,
-       0,
-       0
+       1,
+       9
       ],
       [
        625,
@@ -36728,20 +36728,20 @@
    4.8
   ],
   "388": [
-   2.7,
-   2.7
+   2.8,
+   2.8
   ],
   "390": [
-   1.5,
-   1.5
+   1.7,
+   1.7
   ],
   "391": [
-   3.5,
-   3.5
+   3.7,
+   3.7
   ],
   "397": [
-   1,
-   1
+   1.2,
+   1.2
   ],
   "398": [
    0.5,
@@ -36756,8 +36756,8 @@
    1.7
   ],
   "411": [
-   7,
-   7
+   7.2,
+   7.2
   ],
   "412": [
    1.3,
@@ -36788,16 +36788,16 @@
    2.8
   ],
   "445": [
-   4.2,
-   4.2
+   4.3,
+   4.3
   ],
   "449": [
-   5.2,
-   5.2
+   5.3,
+   5.3
   ],
   "453": [
-   7.8,
-   7.8
+   8,
+   8
   ],
   "454": [
    2,
