@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:31:16.621Z",
+ "updated": "2026-12-26T23:46:20.603Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -6853,7 +6853,7 @@
        15,
        0,
        0,
-       6,
+       7,
        90
       ]
      ],
@@ -6880,7 +6880,7 @@
    "team": "Globo Gym United",
    "rank": 3,
    "lastRank": 3,
-   "total": 1035,
+   "total": 1036,
    "chips": [
     {
      "name": "3xc",
@@ -10105,7 +10105,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 57,
+     "points": 58,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -10138,7 +10138,7 @@
        4,
        1,
        0,
-       6,
+       7,
        90
       ],
       [
@@ -10269,7 +10269,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 4,
-   "total": 1018,
+   "total": 1019,
    "chips": [
     {
      "name": "3xc",
@@ -13522,7 +13522,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 63,
+     "points": 64,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -13555,7 +13555,7 @@
        4,
        1,
        0,
-       6,
+       7,
        90
       ],
       [
@@ -17605,7 +17605,7 @@
    "team": "The Unbreakables",
    "rank": 6,
    "lastRank": 6,
-   "total": 990,
+   "total": 991,
    "chips": [
     {
      "name": "3xc",
@@ -20956,7 +20956,7 @@
      "gw": 17,
      "finished": false,
      "chip": null,
-     "points": 58,
+     "points": 59,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -20973,7 +20973,7 @@
        2,
        1,
        0,
-       6,
+       7,
        90
       ],
       [
@@ -36460,8 +36460,8 @@
    3.5
   ],
   "87": [
-   4.3,
-   4.3
+   4.5,
+   4.5
   ],
   "88": [
    4.2,
