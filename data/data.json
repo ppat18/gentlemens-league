@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:37:18.825Z",
+ "updated": "2026-12-27T22:41:26.593Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -7905,8 +7905,8 @@
       "name": "Haaland",
       "pts": 12
      },
-     "finLuck": 4.4,
-     "csLuck": 3.6,
+     "finLuck": 4.3,
+     "csLuck": 3.7,
      "gcLuck": 0.9,
      "lateGain": 0,
      "lateLoss": 0,
@@ -11317,7 +11317,7 @@
       "name": "Haaland",
       "pts": 12
      },
-     "finLuck": 8.5,
+     "finLuck": 7.8,
      "csLuck": 1.7,
      "gcLuck": 1,
      "lateGain": 0,
@@ -15052,8 +15052,8 @@
       "name": "Haaland",
       "pts": 12
      },
-     "finLuck": 9.5,
-     "csLuck": 0.2,
+     "finLuck": 9.3,
+     "csLuck": 0.3,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -18809,7 +18809,7 @@
       "name": "Haaland",
       "pts": 12
      },
-     "finLuck": 1.9,
+     "finLuck": 1.8,
      "csLuck": 7.6,
      "gcLuck": 1.5,
      "lateGain": 0,
@@ -22284,7 +22284,7 @@
       "name": "João Pedro",
       "pts": 17
      },
-     "finLuck": 9.1,
+     "finLuck": 8.9,
      "csLuck": 3.9,
      "gcLuck": 1,
      "lateGain": 0,
@@ -30011,7 +30011,7 @@
       "name": "Kinsky",
       "pts": 10
      },
-     "finLuck": -2.1,
+     "finLuck": -2.3,
      "csLuck": 0.7,
      "gcLuck": 0.4,
      "lateGain": 0,
