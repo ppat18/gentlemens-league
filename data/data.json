@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:01:22.661Z",
+ "updated": "2026-12-28T04:01:16.504Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -1124,7 +1124,7 @@
       "pts": 12
      },
      "finLuck": 6.7,
-     "csLuck": -3,
+     "csLuck": -2.6,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -4476,8 +4476,8 @@
       "pts": 12
      },
      "finLuck": -5.5,
-     "csLuck": 1.6,
-     "gcLuck": 0.6,
+     "csLuck": 1.9,
+     "gcLuck": 0.7,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -7906,7 +7906,7 @@
       "pts": 12
      },
      "finLuck": 4.3,
-     "csLuck": 3.7,
+     "csLuck": 3.9,
      "gcLuck": 0.9,
      "lateGain": 0,
      "lateLoss": 0,
@@ -15053,7 +15053,7 @@
       "pts": 12
      },
      "finLuck": 9.3,
-     "csLuck": 0.3,
+     "csLuck": 0.5,
      "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
@@ -22284,9 +22284,9 @@
       "name": "João Pedro",
       "pts": 17
      },
-     "finLuck": 8.9,
-     "csLuck": 3.9,
-     "gcLuck": 1,
+     "finLuck": 9.4,
+     "csLuck": 4.2,
+     "gcLuck": 1.1,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -26214,7 +26214,7 @@
       "pts": 12
      },
      "finLuck": 8.3,
-     "csLuck": 0.2,
+     "csLuck": 0.5,
      "gcLuck": 0.4,
      "lateGain": 0,
      "lateLoss": 0,
@@ -30012,8 +30012,8 @@
       "pts": 10
      },
      "finLuck": -2.3,
-     "csLuck": 0.7,
-     "gcLuck": 0.4,
+     "csLuck": 1,
+     "gcLuck": 0.5,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -33663,7 +33663,7 @@
       "pts": 12
      },
      "finLuck": 1.5,
-     "csLuck": -0.3,
+     "csLuck": 0,
      "gcLuck": 0.3,
      "lateGain": 0,
      "lateLoss": 0,
