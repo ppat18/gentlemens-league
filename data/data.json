@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:29:25.997Z",
+ "updated": "2026-12-29T21:39:34.141Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 1139,
+   "total": 1140,
    "chips": [
     {
      "name": "3xc",
@@ -3580,7 +3580,7 @@
      "gw": 18,
      "finished": false,
      "chip": "freehit",
-     "points": 13,
+     "points": 14,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -3653,8 +3653,8 @@
        9,
        1,
        2,
-       1,
-       53
+       2,
+       63
       ],
       [
        106,
@@ -3816,7 +3816,7 @@
    "team": "Globo Gym United",
    "rank": 2,
    "lastRank": 3,
-   "total": 1085,
+   "total": 1087,
    "chips": [
     {
      "name": "3xc",
@@ -7266,7 +7266,7 @@
      "gw": 18,
      "finished": false,
      "chip": "bboost",
-     "points": 39,
+     "points": 41,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -7347,8 +7347,8 @@
        10,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        346,
@@ -7422,7 +7422,7 @@
    "team": "1. FC Wadenkrampf",
    "rank": 3,
    "lastRank": 2,
-   "total": 1081,
+   "total": 1082,
    "chips": [
     {
      "name": "3xc",
@@ -10813,7 +10813,7 @@
      "gw": 18,
      "finished": false,
      "chip": "wildcard",
-     "points": 22,
+     "points": 23,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -10886,8 +10886,8 @@
        9,
        1,
        2,
-       1,
-       53
+       2,
+       63
       ],
       [
        166,
@@ -11001,7 +11001,7 @@
    "team": "District 14 Graz",
    "rank": 4,
    "lastRank": 4,
-   "total": 1044,
+   "total": 1046,
    "chips": [
     {
      "name": "3xc",
@@ -14446,7 +14446,7 @@
      "gw": 18,
      "finished": false,
      "chip": null,
-     "points": 12,
+     "points": 14,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -14535,8 +14535,8 @@
        11,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        496,
@@ -14585,7 +14585,7 @@
    "team": "CL1",
    "rank": 5,
    "lastRank": 5,
-   "total": 1032,
+   "total": 1034,
    "chips": [
     {
      "name": "wildcard",
@@ -18564,7 +18564,7 @@
      "gw": 18,
      "finished": false,
      "chip": null,
-     "points": 21,
+     "points": 23,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -18637,8 +18637,8 @@
        9,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        166,
@@ -18703,7 +18703,7 @@
    "team": "The Unbreakables",
    "rank": 6,
    "lastRank": 6,
-   "total": 1017,
+   "total": 1019,
    "chips": [
     {
      "name": "3xc",
@@ -22230,7 +22230,7 @@
      "gw": 18,
      "finished": false,
      "chip": null,
-     "points": 18,
+     "points": 20,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -22311,8 +22311,8 @@
        10,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        166,
@@ -22386,7 +22386,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 7,
-   "total": 986,
+   "total": 987,
    "chips": [
     {
      "name": "freehit",
@@ -26156,7 +26156,7 @@
      "gw": 18,
      "finished": false,
      "chip": "3xc",
-     "points": 4,
+     "points": 5,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -26245,8 +26245,8 @@
        11,
        1,
        2,
-       1,
-       53
+       2,
+       63
       ],
       [
        57,
@@ -26295,7 +26295,7 @@
    "team": "Volle Attacke ihr �",
    "rank": 8,
    "lastRank": 8,
-   "total": 968,
+   "total": 970,
    "chips": [
     {
      "name": "wildcard",
@@ -30129,7 +30129,7 @@
      "gw": 18,
      "finished": false,
      "chip": null,
-     "points": 15,
+     "points": 17,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -30218,8 +30218,8 @@
        11,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        250,
@@ -34124,7 +34124,7 @@
    "team": "Patrick's Team",
    "rank": 10,
    "lastRank": 10,
-   "total": 927,
+   "total": 929,
    "chips": [
     {
      "name": "wildcard",
@@ -37613,7 +37613,7 @@
      "gw": 18,
      "finished": false,
      "chip": null,
-     "points": 17,
+     "points": 19,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -37702,8 +37702,8 @@
        11,
        2,
        1,
-       1,
-       53
+       2,
+       63
       ],
       [
        625,
@@ -38953,8 +38953,8 @@
    4.7
   ],
   "388": [
-   3.3,
-   3.3
+   3.2,
+   3.2
   ],
   "390": [
    2.2,
@@ -38977,8 +38977,8 @@
    1
   ],
   "401": [
-   2.3,
-   2.3
+   2.5,
+   2.5
   ],
   "411": [
    7.7,
