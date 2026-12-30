@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:23:16.702Z",
+ "updated": "2026-12-30T22:31:12.620Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -16036,7 +16036,7 @@
       "name": "Rogers",
       "pts": 17
      },
-     "finLuck": 8.3,
+     "finLuck": 8.5,
      "csLuck": -3,
      "gcLuck": 0.4,
      "lateGain": 0,
