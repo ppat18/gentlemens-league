@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:01:19.457Z",
+ "updated": "2026-12-31T05:01:19.418Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -238,7 +238,7 @@
    "team": "Eat The Poor FC",
    "rank": 1,
    "lastRank": 1,
-   "total": 1212,
+   "total": 1208,
    "chips": [
     {
      "name": "3xc",
@@ -1144,9 +1144,9 @@
     },
     {
      "gw": 18,
-     "points": 86,
-     "gross": 86,
-     "total": 1212,
+     "points": 82,
+     "gross": 82,
+     "total": 1208,
      "bench": 17,
      "transfers": 0,
      "hits": 0,
@@ -1154,8 +1154,8 @@
      "bank": 0.7,
      "chip": "freehit",
      "captain": "B.Fernandes",
-     "captainPts": 20,
-     "captainBase": 10,
+     "captainPts": 16,
+     "captainBase": 8,
      "captainGoals": 1,
      "captainAssists": 0,
      "benchPlayersPts": 17,
@@ -1173,7 +1173,7 @@
       "name": "Barnes",
       "pts": 15
      },
-     "finLuck": 6,
+     "finLuck": 6.5,
      "csLuck": 3.7,
      "gcLuck": 0.6,
      "lateGain": 0,
@@ -3625,7 +3625,7 @@
      "gw": 18,
      "finished": true,
      "chip": "freehit",
-     "points": 86,
+     "points": 82,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -3666,7 +3666,7 @@
        5,
        2,
        1,
-       10,
+       8,
        90
       ],
       [
@@ -3794,7 +3794,7 @@
       [
        426,
        40,
-       10,
+       8,
        16,
        90,
        90
@@ -3861,7 +3861,7 @@
    "team": "Globo Gym United",
    "rank": 2,
    "lastRank": 3,
-   "total": 1145,
+   "total": 1143,
    "chips": [
     {
      "name": "3xc",
@@ -4829,9 +4829,9 @@
     },
     {
      "gw": 18,
-     "points": 95,
-     "gross": 99,
-     "total": 1145,
+     "points": 93,
+     "gross": 97,
+     "total": 1143,
      "bench": 0,
      "transfers": 2,
      "hits": 4,
@@ -4858,8 +4858,8 @@
       "name": "Rogers",
       "pts": 16
      },
-     "finLuck": 20.9,
-     "csLuck": -2.9,
+     "finLuck": 21.4,
+     "csLuck": -3.1,
      "gcLuck": 0.5,
      "lateGain": 0,
      "lateLoss": 0,
@@ -4868,7 +4868,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 100,
+     "lazyPts": 98,
      "transfersIn": [
       {
        "in": "Kostoulas",
@@ -7369,7 +7369,7 @@
      "gw": 18,
      "finished": true,
      "chip": "bboost",
-     "points": 99,
+     "points": 97,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -7434,7 +7434,7 @@
        8,
        1,
        2,
-       10,
+       8,
        90
       ],
       [
@@ -8474,9 +8474,9 @@
       "name": "Barnes",
       "pts": 15
      },
-     "finLuck": -0.4,
-     "csLuck": -4.2,
-     "gcLuck": 0.6,
+     "finLuck": -0.3,
+     "csLuck": -4.3,
+     "gcLuck": 0.5,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -14815,7 +14815,7 @@
    "team": "CL1",
    "rank": 5,
    "lastRank": 5,
-   "total": 1075,
+   "total": 1073,
    "chips": [
     {
      "name": "wildcard",
@@ -16007,9 +16007,9 @@
     },
     {
      "gw": 18,
-     "points": 64,
-     "gross": 64,
-     "total": 1075,
+     "points": 62,
+     "gross": 62,
+     "total": 1073,
      "bench": 16,
      "transfers": 0,
      "hits": 0,
@@ -16036,7 +16036,7 @@
       "name": "Rogers",
       "pts": 16
      },
-     "finLuck": 8,
+     "finLuck": 8.6,
      "csLuck": -3,
      "gcLuck": 0.4,
      "lateGain": 0,
@@ -18839,7 +18839,7 @@
      "gw": 18,
      "finished": true,
      "chip": null,
-     "points": 64,
+     "points": 62,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -18896,7 +18896,7 @@
        7,
        1,
        0,
-       10,
+       8,
        90
       ],
       [
@@ -18978,7 +18978,7 @@
    "team": "The Unbreakables",
    "rank": 6,
    "lastRank": 6,
-   "total": 1041,
+   "total": 1039,
    "chips": [
     {
      "name": "3xc",
@@ -19933,9 +19933,9 @@
     },
     {
      "gw": 18,
-     "points": 42,
-     "gross": 42,
-     "total": 1041,
+     "points": 40,
+     "gross": 40,
+     "total": 1039,
      "bench": 24,
      "transfers": 2,
      "hits": 0,
@@ -19960,11 +19960,11 @@
      "autoSubPts": 0,
      "best": {
       "name": "B.Fernandes",
-      "pts": 10
+      "pts": 8
      },
-     "finLuck": -7.8,
-     "csLuck": -2.5,
-     "gcLuck": 0.8,
+     "finLuck": -7.6,
+     "csLuck": -2.6,
+     "gcLuck": 0.7,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -19972,7 +19972,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 46,
+     "lazyPts": 44,
      "transfersIn": [
       {
        "in": "Ødegaard",
@@ -22563,7 +22563,7 @@
      "gw": 18,
      "finished": true,
      "chip": null,
-     "points": 42,
+     "points": 40,
      "hits": 0,
      "subs": [],
      "picks": [
@@ -22620,7 +22620,7 @@
        7,
        1,
        2,
-       10,
+       8,
        90
       ],
       [
@@ -22719,7 +22719,7 @@
    "team": "FC HelloT*tty82",
    "rank": 7,
    "lastRank": 7,
-   "total": 1039,
+   "total": 1033,
    "chips": [
     {
      "name": "freehit",
@@ -23758,9 +23758,9 @@
     },
     {
      "gw": 18,
-     "points": 57,
-     "gross": 57,
-     "total": 1039,
+     "points": 51,
+     "gross": 51,
+     "total": 1033,
      "bench": 14,
      "transfers": 0,
      "hits": 0,
@@ -23768,8 +23768,8 @@
      "bank": 0.4,
      "chip": "3xc",
      "captain": "B.Fernandes",
-     "captainPts": 30,
-     "captainBase": 10,
+     "captainPts": 24,
+     "captainBase": 8,
      "captainGoals": 1,
      "captainAssists": 0,
      "benchPlayersPts": 14,
@@ -23785,11 +23785,11 @@
      "autoSubPts": 1,
      "best": {
       "name": "B.Fernandes",
-      "pts": 10
+      "pts": 8
      },
-     "finLuck": -1.3,
-     "csLuck": -1.4,
-     "gcLuck": 0.2,
+     "finLuck": -0.1,
+     "csLuck": -1.6,
+     "gcLuck": 0.1,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -26534,7 +26534,7 @@
      "gw": 18,
      "finished": true,
      "chip": "3xc",
-     "points": 57,
+     "points": 51,
      "hits": 0,
      "subs": [
       [
@@ -26588,7 +26588,7 @@
        6,
        3,
        1,
-       10,
+       8,
        90
       ],
       [
@@ -26678,7 +26678,7 @@
    "team": "FC Scheisshaus",
    "rank": 8,
    "lastRank": 9,
-   "total": 1022,
+   "total": 1018,
    "chips": [
     {
      "name": "wildcard",
@@ -27694,9 +27694,9 @@
     },
     {
      "gw": 18,
-     "points": 82,
-     "gross": 86,
-     "total": 1022,
+     "points": 78,
+     "gross": 82,
+     "total": 1018,
      "bench": 2,
      "transfers": 2,
      "hits": 4,
@@ -27704,8 +27704,8 @@
      "bank": 0.7,
      "chip": null,
      "captain": "B.Fernandes",
-     "captainPts": 20,
-     "captainBase": 10,
+     "captainPts": 16,
+     "captainBase": 8,
      "captainGoals": 1,
      "captainAssists": 0,
      "benchPlayersPts": 2,
@@ -27723,7 +27723,7 @@
       "name": "Rogers",
       "pts": 16
      },
-     "finLuck": 20.2,
+     "finLuck": 20.9,
      "csLuck": -3.5,
      "gcLuck": 0.4,
      "lateGain": 0,
@@ -27733,7 +27733,7 @@
      "lateAgainst": 0,
      "knocks": [],
      "injured": [],
-     "lazyPts": 81,
+     "lazyPts": 77,
      "transfersIn": [
       {
        "in": "Havertz",
@@ -30427,7 +30427,7 @@
      "gw": 18,
      "finished": true,
      "chip": null,
-     "points": 86,
+     "points": 82,
      "hits": 4,
      "subs": [],
      "picks": [
@@ -30468,7 +30468,7 @@
        5,
        2,
        1,
-       10,
+       8,
        90
       ],
       [
@@ -31682,7 +31682,7 @@
       "name": "Rogers",
       "pts": 16
      },
-     "finLuck": 9.8,
+     "finLuck": 9.9,
      "csLuck": -4,
      "gcLuck": 0.9,
      "lateGain": 0,
@@ -35612,9 +35612,9 @@
       "name": "Wirtz",
       "pts": 16
      },
-     "finLuck": -3.5,
+     "finLuck": -3.3,
      "csLuck": -1.8,
-     "gcLuck": 0.9,
+     "gcLuck": 0.8,
      "lateGain": 0,
      "lateLoss": 0,
      "lateInfo": [],
@@ -39147,8 +39147,8 @@
    5.2
   ],
   "16": [
-   2.8,
-   2.8
+   2.7,
+   2.7
   ],
   "26": [
    5.2,
@@ -39531,16 +39531,16 @@
    2
   ],
   "418": [
-   3.3,
-   3.3
+   3.7,
+   3.7
   ],
   "423": [
-   3.5,
-   3.5
+   3.8,
+   3.8
   ],
   "426": [
-   8.5,
-   8.5
+   8.2,
+   8.2
   ],
   "427": [
    3.7,
