@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:01:44.364Z",
+ "updated": "2026-12-31T01:11:17.590Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -1173,7 +1173,7 @@
       "name": "Barnes",
       "pts": 15
      },
-     "finLuck": 5.9,
+     "finLuck": 5.7,
      "csLuck": 3.7,
      "gcLuck": 0.6,
      "lateGain": 0,
@@ -27723,7 +27723,7 @@
       "name": "Rogers",
       "pts": 17
      },
-     "finLuck": 19.5,
+     "finLuck": 19.4,
      "csLuck": -3.5,
      "gcLuck": 0.4,
      "lateGain": 0,
@@ -35612,7 +35612,7 @@
       "name": "Wirtz",
       "pts": 16
      },
-     "finLuck": -3.4,
+     "finLuck": -3.5,
      "csLuck": -1.8,
      "gcLuck": 0.9,
      "lateGain": 0,
