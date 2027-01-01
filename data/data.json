@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:56:07.071Z",
+ "updated": "2027-01-01T22:06:07.384Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -167,7 +167,7 @@
   "fixtures": [
    {
     "kickoff": "2027-01-01T20:00:00Z",
-    "done": false,
+    "done": true,
     "h": 2,
     "a": 11
    },
