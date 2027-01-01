@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:54:43.952Z",
+ "updated": "2027-01-01T00:14:09.680Z",
  "league": {
   "id": 243508,
   "name": "Gentlemens League"
@@ -232,7 +232,7 @@
    "id": 5944301,
    "nick": "Patrick",
    "avatar": "patrick",
-   "valueNow": 103.5,
+   "valueNow": 103.6,
    "bankNow": 0.7,
    "name": "Patrick Pilko",
    "team": "Eat The Poor FC",
@@ -3855,7 +3855,7 @@
    "id": 4797326,
    "nick": "Kai",
    "avatar": "kai",
-   "valueNow": 103.9,
+   "valueNow": 104.1,
    "bankNow": 0.2,
    "name": "Kai Reinisch",
    "team": "Globo Gym United",
@@ -11180,7 +11180,7 @@
    "id": 2634875,
    "nick": "Roli",
    "avatar": "roli",
-   "valueNow": 103.5,
+   "valueNow": 103.7,
    "bankNow": 0.1,
    "name": "Roland Kumpitsch",
    "team": "District 14 Graz",
@@ -14809,7 +14809,7 @@
    "id": 434292,
    "nick": "Christian",
    "avatar": "christian",
-   "valueNow": 104.5,
+   "valueNow": 104.6,
    "bankNow": 0,
    "name": "Christian Lorenz",
    "team": "CL1",
@@ -18972,7 +18972,7 @@
    "id": 2776955,
    "nick": "Max",
    "avatar": "max",
-   "valueNow": 103.8,
+   "valueNow": 103.9,
    "bankNow": 0.2,
    "name": "Markus Reinisch",
    "team": "The Unbreakables",
@@ -22713,7 +22713,7 @@
    "id": 1279976,
    "nick": "Alex",
    "avatar": "alex",
-   "valueNow": 100.8,
+   "valueNow": 100.9,
    "bankNow": 0.4,
    "name": "Alex Preissler",
    "team": "FC HelloT*tty82",
@@ -26672,7 +26672,7 @@
    "id": 5717008,
    "nick": "Favo",
    "avatar": "favo",
-   "valueNow": 103.1,
+   "valueNow": 103.3,
    "bankNow": 0.7,
    "name": "Sascha Mair",
    "team": "FC Scheisshaus",
@@ -30577,7 +30577,7 @@
    "id": 2889833,
    "nick": "Andi",
    "avatar": "andi",
-   "valueNow": 105.8,
+   "valueNow": 105.9,
    "bankNow": 2.9,
    "name": "Andreas Hauth",
    "team": "Volle Attacke ihr �",
@@ -39673,6 +39673,103 @@
   "625": [
    0,
    0
+  ]
+ },
+ "inj": {
+  "12": [
+   "i",
+   0,
+   "Thigh injury - Expected back 2 Jan"
+  ],
+  "44": [
+   "u",
+   0,
+   "Has joined Olympiakos permanently"
+  ],
+  "60": [
+   "d",
+   75,
+   "Head injury - 75% chance of playing"
+  ],
+  "140": [
+   "u",
+   0,
+   "Has joined Como on loan for the rest of the season"
+  ],
+  "142": [
+   "i",
+   0,
+   "Knee injury - Unknown return date"
+  ],
+  "201": [
+   "d",
+   75,
+   "Knee injury - 75% chance of playing"
+  ],
+  "214": [
+   "s",
+   0,
+   "Suspended until 6 Jan"
+  ],
+  "223": [
+   "i",
+   0,
+   "Hamstring injury - Unknown return date"
+  ],
+  "264": [
+   "i",
+   0,
+   "Groin injury - Expected back 16 Jan"
+  ],
+  "268": [
+   "i",
+   0,
+   "Ankle injury - Expected back 16 Jan"
+  ],
+  "356": [
+   "d",
+   50,
+   "Knee injury - 50% chance of playing"
+  ],
+  "367": [
+   "d",
+   75,
+   "Unspecified injury - 75% chance of playing"
+  ],
+  "401": [
+   "n",
+   0,
+   "Ineligible to face parent club - Expected back 6 Jan"
+  ],
+  "428": [
+   "d",
+   50,
+   "Unspecified injury - 50% chance of playing"
+  ],
+  "455": [
+   "d",
+   75,
+   "Illness - 75% chance of playing"
+  ],
+  "497": [
+   "i",
+   0,
+   "Knee injury - Expected back 3 Jan"
+  ],
+  "512": [
+   "d",
+   75,
+   "Knee injury - 75% chance of playing"
+  ],
+  "544": [
+   "i",
+   0,
+   "Calf injury - Unknown return date"
+  ],
+  "552": [
+   "i",
+   0,
+   "Unspecified injury - Unknown return date"
   ]
  }
 }
