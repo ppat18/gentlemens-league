@@ -256,7 +256,7 @@
       const t = team(h[1]), live = h[3] && new Date(h[3]).getTime() <= now && new Date(h[3]).getTime() > now - 3 * 3600_000;
       const res = h[4] == null ? '–' : `${h[4]}:${h[5]} ${h[4] > h[5] ? 'S' : h[4] < h[5] ? 'N' : 'U'}`;
       return `<tr class="${live ? 'live' : ''}"><td>${h[0]}</td><td><span class="opp"><img src="${badge(t[2])}" alt="" onerror="this.style.visibility='hidden'">${esc(t[1])} (${h[2] ? 'H' : 'A'})</span></td>
-        <td>${res}</td><td class="num">${h[6]}</td><td class="num"><b>${h[7]}</b></td><td class="num">${h[8]}</td><td class="num">${h[9]}</td>
+        <td>${res}</td><td class="num">${h[6]}</td><td class="num"><b>${h[7]}</b></td><td class="num">${h[8]}</td><td class="num">${h[9]}</td><td class="num">${'🟨'.repeat(h[20] || 0)}${'🟥'.repeat(h[21] || 0) || (h[20] ? '' : '–')}</td>
         ${isDef ? `<td class="num">${h[10]}</td><td class="num">${h[11]}</td>` : ''}${isGK ? `<td class="num">${h[22]}</td>` : `<td class="num${h[23] >= (isDef ? 10 : 12) ? ' dc-hit' : ''}">${h[23] ?? '–'}</td>`}
         <td class="num">${h[12]}</td><td class="num">${h[13]}</td><td class="num">${h[14] ?? '–'}</td><td class="num">${h[15] ?? '–'}</td>
         <td class="num">£${h[17].toFixed(1)}</td><td class="num">${(h[18] / 1000).toFixed(0)}k</td></tr>`;
@@ -305,10 +305,10 @@
         <div style="display:grid;gap:16px;min-width:0">${priceBox(p)}</div>
       </div>
       <div class="mp-card" style="margin-top:16px"><div class="mp-sec" style="padding-bottom:4px"><h3>Spiele dieser Saison</h3></div>
-        <div class="pl-x"><table class="pl-tbl"><thead><tr><th>GW</th><th>Gegner</th><th>Ergebnis</th><th class="num">Min.</th><th class="num">Pkt.</th><th class="num">T</th><th class="num">V</th>
+        <div class="pl-x"><table class="pl-tbl"><thead><tr><th>GW</th><th>Gegner</th><th>Ergebnis</th><th class="num">Min.</th><th class="num">Pkt.</th><th class="num">T</th><th class="num">V</th><th class="num" title="Gelbe und rote Karten">Karten</th>
           ${isDef ? '<th class="num">Zu-0</th><th class="num">GT</th>' : ''}${isGK ? '<th class="num">Par.</th>' : '<th class="num" title="Defensiv-Beiträge">DB</th>'}<th class="num">Bonus</th><th class="num">BPS</th><th class="num">xG</th><th class="num">xA</th><th class="num">Preis</th><th class="num">Besitz</th></tr></thead>
-          <tbody>${rows || '<tr><td colspan="14">Noch keine Spiele.</td></tr>'}</tbody></table></div>
-        <p class="pl-muted" style="padding:6px 14px 12px">T = Tore · V = Vorlagen · GT = Gegentore · DB = Defensiv-Beiträge (grün = +2 Punkte: 10 als Verteidiger, 12 als Mittelfeldspieler/Stürmer) · Besitz = Anzahl FPL-Manager · Rot hinterlegt = läuft gerade</p>
+          <tbody>${rows || '<tr><td colspan="16">Noch keine Spiele.</td></tr>'}</tbody></table></div>
+        <p class="pl-muted" style="padding:6px 14px 12px">T = Tore · V = Vorlagen · 🟨 Gelb · 🟥 Rot · GT = Gegentore · DB = Defensiv-Beiträge (grün = +2 Punkte: 10 als Verteidiger, 12 als Mittelfeldspieler/Stürmer) · Besitz = Anzahl FPL-Manager · Rot hinterlegt = läuft gerade</p>
       </div>
       ${past ? `<div class="mp-card" style="margin-top:16px"><div class="mp-sec" style="padding-bottom:4px"><h3>Frühere Saisons</h3></div>
         <div class="pl-x"><table class="pl-tbl"><thead><tr><th>Saison</th><th class="num">Pkt.</th><th class="num">Min.</th><th class="num">T</th><th class="num">V</th><th class="num">Zu-0</th><th class="num">Bonus</th><th class="num">Preis</th></tr></thead><tbody>${past}</tbody></table></div></div>` : ''}

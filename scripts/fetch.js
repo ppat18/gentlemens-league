@@ -417,6 +417,8 @@ async function get(url) {
     players: squadPlayers,
     // FPL-Erwartungspunkte je Spieler [diese Runde, nächste Runde] – für die Kader-Prognose der Siegchance (20.11.2026)
     ep: Object.fromEntries(Object.keys(squadPlayers).map(id => [id, [+elements[id]?.ep_this || 0, +elements[id]?.ep_next || 0]])),
+    // Angeschlagene Kaderspieler [Status d/i/s/u/n, Einsatzchance %, Meldung] – für den Kader der nächsten Runde (31.12.2026)
+    inj: Object.fromEntries(Object.keys(squadPlayers).filter(id => elements[id] && elements[id].status !== 'a').map(id => [id, [elements[id].status, elements[id].chance_of_playing_next_round, elements[id].news]])),
   };
   const file = path.join(__dirname, '..', 'data', 'data.json');
   fs.mkdirSync(path.dirname(file), { recursive: true });

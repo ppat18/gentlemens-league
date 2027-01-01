@@ -64,6 +64,14 @@
   .sq-p .sub{position:absolute;top:-4px;left:12%;width:18px;height:18px;border-radius:50%;font:700 12px/18px Inter;color:#fff;box-shadow:0 0 0 2px #fff}
   .sq-p .sub.in{background:#1e9e3a}.sq-p .sub.out{background:var(--red)}
   .sq-p.dim{opacity:.5}
+  .sq-p .cv,.sq-p .sub{z-index:1}
+  /* Kader für die nächste Runde: Gegner statt Punkte (Farbe = Schwierigkeit), Ausrufezeichen = fraglich/verletzt */
+  .sq-p .pt.nxt{font:700 10.5px/1.75 Inter;color:var(--ink);background:#e6e8ee;white-space:nowrap}
+  .sq-p .pt.nxt.d1,.sq-p .pt.nxt.d2{background:#8be0a4}.sq-p .pt.nxt.d4{background:#f7a8a6}.sq-p .pt.nxt.d5{background:#a3162a;color:#fff}
+  .sq-p .sub.warn{background:#ffc400;color:var(--ink)}.sq-p .sub.miss{background:var(--red)}
+  .sq-tonext{display:block;width:calc(100% - 24px);margin:10px 12px;padding:10px;border:0;border-radius:12px;background:var(--navy);color:#fff;font:700 15px Oswald;text-transform:uppercase;letter-spacing:.5px;cursor:pointer}
+  .sq-tonext:hover{background:var(--navy-2)}
+  .mp-inj{padding:7px 0;border-bottom:1px solid #eceef3;font-size:14px}.mp-inj:last-child{border:0}.mp-inj small{display:block;color:#777;font-size:12px}
   /* laufende GW: noch nicht gespielt = grau mit Anstoßzeit, spielt gerade = rot */
   .sq-p.todo .pt{background:#b9bfcc;color:var(--ink);font:700 10.5px/1.75 Inter}
   .sq-p.todo .n{background:#e9ecf2;color:#555}
@@ -99,6 +107,29 @@
     };
   }
 
+  // Kader für die nächste Gameweek (Wunsch von Max, 31.12.2026): letzter Kader, bis die nächste Deadline vorbei ist.
+  // Neue Transfers zeigt FPL bei anderen erst nach der Deadline. Nach einem Free Hit gilt wieder der Kader davor,
+  // automatische Einwechslungen und der C/V-Tausch der letzten Runde werden zurückgedreht.
+  function nextSquad(m) {
+    const nx = window.LEAGUE.next, sq = m.squads, last = sq[sq.length - 1];
+    if (!nx || !last || !last.finished || nx.gw <= last.gw || new Date(nx.deadline) <= new Date()) return null;
+    let i = sq.length - 1;
+    while (i > 0 && sq[i].chip === 'freehit') i--;
+    const base = sq[i], picks = base.picks.map(p => [...p]);
+    for (const [a, b] of [...base.subs].reverse()) {
+      const x = picks.find(p => p[0] === a), y = picks.find(p => p[0] === b);
+      if (x && y && x[1] <= 11 && y[1] > 11) [x[1], y[1]] = [y[1], x[1]];
+    }
+    for (const p of picks) {
+      if (base.cvSwap && p[3]) p[3] = 3 - p[3];
+      p[2] = p[1] > 11 ? 0 : p[3] === 1 ? 2 : 1;
+      p[4] = p[5] = 0;
+    }
+    picks.sort((a, b) => a[1] - b[1]);
+    return { gw: nx.gw, next: true, finished: true, chip: null, points: null, hits: 0, subs: [], picks, from: base.gw, freehit: last.chip === 'freehit' };
+  }
+  const views = m => { const n = nextSquad(m); return n ? [...m.squads, n] : m.squads; };
+
   // Manager-Seite öffnen (statt Pop-up): eigene Adresse, Zurück-Knopf des Browsers funktioniert
   function open(m) { if (m && m.squads && m.squads.length) location.hash = '#manager/' + m.id; }
   window.openManager = open;
@@ -108,8 +139,9 @@
     if (!L || !el) return;
     const m = L.managers.find(x => String(x.id) === String(id));
     if (!m || !(m.squads || []).length) { el.innerHTML = '<a class="mp-back" href="#start" data-back>‹ Zurück</a><p style="color:#fff">Manager nicht gefunden.</p>'; return; }
-    const list = m.squads;
-    if (cur.id !== m.id) cur = { id: m.id, idx: list.length - 1 };
+    const list = views(m);
+    if (cur.id !== m.id) cur = { id: m.id, idx: m.squads.length - 1 };
+    if (cur.idx >= list.length) cur.idx = list.length - 1;
     if (gw) { const i = list.findIndex(s => s.gw === Number(gw)); if (i >= 0) cur.idx = i; }
     const idx = cur.idx;
     const s = expand(list[idx]);
@@ -129,7 +161,23 @@
       if (next && !own.some(f => f.done)) return { cls: 'todo', ko: new Date(next.kickoff).toLocaleString('de-AT', { ...tz, weekday: 'short', hour: '2-digit', minute: '2-digit' }) };
       return null;
     };
+    // Nächste Runde: Gegner je Verein, Prognose, Verletzungen
+    const INJ = L.inj || {}, EP = L.ep || {};
+    const games = code => L.next.fixtures.flatMap(f => f.home.code === code ? [[f.away.short, 'H', f.homeDiff]] : f.away.code === code ? [[f.home.short, 'A', f.awayDiff]] : []);
+    const STAT = { d: 'Fraglich', i: 'Verletzt', s: 'Gesperrt', u: 'Nicht verfügbar', n: 'Nicht spielberechtigt' };
+    const nextCard = (p, bench) => {
+      const gs = games(p.teamCode), inj = INJ[p.id];
+      const txt = gs.length ? gs.map(x => `${x[0]} (${x[1]})`).join(' ') : 'kein Spiel';
+      return `<div class="sq-p ${bench ? 'dim' : ''}" data-player="${p.id}" role="link" tabindex="0" title="${esc(p.name)} (${esc(p.team)}) · ${txt}${inj ? ' · ' + (STAT[inj[0]] || '') + (inj[2] ? ': ' + esc(inj[2]) : '') : ''} – antippen für alle Infos">
+        ${p.cap ? '<span class="cv c">C</span>' : p.vice ? '<span class="cv">V</span>' : ''}
+        ${inj ? `<span class="sub ${inj[0] === 'd' ? 'warn' : 'miss'}">!</span>` : ''}
+        <img src="assets/badges/${p.teamCode}.png" alt="${esc(p.team)}" onerror="this.style.visibility='hidden'">
+        <div class="n">${esc(p.name)}</div>
+        <div class="pt nxt ${gs.length === 1 ? 'd' + gs[0][2] : ''}">${txt}</div>
+      </div>`;
+    };
     const card = (p, bench) => {
+      if (s.next) return nextCard(p, bench);
       const shown = bench && s.chip !== 'bboost' ? p.pts : p.pts * Math.max(p.mult, 1);
       const stt = status(p.teamCode);
       return `<div class="sq-p ${bench && !subIn.has(p.id) && s.chip !== 'bboost' ? 'dim' : ''} ${stt ? stt.cls : ''}" data-player="${p.id}" role="link" tabindex="0" title="${esc(p.name)} (${esc(p.team)}) · ${stt?.ko ? 'Anstoß ' + stt.ko : p.minutes + ' Min.'} – antippen für alle Infos">
@@ -176,7 +224,16 @@
     const cap = s.picks.find(p => p.cap), vice = s.picks.find(p => p.vice);
     const benchPts = bench.reduce((a, p) => a + (p.pts || 0), 0);
     const trs = (g && g.transfersIn) || [];
-    const round = `
+    const dl = s.next ? new Date(L.next.deadline).toLocaleString('de-AT', { ...tz, weekday: 'short', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+    const hurt = s.next ? s.picks.filter(p => INJ[p.id]) : [];
+    const round = s.next ? `
+      <div class="mp-line"><span>Deadline</span><b>${dl} Uhr</b></div>
+      <div class="mp-line"><span>Kapitän</span><b>${cap ? esc(cap.name) : '–'}</b></div>
+      <div class="mp-line"><span>Vize</span><b>${vice ? esc(vice.name) : '–'}</b></div>
+      <div class="mp-line"><span>FPL-Prognose der Startelf</span><b>${xi.reduce((a, p) => a + (EP[p.id]?.[1] || 0) * p.mult, 0).toFixed(1).replace('.', ',')} P.</b></div>
+      <h3 style="margin-top:12px">Fraglich oder verletzt</h3>${hurt.length
+        ? hurt.map(p => `<div class="mp-inj"><b>${esc(p.name)}</b> · ${STAT[INJ[p.id][0]] || ''}${INJ[p.id][1] != null ? ` (${INJ[p.id][1]} %)` : ''}${INJ[p.id][2] ? `<small>${esc(INJ[p.id][2])}</small>` : ''}</div>`).join('')
+        : '<div class="mp-inj">Alle fit 💪</div>'}` : `
       ${s.chip ? `<div class="mp-line"><span>Chip</span><b>🃏 ${chipName[s.chip] || s.chip}</b></div>` : ''}
       <div class="mp-line"><span>Kapitän</span><b>${cap ? `${esc(cap.name)} · ${cap.pts * Math.max(cap.mult, 1)} P.${s.cvSwap && vice ? ` <small>(<span class="cv-swap"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4h7M7 2l2 2-2 2M10 8H3M5 6 3 8l2 2" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Vize eingesprungen – ${esc(vice.name)} hat nicht gespielt)</small>` : ''}` : '–'}</b></div>
       <div class="mp-line"><span>Vize</span><b>${vice ? esc(vice.name) : '–'}</b></div>
@@ -202,13 +259,14 @@
         <div class="mp-card">
           <div class="sq-nav">
             <button class="sq-prev" ${idx === 0 ? 'disabled' : ''} aria-label="Ältere Gameweek">‹</button>
-            <span>Gameweek ${s.gw}${s.finished ? '' : ' · läuft'} · ${gross ?? '–'} P.${s.hits ? ` (−${s.hits})` : ''}</span>
+            <span>${s.next ? `Gameweek ${s.gw} · nächste Runde` : `Gameweek ${s.gw}${s.finished ? '' : ' · läuft'} · ${gross ?? '–'} P.${s.hits ? ` (−${s.hits})` : ''}`}</span>
             <button class="sq-next" ${idx === list.length - 1 ? 'disabled' : ''} aria-label="Neuere Gameweek">›</button>
           </div>
+          ${!s.next && idx === m.squads.length - 1 && list.length > m.squads.length ? `<button class="sq-tonext">👀 Kader für Gameweek ${L.next.gw} ansehen ›</button>` : ''}
           ${placeHtml}
           <div class="sq-pitch">${rows}</div>
           <div class="sq-bench"><h4>Bank</h4><div class="sq-row">${bench.map(p => card(p, true)).join('')}</div></div>
-          <div class="sq-foot">Spieler antippen für alle Infos (Spiele, nächste Gegner, Form, Preis) · ↑↓ = automatische Einwechslung${s.cvSwap ? ' · C mit Pfeilen = Vize-Kapitän eingesprungen, weil der Kapitän nicht gespielt hat' : ''}${fx.length ? '<br><span class="sq-legend"><span><i style="background:#b9bfcc"></i>noch nicht gespielt (mit Anstoß)</span><span><i style="background:var(--red)"></i>spielt gerade</span></span>' : ''}</div>
+          <div class="sq-foot">${s.next ? `Stand nach Gameweek ${s.from}${s.freehit ? ' (der Free-Hit-Kader gilt nicht mehr)' : ''}. Neue Transfers und Kapitäne zeigt FPL erst nach der Deadline (${dl} Uhr). Farbe = Schwierigkeit des Gegners.` : `Spieler antippen für alle Infos (Spiele, nächste Gegner, Form, Preis) · ↑↓ = automatische Einwechslung${s.cvSwap ? ' · C mit Pfeilen = Vize-Kapitän eingesprungen, weil der Kapitän nicht gespielt hat' : ''}${fx.length ? '<br><span class="sq-legend"><span><i style="background:#b9bfcc"></i>noch nicht gespielt (mit Anstoß)</span><span><i style="background:var(--red)"></i>spielt gerade</span></span>' : ''}`}</div>
         </div>
         <div style="display:grid;gap:16px;min-width:0">
           <div class="mp-card mp-sec"><h3>Gameweek ${s.gw} im Detail</h3>${round}</div>
@@ -228,7 +286,8 @@
     if (e.target.closest('[data-back]')) return window.glBack(e);
     const m = window.LEAGUE && window.LEAGUE.managers.find(x => x.id === cur.id);
     if (!m) return;
-    const step = d => { const n = cur.idx + d; if (n >= 0 && n < m.squads.length) { cur.idx = n; render(m.id); } };
+    const step = d => { const n = cur.idx + d; if (n >= 0 && n < views(m).length) { cur.idx = n; render(m.id); } };
+    if (e.target.closest('.sq-tonext')) return step(1);
     if (e.target.closest('.sq-prev')) return step(-1);
     if (e.target.closest('.sq-next')) return step(1);
     const pl = e.target.closest('[data-player]');
@@ -244,7 +303,7 @@
     const m = window.LEAGUE && window.LEAGUE.managers.find(x => x.id === cur.id);
     if (!m) return;
     if (e.key === 'ArrowLeft' && cur.idx > 0) { cur.idx--; render(m.id); }
-    if (e.key === 'ArrowRight' && cur.idx < m.squads.length - 1) { cur.idx++; render(m.id); }
+    if (e.key === 'ArrowRight' && cur.idx < views(m).length - 1) { cur.idx++; render(m.id); }
   });
   // Wischen am Handy über dem Spielfeld: nach links = neuere, nach rechts = ältere Gameweek
   let x0 = null;
@@ -255,7 +314,7 @@
     const m = window.LEAGUE && window.LEAGUE.managers.find(x => x.id === cur.id);
     if (!m || Math.abs(dx) < 60) return;
     const n = cur.idx + (dx < 0 ? 1 : -1);
-    if (n >= 0 && n < m.squads.length) { cur.idx = n; render(m.id); }
+    if (n >= 0 && n < views(m).length) { cur.idx = n; render(m.id); }
   });
 
   // Route aus app.js: #manager/<id> (wartet, bis die Daten geladen sind)
